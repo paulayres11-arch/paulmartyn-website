@@ -16,6 +16,75 @@ import type { ReactNode } from "react";
  * corner, per the blog brief.
  */
 export const BLOG_ART: Record<string, ReactNode> = {
+  "self-build-infill-plots-cranleigh": (
+      <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="sbiSky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#cfe3ee" /><stop offset="1" stopColor="#eff4f7" />
+          </linearGradient>
+          <linearGradient id="sbiGrass" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#8fb86a" /><stop offset="1" stopColor="#6d9a4e" />
+          </linearGradient>
+          <linearGradient id="sbiRoof" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#8b5a49" /><stop offset="1" stopColor="#6a4034" />
+          </linearGradient>
+          <linearGradient id="sbiBrick" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#c58462" /><stop offset="1" stopColor="#9d6044" />
+          </linearGradient>
+          <linearGradient id="sbiCanopy" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#7cab5a" /><stop offset="1" stopColor="#4f7a38" />
+          </linearGradient>
+          <linearGradient id="sbiSoil" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#8a6a4c" /><stop offset="1" stopColor="#5c4530" />
+          </linearGradient>
+        </defs>
+
+        <rect width="400" height="300" fill="url(#sbiSky)" />
+        <text x="24" y="30" fontFamily="Helvetica,Arial,sans-serif" fontSize="15" fontWeight="700" fill="#1f2a30">Which side of the line are you on?</text>
+        <text x="24" y="49" fontFamily="Helvetica,Arial,sans-serif" fontSize="11" fill="#5d7078">Cranleigh&apos;s settlement boundary decides the whole conversation</text>
+
+        {/* ground: grass band with a soil strip for the tree roots */}
+        <rect x="0" y="232" width="400" height="68" fill="url(#sbiGrass)" />
+        <rect x="0" y="282" width="400" height="18" fill="url(#sbiSoil)" />
+
+        {/* dashed amber settlement boundary line */}
+        <line x1="222" y1="66" x2="222" y2="282" stroke="#e08a2b" strokeWidth="2.2" strokeDasharray="1 7" />
+        <text x="222" y="60" fontFamily="Helvetica,Arial,sans-serif" fontSize="7.4" fontWeight="700" fill="#a8652a" textAnchor="middle" letterSpacing=".4">SETTLEMENT BOUNDARY</text>
+
+        {/* INSIDE: an existing brick house */}
+        <path d="M34 190 L66 158 L98 190 Z" fill="url(#sbiRoof)" />
+        <rect x="42" y="190" width="48" height="42" fill="url(#sbiBrick)" stroke="#7a4a34" strokeWidth="1.3" />
+        <rect x="50" y="205" width="12" height="12" fill="#eef1f2" stroke="#6a4034" strokeWidth="1" />
+        <rect x="72" y="210" width="10" height="22" fill="#5c4327" stroke="#3a2a18" strokeWidth="1" />
+
+        {/* INSIDE: the proposed self-build, dashed outline, flag on the roof */}
+        <path d="M112 196 L150 150 L188 196 Z" fill="none" stroke="#1f2a30" strokeWidth="1.8" strokeDasharray="4 3" />
+        <rect x="122" y="196" width="56" height="48" fill="#eef1f2" opacity=".5" stroke="#1f2a30" strokeWidth="1.8" strokeDasharray="4 3" />
+        <rect x="140" y="214" width="20" height="30" fill="none" stroke="#1f2a30" strokeWidth="1.3" strokeDasharray="3 2" />
+        <line x1="150" y1="150" x2="150" y2="128" stroke="#1f2a30" strokeWidth="1.6" />
+        <path d="M150 128 L172 134 L150 142 Z" fill="#e08a2b" />
+        <circle cx="150" cy="264" r="13" fill="#fdf1de" stroke="#2f6b3f" strokeWidth="1.8" />
+        <path d="M144 264 l4,5 8,-10" stroke="#2f6b3f" strokeWidth="2.2" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+        <text x="150" y="214" fontFamily="Helvetica,Arial,sans-serif" fontSize="6.6" fontWeight="700" fill="#44515a" textAnchor="middle">YOUR PLOT</text>
+        <text x="150" y="112" fontFamily="Helvetica,Arial,sans-serif" fontSize="7.2" fontWeight="700" fill="#44515a" textAnchor="middle">INSIDE &#8594; acceptable in principle</text>
+
+        {/* OUTSIDE: open field with a lone tree and visible roots into the soil */}
+        <path d="M322 190 q14 -26 0 -46 q-14 20 0 46 Z" fill="url(#sbiCanopy)" />
+        <circle cx="322" cy="150" r="22" fill="url(#sbiCanopy)" />
+        <rect x="317" y="178" width="10" height="36" fill="#6a4a30" stroke="#4a3320" strokeWidth="1" />
+        <path d="M322 214 q-16 10 -22 34 M322 214 q16 8 20 34 M322 214 q-2 14 0 34" stroke="#4a3320" strokeWidth="1.6" fill="none" />
+        <circle cx="322" cy="264" r="13" fill="#fdf1de" stroke="#a8321f" strokeWidth="1.8" />
+        <path d="M316 258 l12,12 M328 258 l-12,12" stroke="#a8321f" strokeWidth="2.2" fill="none" strokeLinecap="round" />
+        <text x="322" y="112" fontFamily="Helvetica,Arial,sans-serif" fontSize="7.2" fontWeight="700" fill="#44515a" textAnchor="middle">OUTSIDE &#8594; countryside, exceptions only</text>
+
+        <rect y="300" width="400" height="100" fill="#1f2a30" />
+        <text x="24" y="324" fontFamily="Helvetica,Arial,sans-serif" fontSize="13.5" fontWeight="700" fill="#e8e4dc">Self-build and infill plots in Cranleigh</text>
+        <text x="24" y="346" fontFamily="Helvetica,Arial,sans-serif" fontSize="10.1" fill="#8fa0a8">The settlement boundary decides the planning argument before the design does</text>
+        <text x="24" y="365" fontFamily="Helvetica,Arial,sans-serif" fontSize="9.8" fill="#8fa0a8">Then: the neighbourhood plan, biodiversity net gain and the CIL self-build exemption</text>
+        <text x="24" y="384" fontFamily="Helvetica,Arial,sans-serif" fontSize="9.4" fill="#8fa0a8">Source: Waverley Local Plan Part 2 (Policy DM13); Cranleigh Neighbourhood Plan (2024)</text>
+        <text x="376" y="392" fontFamily="Helvetica,Arial,sans-serif" fontSize="10" fontWeight="700" fill="#e08a2b" letterSpacing="1.3" textAnchor="end">PAUL MARTYN</text>
+      </svg>
+  ),
   "epc-rating-what-it-actually-measures": (
       <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
         <defs>

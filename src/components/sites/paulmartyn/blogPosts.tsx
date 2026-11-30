@@ -46,6 +46,171 @@ import { BLOG_ART } from "./blogArt";
  */
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "self-build-infill-plots-cranleigh",
+    title: "Self-build and infill plots in Cranleigh: what the settlement boundary and neighbourhood plan mean for a new house",
+    category: "Planning & surveys",
+    date: "2026-11-30",
+    seoTitle: "Self-Build Plots In Cranleigh: What The Boundary Decides",
+    metaDescription:
+      "A Cranleigh self-build plot lives or dies on the settlement boundary, the neighbourhood plan, a 2026 biodiversity net gain change, and the CIL exemption.",
+    excerpt:
+      "A garden or paddock plot in Cranleigh can look straightforward until you check the settlement boundary, the neighbourhood plan and a biodiversity net gain rule that changed in August 2026. What a genuine infill plot needs settled before the first drawing is paid for.",
+    imageAlt:
+      "Illustration of a village edge split by a dashed amber settlement boundary line: on the left, inside the boundary, an existing brick house stands next to a dashed outline of a proposed self-build house with a green tick marked 'inside — acceptable in principle', and on the right, outside the boundary, a lone tree with roots reaching into the soil stands beside a red cross marked 'outside — countryside, exceptions only'",
+    related: [
+      "cranleigh-settlement-boundary",
+      "cranleigh-neighbourhood-plan-householders",
+      "building-on-weald-clay-cranleigh-footings",
+    ],
+    body: [
+      {
+        type: "takeaways",
+        items: [
+          "An infill or self-build plot in Cranleigh is judged first by one line on Waverley's map: the **settlement boundary**. Inside it, **Policy DM13** treats new housing as acceptable in principle; outside it, the position is the opposite.",
+          "Since the **Cranleigh Neighbourhood Plan was made on 15 July 2024**, a new single house here is tested against local policy too — a document most plot-owners have never opened.",
+          "You don't have to join Waverley's **self-build register** to apply for permission, but it's what forces the council to release enough permissions to meet demand within **three years** — and checking eligibility costs nothing.",
+          "**Biodiversity net gain changed for self-builders on 6 August 2026.** The exemption that used to cover a single plot outright was withdrawn; most small sites now rely on a new **0.2-hectare** exemption, unless a priority habitat is present.",
+          "Build it yourself and the **CIL exemption can bring the levy to nil** — but only if the right form is acknowledged before the first spade goes in. Miss that step and the full charge, easily a five-figure sum, is payable immediately with no appeal.",
+        ],
+      },
+      {
+        type: "p",
+        text: "We get this call from two kinds of people: someone who's just been left, or bought cheaply, a strip of garden or paddock corner at the edge of a Cranleigh plot and wants to know if they can put a house on it, and someone who already holds outline permission and wants to know what it'll cost to build their own home rather than buy one off a developer's plan. Both start in the same place — not the design, but one line drawn on Waverley's map.",
+      },
+      {
+        type: "p",
+        text: "A self-build or infill plot lives or dies on planning policy before it reaches a builder, and Cranleigh is an unusually well-documented example of why. The parish got its own neighbourhood plan in 2024, the national rules on habitat loss changed again in August 2026, and the levy funding roads and school places carries an exemption for people building their own home — provided the right form is filed on the right day. Get any one wrong and a straightforward-looking plot stalls for a season.",
+      },
+      { type: "h2", text: "What actually counts as an infill plot in Cranleigh, and where can you build one?" },
+      {
+        type: "p",
+        text: "Waverley doesn't zone land street by street; it draws a **settlement boundary** around each built-up area, and that line is the biggest factor in whether a new house gets permission at all. Inside Cranleigh's boundary, **Policy DM13 of the Waverley Local Plan Part 2** treats new residential development as acceptable in principle, subject to the rest of the plan — design, parking, trees, drainage and the effect on neighbours. Outside it, the position reverses: a short list of exceptions an ordinary self-build doesn't fall into.",
+      },
+      {
+        type: "p",
+        text: "That's the practical difference between an infill plot and a field. A garden, a paddock corner or a gap between two houses only behaves like a building plot if it sits inside the boundary; the same-sized plot a field's width outside it needs a genuine agricultural dwelling or exception-site case, neither of which a private self-build qualifies for. The line has moved before and can move again as the Local Plan Part 2 is reviewed — see [Cranleigh's settlement boundary](/blog/cranleigh-settlement-boundary) for how to find out which side you're on.",
+      },
+      { type: "h2", text: "Does the Cranleigh Neighbourhood Plan help a new single house, or make it harder?" },
+      {
+        type: "p",
+        text: "Since it was made on **15 July 2024**, the **Cranleigh Neighbourhood Plan** sits alongside Waverley's Local Plan as part of the statutory development plan, and a self-build application here is weighed against both together. For an infill plot that usually means more detail to satisfy: local character, the spacing and scale of existing plots, and the gaps between buildings that give the village its edge.",
+      },
+      {
+        type: "p",
+        text: "It isn't automatically bad news. A plan written by people who live with the result tends to be specific about what a new house in a particular street should look like, which cuts both ways: a scheme respecting the plot sizes and building lines around it has a locally written document on its side; one that doesn't has a harder case to answer than under borough policy alone. More in [the Cranleigh Neighbourhood Plan](/blog/cranleigh-neighbourhood-plan-householders).",
+      },
+      { type: "h2", text: "Do I need to join Waverley's self-build register before I apply?" },
+      {
+        type: "p",
+        text: "No — you can submit a planning application for your own plot without joining a register. What the **Self-build and Custom Housebuilding Register**, kept by every council under the Self-build and Custom Housebuilding Act 2015, actually does is force Waverley's hand: the council has a duty to grant enough permissions for serviced plots to meet demand recorded on the register within **three years**.",
+      },
+      {
+        type: "p",
+        text: "Waverley's register carries a local connection test, set under the 2016 regulations: broadly, having lived in the borough for at least three of the previous five years, or having a close relative there for five. None of that stops someone without a local connection applying for permission on a plot they already own — it only governs who counts toward demand. Joining costs nothing, and it's free leverage over a council required to act on the numbers.",
+      },
+      { type: "h2", text: "Will my plot need a biodiversity net gain assessment?" },
+      {
+        type: "p",
+        text: "Probably, and this is the one that's changed most recently. **Biodiversity net gain** became mandatory for almost all new planning permissions under the Environment Act 2021, requiring a measurable **10%** improvement in habitat value. Self-build and custom-build housing was one of the original exemptions — up to nine dwellings, on a site no bigger than 0.5 hectares, built exclusively as self-build, skipped the calculation altogether.",
+      },
+      {
+        type: "p",
+        text: "That exemption was withdrawn for new applications from **6 August 2026**, under gov.uk's updated guidance on biodiversity net gain exempt developments. A scheme submitted on or after that date no longer qualifies automatically; most ordinary plots instead rely on a newer exemption for sites under **0.2 hectares** — but that doesn't apply if a recognised priority habitat is present, in which case a full net gain plan is required regardless of size. Applications submitted before 6 August 2026 keep the old exemption even if decided later.",
+      },
+      {
+        type: "table",
+        caption: "Biodiversity net gain and a Cranleigh self-build plot",
+        head: ["", "Before 6 Aug 2026", "From 6 Aug 2026"],
+        rows: [
+          ["Self-build exemption", "Automatic, up to 9 dwellings, under 0.5ha", "Withdrawn"],
+          ["Small plot relies on", "The self-build exemption", "New 0.2ha exemption, unless priority habitat present"],
+          ["Priority habitat present", "Not relevant", "Full net gain plan required, whatever the size"],
+        ],
+      },
+      {
+        type: "p",
+        text: "On an ordinary Cranleigh garden plot that's good news — most gardens and paddocks are well under 0.2 hectares and hold nothing a habitat survey would flag. The exception is the kind of plot a self-builder is often drawn to: an overgrown corner with mature hedgerow, a pond or unmanaged scrub. Get that checked before relying on the small-site exemption, not after a refusal.",
+      },
+      { type: "h2", text: "What will the Community Infrastructure Levy cost me, and how do I avoid it?" },
+      {
+        type: "p",
+        text: "Waverley charges the **Community Infrastructure Levy** on most new residential floorspace, under its own charging schedule — check the council's current indexed rate before budgeting. What matters more for an ordinary self-build is the exemption: the **CIL Regulations 2010** let someone genuinely building their own home claim whole-house self-build relief, bringing the charge to nil.",
+      },
+      {
+        type: "p",
+        text: "The exemption carries two conditions that trip people up more than the application itself. First, a Commencement Notice has to be submitted and acknowledged before the first material operation on site. Second, the claimant has to own and occupy the finished house as their main residence for **three years**; selling or letting it inside that window triggers the full charge, registered against the land as a legal charge.",
+      },
+      {
+        type: "quote",
+        text: "We've had clients ring up mid-groundworks asking about the self-build exemption, assuming it's claimed at completion, like a grant. It isn't. If the form isn't in and acknowledged before anyone's turned a sod, the exemption is gone for good and the full levy lands on a brand new house with no appeal. It's the easiest cost on a self-build to avoid, and the easiest to miss, because it happens before the part everyone's excited about.",
+        attribution: "Paul Martyn, P Martyn Co Ltd",
+      },
+      {
+        type: "callout",
+        title: "The saving",
+        text: "Getting the self-build exemption acknowledged before groundworks start keeps the Community Infrastructure Levy at nil on a new house. Miss that step and it's lost for good: the full charge becomes payable immediately, calculated on every square metre of new floorspace, typically tens of thousands of pounds on an ordinary plot. It's a form, not a redesign — the cheapest thing on this list to get right.",
+      },
+      { type: "h2", text: "What should I budget for the build itself, and what's different about the ground here?" },
+      {
+        type: "p",
+        text: "Once planning, net gain and the levy are settled, the build prices the same way any new house does: on floor area. Our new-build rate — the figure underpinning [our Surrey house extension cost guide](/guides/house-extension-costs-surrey) — runs at **£2,700 per m²**, against **£2,700–£3,100 per m²** for a single-storey extension. An infill plot, with foundations and services from scratch, is rarely cheaper once you add a drainage connection, a driveway and a full structural design — but it buys a layout nobody's lived in before.",
+      },
+      {
+        type: "table",
+        caption: "Typical costs on a Cranleigh self-build or infill plot",
+        head: ["Item", "Guide figure", "Notes"],
+        rows: [
+          ["New build construction", "£2,700 per m²", "Shell to fit-out; get a site-specific quote once designed"],
+          ["Structural engineer", "£1,500 – £3,000", "More on Weald clay or near mature trees"],
+          ["Party wall surveyor", "from £1,000", "Only if the plot shares a wall or foundations with a neighbour"],
+          ["Planning application (new dwelling)", "Check Planning Portal's fee", "Higher band than the £548 householder fee"],
+          ["CIL self-build exemption", "Nil, if claimed correctly", "Full charge if not acknowledged before work starts"],
+        ],
+      },
+      {
+        type: "p",
+        text: "The ground matters as much as the paperwork. Cranleigh sits on the **Weald clay of the Low Weald** — stiff, fissured and prone to shrink-swell near mature trees — which sets foundation depth on a new build just as on an extension. A mature oak or willow near a boundary can push a design from a standard strip footing to a piled or deep trench-fill solution, a call to make at design stage, not once footings are being dug. More in [the tree in your garden sets your foundation depth](/blog/trees-and-foundation-depth-cranleigh) and [building on the Weald clay around Cranleigh](/blog/building-on-weald-clay-cranleigh-footings).",
+      },
+      {
+        type: "p",
+        text: "None of this is a reason to rule out a plot that looks right. It's a reason to check the boundary, the neighbourhood plan, the net gain position and the levy exemption in that order, before paying for a design that a line on a map or a missed form could undo. It's exactly the kind of question worth putting to [builders in Cranleigh](/areas/cranleigh) who've taken an infill plot through the process before, rather than finding out which applies once the mower's already been sold.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I build a new house in my garden in Cranleigh?",
+        answer:
+          "Possibly, if the garden sits inside Waverley's settlement boundary, where Policy DM13 of the Local Plan Part 2 treats new housing as acceptable in principle, subject to the rest of the plan — design, access, trees, drainage and the effect on neighbours. Outside the boundary, the starting position is the opposite, and an ordinary self-build rarely qualifies for one of the exceptions that apply in the countryside.",
+      },
+      {
+        question: "Do I need to join a self-build register before I can apply for planning permission?",
+        answer:
+          "No. You can apply for planning permission on your own plot without being on any register. Waverley's Self-build and Custom Housebuilding Register instead measures demand for serviced plots across the borough, and puts the council under a duty to grant enough permissions to meet that demand within three years — it's worth joining because it's free, not because it's required to apply.",
+      },
+      {
+        question: "Will I have to pay the Community Infrastructure Levy on a self-build home?",
+        answer:
+          "Not if the self-build exemption is claimed correctly: a Commencement Notice has to be submitted and acknowledged before any work starts on site, and the finished house has to be owned and lived in as the main residence for three years afterwards. Miss the timing and the full levy becomes payable immediately, with no right of appeal.",
+      },
+      {
+        question: "Does a single self-build house need a biodiversity net gain assessment?",
+        answer:
+          "It's more likely to now than it was before. The exemption that used to cover self-build and custom-build housing outright was withdrawn for new planning applications from 6 August 2026. Most small plots instead rely on a newer exemption for sites under 0.2 hectares, which doesn't apply if the site holds a recognised priority habitat — in that case a full net gain plan is needed regardless of size.",
+      },
+      {
+        question: "How much does it cost to build a new house in Cranleigh?",
+        answer:
+          "As a guide, construction runs from around £2,700 per m² for a straightforward new build, before a structural engineer's fee of £1,500–£3,000 and the full planning application fee for a new dwelling, which sits in a different, higher band than the £548 fee for a householder extension. Every plot varies with ground conditions and access, so treat this as a starting point for a site-specific quote, not a fixed price.",
+      },
+      {
+        question: "What's the difference between an infill plot and a plot with outline planning permission already?",
+        answer:
+          "An infill plot with no permission at all needs the full planning case made from scratch — the settlement boundary, the neighbourhood plan and design policies all have to be satisfied before anything else is confirmed. A plot already holding outline permission has had that principle established, usually leaving a reserved matters application to settle the detailed design, a shorter and more predictable step — though the biodiversity net gain and CIL positions still need checking against today's rules rather than the date the outline permission was granted.",
+      },
+    ],
+    art: BLOG_ART["self-build-infill-plots-cranleigh"],
+  },
+  {
     slug: "epc-rating-what-it-actually-measures",
     title: "What an EPC rating actually measures, and why it matters before you renovate",
     category: "Insulation & energy",
@@ -6706,7 +6871,7 @@ export const BLOG_POSTS: BlogPost[] = [
     related: [
       "cranleigh-settlement-boundary",
       "cranleigh-conservation-area-consent",
-      "extension-value-cranleigh",
+      "self-build-infill-plots-cranleigh",
     ],
     body: [
       {

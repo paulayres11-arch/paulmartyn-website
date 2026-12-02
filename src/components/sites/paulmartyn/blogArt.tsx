@@ -16,6 +16,82 @@ import type { ReactNode } from "react";
  * corner, per the blog brief.
  */
 export const BLOG_ART: Record<string, ReactNode> = {
+  "drainage-soakaways-weald-clay-cranleigh": (
+      <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="dswSky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#cfe3ee" /><stop offset="1" stopColor="#eff4f7" />
+          </linearGradient>
+          <linearGradient id="dswGrass" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#8fb86a" /><stop offset="1" stopColor="#6d9a4e" />
+          </linearGradient>
+          <linearGradient id="dswTopsoil" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#8a6a4c" /><stop offset="1" stopColor="#6c5038" />
+          </linearGradient>
+          <linearGradient id="dswClay" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#a68f63" /><stop offset="1" stopColor="#7d6a46" />
+          </linearGradient>
+          <linearGradient id="dswRoof" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#8b5a49" /><stop offset="1" stopColor="#6a4034" />
+          </linearGradient>
+          <linearGradient id="dswBrick" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#c58462" /><stop offset="1" stopColor="#9d6044" />
+          </linearGradient>
+          <linearGradient id="dswWater" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#6fb3d8" stopOpacity=".85" /><stop offset="1" stopColor="#2f78a3" stopOpacity=".9" />
+          </linearGradient>
+        </defs>
+
+        <rect width="400" height="170" fill="url(#dswSky)" />
+        <text x="24" y="30" fontFamily="Helvetica,Arial,sans-serif" fontSize="15" fontWeight="700" fill="#1f2a30">Where does the rain actually go?</text>
+        <text x="24" y="49" fontFamily="Helvetica,Arial,sans-serif" fontSize="11" fill="#5d7078">On Weald clay, test before you dig</text>
+
+        {/* ground layers: grass, topsoil, clay with fissures */}
+        <rect x="0" y="170" width="400" height="40" fill="url(#dswGrass)" />
+        <rect x="0" y="210" width="400" height="45" fill="url(#dswTopsoil)" />
+        <rect x="0" y="255" width="400" height="45" fill="url(#dswClay)" />
+        <path d="M30 255 q6 14 -4 28 M120 255 q-8 16 4 30 M300 255 q8 15 -2 28 M360 255 q-6 14 6 28" stroke="#5c4a2c" strokeWidth="1.3" fill="none" opacity=".55" />
+        <text x="8" y="268" fontFamily="Helvetica,Arial,sans-serif" fontSize="7.6" fontWeight="700" fill="#44392a" letterSpacing=".3">WEALD CLAY — SLOW TO DRAIN</text>
+
+        {/* house, gutter and downpipe feeding underground */}
+        <path d="M18 112 L54 76 L90 112 Z" fill="url(#dswRoof)" />
+        <rect x="26" y="112" width="56" height="58" fill="url(#dswBrick)" stroke="#7a4a34" strokeWidth="1.3" />
+        <rect x="34" y="130" width="13" height="13" fill="#eef1f2" stroke="#6a4034" strokeWidth="1" />
+        <rect x="86" y="108" width="6" height="6" fill="#e3e8ea" stroke="#6a4034" strokeWidth=".8" />
+        <path d="M92 111 h8" stroke="#6a4034" strokeWidth="2" />
+        <rect x="96" y="111" width="5" height="100" fill="#7c8a90" stroke="#4a585e" strokeWidth="1" />
+        <path d="M98 211 q0 20 26 20 h34" stroke="#7c8a90" strokeWidth="5" fill="none" />
+
+        {/* percolation test hole, dashed, with a small tape measure */}
+        <rect x="118" y="214" width="26" height="36" fill="#cfe3ee" opacity=".55" stroke="#1f2a30" strokeWidth="1.4" strokeDasharray="3 2" />
+        <path d="M131 214 v36" stroke="#1f2a30" strokeWidth="1" strokeDasharray="1.5 2" />
+        <rect x="150" y="212" width="5" height="40" fill="#e08a2b" />
+        <path d="M150 220 h5 M150 230 h5 M150 240 h5" stroke="#1f2a30" strokeWidth="1" />
+        <text x="131" y="206" fontFamily="Helvetica,Arial,sans-serif" fontSize="7" fontWeight="700" fill="#44515a" textAnchor="middle">PERCOLATION TEST</text>
+        <text x="131" y="196" fontFamily="Helvetica,Arial,sans-serif" fontSize="6.6" fill="#5d7078" textAnchor="middle">(BRE Digest 365)</text>
+
+        {/* soakaway crate, surrounded by gravel, with pooling water because clay won't absorb it */}
+        <rect x="190" y="235" width="74" height="34" fill="#dfe6e8" stroke="#44515a" strokeWidth="1.5" />
+        <path d="M190 246 h74 M190 258 h74 M203 235 v34 M217 235 v34 M231 235 v34 M245 235 v34 M259 235 v34" stroke="#8c9aa0" strokeWidth="1" />
+        <circle cx="182" cy="268" r="2.6" fill="#b9b2a0" /><circle cx="272" cy="240" r="2.6" fill="#b9b2a0" /><circle cx="266" cy="272" r="2.6" fill="#b9b2a0" /><circle cx="186" cy="238" r="2.6" fill="#b9b2a0" /><circle cx="278" cy="258" r="2.6" fill="#b9b2a0" />
+        <path d="M184 240 q43 -14 86 0 q4 14 0 28 q-43 14 -86 0 q-4 -14 0 -28 Z" fill="url(#dswWater)" />
+        <text x="227" y="257" fontFamily="Helvetica,Arial,sans-serif" fontSize="6.4" fontWeight="700" fill="#eef4f7" textAnchor="middle">WATER POOLS —</text>
+        <text x="227" y="265" fontFamily="Helvetica,Arial,sans-serif" fontSize="6.4" fontWeight="700" fill="#eef4f7" textAnchor="middle">CLAY WON&apos;T DRAIN IT</text>
+
+        {/* overflow pipe running off to watercourse / sewer as last resort */}
+        <path d="M264 248 h110" stroke="#7c8a90" strokeWidth="5" fill="none" />
+        <path d="M368 248 l10 -5 v10 Z" fill="#7c8a90" />
+        <text x="310" y="238" fontFamily="Helvetica,Arial,sans-serif" fontSize="6.6" fontWeight="700" fill="#44392a" textAnchor="middle">OVERFLOW: WATERCOURSE,</text>
+        <text x="310" y="246" fontFamily="Helvetica,Arial,sans-serif" fontSize="6.6" fontWeight="700" fill="#44392a" textAnchor="middle">THEN SEWER — LAST RESORT</text>
+
+        <rect y="300" width="400" height="100" fill="#1f2a30" />
+        <text x="24" y="324" fontFamily="Helvetica,Arial,sans-serif" fontSize="13.5" fontWeight="700" fill="#e8e4dc">Drainage and soakaways for a Cranleigh extension</text>
+        <text x="24" y="346" fontFamily="Helvetica,Arial,sans-serif" fontSize="10.1" fill="#8fa0a8">A percolation test decides the design before the first spade goes in</text>
+        <text x="24" y="365" fontFamily="Helvetica,Arial,sans-serif" fontSize="9.8" fill="#8fa0a8">Then: Approved Document H&apos;s hierarchy, and Waverley&apos;s SuDS checks for smaller sites</text>
+        <text x="24" y="384" fontFamily="Helvetica,Arial,sans-serif" fontSize="9.4" fill="#8fa0a8">Source: Building Regulations Approved Document H; BRE Digest 365; Surrey CC (LLFA)</text>
+        <text x="376" y="392" fontFamily="Helvetica,Arial,sans-serif" fontSize="10" fontWeight="700" fill="#e08a2b" letterSpacing="1.3" textAnchor="end">PAUL MARTYN</text>
+      </svg>
+  ),
   "self-build-infill-plots-cranleigh": (
       <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
         <defs>

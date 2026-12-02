@@ -46,6 +46,149 @@ import { BLOG_ART } from "./blogArt";
  */
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "drainage-soakaways-weald-clay-cranleigh",
+    title:
+      "Drainage and soakaways for a Cranleigh extension: SuDS rules and why the Weald clay makes them harder to design",
+    category: "Foundations",
+    date: "2026-12-02",
+    seoTitle: "Soakaways In Cranleigh: Why Weald Clay Changes The Design",
+    metaDescription:
+      "A Cranleigh extension's rainwater has to pass a soakaway test first, under Approved Document H — and Weald clay often fails it. What that means for your design and budget.",
+    excerpt:
+      "Building Regulations put a soakaway ahead of a sewer connection for a reason, but Cranleigh's Weald clay often won't take the water fast enough to make one work on its own. What the percolation test decides, and what it costs to find that out too late.",
+    imageAlt:
+      "Cross-section illustration of a Cranleigh garden: a house's gutter and downpipe feed an underground soakaway crate, but a band of Weald clay beneath it is shown blocking drainage, with water pooling around the crate and an overflow pipe running off to a watercourse or sewer as a last resort, next to a dashed percolation test hole",
+    related: [
+      "building-on-weald-clay-cranleigh-footings",
+      "cranleigh-driveways-permeable-paving-dropped-kerbs",
+      "septic-tanks-private-drainage-cranleigh",
+    ],
+    body: [
+      {
+        type: "takeaways",
+        items: [
+          "Planning permission for a Cranleigh extension is one hurdle; where the rainwater off the new roof actually goes is another, and it's decided by **Building Regulations Approved Document H**, not by the planning drawings.",
+          "The regulations set a hierarchy: a **soakaway or other infiltration system** comes first, where practicable, then a watercourse, then a sewer — in that order, not whichever is cheapest to connect to.",
+          "Cranleigh sits on the **Weald clay of the Low Weald**, exactly the ground that makes a soakaway hardest to get working. A **percolation test**, to BRE Digest 365, tells you before you dig whether infiltration is realistic at all.",
+          "An ordinary extension almost never counts as **'major development'** under the NPPF's 10-dwelling/0.5-hectare threshold, so the formal SuDS approval process built new estates go through doesn't apply directly — but Waverley's validation checklist and Surrey County Council's non-major drainage guidance still expect a proper surface water strategy.",
+          "Book the percolation test at design stage, not after the soakaway's dug. On Weald clay, a failed test can mean a different, more expensive drainage solution and weeks lost to a revised submission.",
+        ],
+      },
+      {
+        type: "p",
+        text: "We get called in more than you'd think once the roof's already on: a neighbour complaining their lawn's gone soft, water backing up against a new extension's own wall, a soakaway that fills in winter and never quite drains by spring. None of it's usually a building fault — it's a drainage decision nobody made properly before the extension went up, because the planning drawings showed a lovely new kitchen and said nothing about where an extra roof's worth of rainwater was going to go.",
+      },
+      {
+        type: "p",
+        text: "Add a single-storey extension to a typical Cranleigh house and you can easily add twenty to thirty square metres of new roof, patio or hardstanding that used to be lawn. Every bit of that is now impermeable, and every drop of rain that used to soak into the ground where it fell now has somewhere specific it has to go instead — which is exactly the question Approved Document H, and on Cranleigh's clay a simple test with a spade and a tape measure, are there to answer before the contract's signed.",
+      },
+      { type: "h2", text: "Where does my extension's rainwater legally have to go?" },
+      {
+        type: "p",
+        text: "**Approved Document H** to the Building Regulations sets a hierarchy for where rainwater from a new roof, patio or driveway is allowed to go, and it applies whether or not the extension itself needed planning permission. The order runs: an adequate **soakaway or other infiltration system** first, where one is reasonably practicable; then a watercourse; then, only if neither of those will work, a sewer. Building control is checking that order was actually followed, not just that the water goes somewhere.",
+      },
+      {
+        type: "p",
+        text: "That ranking exists because a sewer is a shared, finite resource. Every roof piped straight into the public surface water sewer instead of soaking away on its own plot adds to the load that sewer has to carry in a storm — part of why so many older systems struggle in heavy rain. If your plot isn't on mains drainage at all, the same hierarchy still applies to rainwater even though foul waste is a separate question; see [septic tanks and private drainage for Cranleigh homes](/blog/septic-tanks-private-drainage-cranleigh) for that side of it.",
+      },
+      { type: "h2", text: "Why does Weald clay make a soakaway harder to design here?" },
+      {
+        type: "p",
+        text: "This is the part a national guide written for sandy Hampshire heathland won't tell you. Cranleigh sits on the **Weald clay of the Low Weald** — stiff, fissured ground that is slow to let water through and prone to shrink and swell around mature trees, as covered in [building on the Weald clay around Cranleigh](/blog/building-on-weald-clay-cranleigh-footings). That's exactly the kind of ground a soakaway struggles with, because a soakaway only works if the surrounding soil can actually absorb the water fast enough to empty between storms.",
+      },
+      {
+        type: "p",
+        text: "The way you find out is a **percolation test**, carried out to **BRE Digest 365**, the long-standing reference most building control officers and drainage designers still use for sizing a soakaway. A test hole is dug to the planned depth, filled with water and timed as it drains away; the result tells you how large a soakaway needs to be, or whether infiltration is realistic on that plot at all. On a lot of Cranleigh ground, particularly anywhere the clay sits close to the surface, the test comes back slow enough that a standard soakaway can't cope with the volume a full roof will shed in a downpour.",
+      },
+      { type: "h2", text: "What happens if the percolation test fails?" },
+      {
+        type: "p",
+        text: "It doesn't mean the extension can't be built — it means the drainage design changes. The usual fallback is an **attenuation system**: a larger underground tank or crate run that holds rainwater back and releases it slowly through a flow control device, with a controlled overflow into a watercourse or, last of all, a sewer. That costs more and takes up more garden than a simple soakaway, and on some plots needs a bigger excavation than the extension itself — exactly why finding this out before the drawings are finalised matters more than finding it out once groundworks have started.",
+      },
+      {
+        type: "quote",
+        text: "We had a job last year where the plot looked straightforward on paper and the client already had quotes assuming a simple soakaway. The percolation test came back so slow on the clay that a standard soakaway would have needed to be the size of a small swimming pool to cope. We redesigned it as an attenuation tank with a controlled overflow before anyone broke ground — it cost more than the soakaway would have, but a fraction of what digging the whole thing out again halfway through the job would have cost, and it didn't delay the build by a single day, because we knew before we started.",
+        attribution: "Paul Martyn, P Martyn Co Ltd",
+      },
+      {
+        type: "callout",
+        title: "The saving",
+        text: "A percolation test costs roughly £150–£400 and takes an afternoon. Skip it, dig a soakaway that won't drain on Weald clay, and you're looking at digging it back out, fitting an attenuation tank instead, and typically two to four weeks lost waiting for a revised drainage scheme to go back through building control — on top of whatever the redesign itself costs. The test is the cheapest insurance on the whole job.",
+      },
+      { type: "h2", text: "Does my Cranleigh extension need a SuDS assessment, or is that only for big developments?" },
+      {
+        type: "p",
+        text: "The full sustainable drainage requirements attached to new housing estates are aimed at what the National Planning Policy Framework calls **'major development'** — 10 or more dwellings, or a site of half a hectare or more. An ordinary extension doesn't meet that definition, so the formal SuDS approval process new estates go through doesn't apply directly to a Cranleigh householder project.",
+      },
+      {
+        type: "p",
+        text: "That doesn't mean nobody's checking. **Surrey County Council**, as the area's Lead Local Flood Authority, publishes separate non-major drainage guidance that still expects a proposal to demonstrate it won't increase flood risk even below the major-development threshold, and **Waverley's** own planning validation checklist can ask for a surface water drainage strategy on smaller applications too — particularly where a meaningful area of new hardstanding is involved, which is worth bearing in mind alongside [permeable paving for a Cranleigh driveway](/blog/cranleigh-driveways-permeable-paving-dropped-kerbs). Nationally, the stricter statutory SuDS regime under Schedule 3 of the Flood and Water Management Act 2010 still hasn't been switched on in England — Defra reiterated in 2026 that it remains committed to doing so — so it's today's lighter-touch rules that actually apply to your extension, not the ones still awaiting commencement.",
+      },
+      { type: "h2", text: "Where can a soakaway actually go on a Cranleigh plot?" },
+      {
+        type: "p",
+        text: "This is the practical catch on a lot of Cranleigh gardens, especially the smaller plots around the older parts of the village. Guidance commonly applied by building control keeps a soakaway at least **5 metres** from any building, to avoid undermining foundations, and at least **2.5 metres** from a boundary, to avoid flooding a neighbour's land instead of your own. On a modest rear garden with a new single-storey extension eating into the space, those two distances alone can rule out more of the plot than you'd expect, before you've even reached the percolation test — which is exactly when an attenuation tank, discussed above, tends to become the realistic answer instead.",
+      },
+      { type: "h2", text: "What should I budget, and when should I book the percolation test?" },
+      {
+        type: "p",
+        text: "These are general guide figures from current UK trade cost data, not a quote — get a site-specific price once the ground's actually been tested.",
+      },
+      {
+        type: "table",
+        caption: "Typical costs and timing for drainage on a Cranleigh extension",
+        head: ["Item", "Guide figure", "Notes"],
+        rows: [
+          ["Percolation test (BRE Digest 365)", "£150 – £400", "Book at design stage, before the drainage is finalised"],
+          ["Simple soakaway (crate system)", "£1,500 – £4,000", "Wide range — depends on depth and the test result"],
+          ["Attenuation tank, where infiltration fails", "from £1,000 – £3,000+ extra", "Needed when Weald clay won't take the volume"],
+          ["Building control sign-off", "£200 – £400", "Often quoted separately — check it's included"],
+        ],
+      },
+      {
+        type: "p",
+        text: "Book the percolation test alongside your structural engineer, at design stage, not after the planning application has gone in. A failed test rarely stops an extension going ahead, but it can change the drainage design — and changing a drainage design after building control has already approved a scheme means a resubmission and a wait, not a quick tweak on site.",
+      },
+      {
+        type: "p",
+        text: "Getting the drainage right the first time is one of those jobs that's invisible when it's done properly and expensive when it isn't, which is exactly why it's worth raising with [builders in Cranleigh](/areas/cranleigh) who've already tested the ground on the clay nearby, rather than finding out the hard way once the extension's finished and the first wet winter arrives.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Does my extension need planning permission for drainage, or is that separate from the building work?",
+        answer:
+          "Drainage is governed separately, by the Building Regulations rather than planning permission. Approved Document H sets the rules for where a roof's or a patio's rainwater can go, and that applies to an extension built under permitted development just as much as one that needed a full planning application.",
+      },
+      {
+        question: "Can I just connect my new extension's gutters to the existing drains?",
+        answer:
+          "Sometimes, if the existing system has the capacity and a suitable connection point — but Approved Document H's hierarchy puts an infiltration system such as a soakaway ahead of a sewer connection where one is practicable, so building control will usually expect you to have ruled out a soakaway first, not simply tapped into what's already there.",
+      },
+      {
+        question: "Why does a soakaway sometimes not work on Cranleigh ground?",
+        answer:
+          "Cranleigh sits on the Weald clay of the Low Weald, which is stiff and slow to let water through. A percolation test, carried out to BRE Digest 365, measures how quickly a test hole empties on your specific plot; on clay it often shows that a standard soakaway can't cope with the volume, which is why the test needs doing before the drainage design is finalised, not after.",
+      },
+      {
+        question: "Do I need a SuDS (sustainable drainage) assessment for a house extension?",
+        answer:
+          "The full sustainable drainage requirements that apply to new housing estates are aimed at 'major development' — 10 or more dwellings, or a site of half a hectare or more — so an ordinary extension doesn't trigger them automatically. Waverley's own validation checklist and Surrey County Council's non-major drainage guidance can still expect a surface water strategy for smaller schemes, particularly where a significant area of new hardstanding is involved, so it's worth checking before you submit.",
+      },
+      {
+        question: "How much does a soakaway cost for a Cranleigh extension?",
+        answer:
+          "As a general guide, a percolation test runs to roughly £150–£400, and a standard crate-system soakaway installation to around £1,500–£4,000, with building control sign-off often charged separately at £200–£400. Costs vary with how deep the test shows you need to go and how far the soakaway has to sit from the house and boundary, so treat these as a starting point rather than a quote.",
+      },
+      {
+        question: "Where can a soakaway be positioned on a small garden?",
+        answer:
+          "Guidance commonly used by building control requires a soakaway to sit at least 5 metres from any building and at least 2.5 metres from a boundary, which on a modest Cranleigh plot can rule out more positions than you'd expect. It's worth checking this distance against your own garden before relying on a soakaway at all.",
+      },
+    ],
+    art: BLOG_ART["drainage-soakaways-weald-clay-cranleigh"],
+  },
+  {
     slug: "self-build-infill-plots-cranleigh",
     title: "Self-build and infill plots in Cranleigh: what the settlement boundary and neighbourhood plan mean for a new house",
     category: "Planning & surveys",
@@ -5025,6 +5168,7 @@ export const BLOG_POSTS: BlogPost[] = [
     imageAlt:
       "Illustration of a garden cutaway on Weald Clay showing cracked dry clay under a sunny sky on one side and swollen, wet clay under a rain cloud on the other, meeting beneath a house drawn with a stepped foundation joining a shallow old footing to a deeper new one",
     related: [
+      "drainage-soakaways-weald-clay-cranleigh",
       "cranleigh-driveways-permeable-paving-dropped-kerbs",
       "trees-and-foundation-depth-cranleigh",
       "structural-calculations-building-control",

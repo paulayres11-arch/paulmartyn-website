@@ -16,6 +16,81 @@ import type { ReactNode } from "react";
  * corner, per the blog brief.
  */
 export const BLOG_ART: Record<string, ReactNode> = {
+  "flood-risk-assessment-extensions": (
+      <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="fraSky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#8d9aa6" /><stop offset="1" stopColor="#c7d4da" />
+          </linearGradient>
+          <linearGradient id="fraZone1" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#9cc277" /><stop offset="1" stopColor="#7fa95f" />
+          </linearGradient>
+          <linearGradient id="fraZone2" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#d9c879" /><stop offset="1" stopColor="#c7ac5a" />
+          </linearGradient>
+          <linearGradient id="fraZone3" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#c98f5a" /><stop offset="1" stopColor="#a86c3f" />
+          </linearGradient>
+          <linearGradient id="fraWater" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#6fb3d8" /><stop offset="1" stopColor="#2c6f99" />
+          </linearGradient>
+          <linearGradient id="fraRoof" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#8b5a49" /><stop offset="1" stopColor="#6a4034" />
+          </linearGradient>
+          <linearGradient id="fraBrick" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#c58462" /><stop offset="1" stopColor="#9d6044" />
+          </linearGradient>
+        </defs>
+
+        <rect width="400" height="130" fill="url(#fraSky)" />
+        <text x="24" y="30" fontFamily="Helvetica,Arial,sans-serif" fontSize="15" fontWeight="700" fill="#1f2a30">Which band is your plot standing in?</text>
+        <text x="24" y="49" fontFamily="Helvetica,Arial,sans-serif" fontSize="11" fill="#48555c">Flood Zone decides whether you need an assessment at all</text>
+
+        {/* rain cloud over the high ground */}
+        <ellipse cx="88" cy="70" rx="42" ry="17" fill="#aeb9bf" opacity=".9" />
+        <ellipse cx="60" cy="78" rx="26" ry="13" fill="#9ca8ae" opacity=".9" />
+        <path d="M54 96 l-6 16 M78 98 l-6 18 M102 96 l-6 16" stroke="#cfe3ee" strokeWidth="2.4" strokeLinecap="round" opacity=".75" />
+
+        {/* hillside bands, high ground (zone 1) down to the watercourse (zone 3) */}
+        <rect x="0" y="130" width="400" height="58" fill="url(#fraZone1)" />
+        <rect x="0" y="188" width="400" height="50" fill="url(#fraZone2)" />
+        <rect x="0" y="238" width="400" height="38" fill="url(#fraZone3)" />
+        <path d="M0 276 Q70 262 140 276 T280 276 T400 268 V300 H0 Z" fill="url(#fraWater)" />
+        <path d="M30 282 q10 -6 20 0 q10 6 20 0 M140 286 q10 -6 20 0 q10 6 20 0 M260 280 q10 -6 20 0 q10 6 20 0" stroke="#bfe3f2" strokeWidth="1.6" fill="none" opacity=".65" />
+
+        <text x="16" y="150" fontFamily="Helvetica,Arial,sans-serif" fontSize="11" fontWeight="700" fill="#2f4a22" letterSpacing=".4">ZONE 1</text>
+        <text x="16" y="164" fontFamily="Helvetica,Arial,sans-serif" fontSize="7.6" fill="#375c28">low risk — FRA rarely needed</text>
+        <text x="16" y="208" fontFamily="Helvetica,Arial,sans-serif" fontSize="11" fontWeight="700" fill="#4a3a14" letterSpacing=".4">ZONE 2</text>
+        <text x="16" y="222" fontFamily="Helvetica,Arial,sans-serif" fontSize="7.6" fill="#5c4a1e">FRA needed — any size of extension</text>
+        <text x="300" y="256" fontFamily="Helvetica,Arial,sans-serif" fontSize="11" fontWeight="700" fill="#3a2410" textAnchor="end" letterSpacing=".4">ZONE 3</text>
+        <text x="300" y="270" fontFamily="Helvetica,Arial,sans-serif" fontSize="7.6" fill="#4a3014" textAnchor="end">FRA + sequential test may apply</text>
+
+        {/* house straddling the zone 2/3 boundary, set on a raised plinth */}
+        <path d="M212 196 L256 158 L300 196 Z" fill="url(#fraRoof)" />
+        <rect x="222" y="196" width="68" height="46" fill="url(#fraBrick)" stroke="#7a4a34" strokeWidth="1.3" />
+        <rect x="232" y="206" width="16" height="16" fill="#eef1f2" stroke="#6a4034" strokeWidth="1" />
+        <rect x="264" y="214" width="14" height="28" fill="#5b4530" stroke="#3a2c1c" strokeWidth="1" />
+        <rect x="216" y="242" width="80" height="10" fill="#8c98a0" stroke="#5b6670" strokeWidth="1" />
+
+        {/* dashed estimated flood level line reaching from the water up to just under the raised threshold */}
+        <path d="M296 248 H90" stroke="#1f2a30" strokeWidth="1.4" strokeDasharray="5 4" />
+        <text x="92" y="244" fontFamily="Helvetica,Arial,sans-serif" fontSize="7.2" fontWeight="700" fill="#1f2a30">ESTIMATED FLOOD LEVEL</text>
+        <path d="M296 252 v-6 M284 252 v-6" stroke="#e08a2b" strokeWidth="2.4" strokeLinecap="round" />
+        <text x="300" y="232" fontFamily="Helvetica,Arial,sans-serif" fontSize="6.6" fill="#e08a2b" textAnchor="end">floor raised above it</text>
+
+        {/* flood gauge post by the water, marked with past local high-water years */}
+        <rect x="52" y="226" width="5" height="54" fill="#e3e8ea" stroke="#1f2a30" strokeWidth="1.2" />
+        <path d="M52 246 h5 M52 260 h5 M52 272 h5" stroke="#1f2a30" strokeWidth="1" />
+        <text x="62" y="249" fontFamily="Helvetica,Arial,sans-serif" fontSize="6.4" fill="#1f2a30">1981</text>
+        <text x="62" y="263" fontFamily="Helvetica,Arial,sans-serif" fontSize="6.4" fill="#1f2a30">1979</text>
+
+        <rect y="300" width="400" height="100" fill="#1f2a30" />
+        <text x="24" y="326" fontFamily="Helvetica,Arial,sans-serif" fontSize="15" fontWeight="700" fill="#e8e4dc">Check the zone before the drawings, not after</text>
+        <text x="24" y="352" fontFamily="Helvetica,Arial,sans-serif" fontSize="12" fill="#8fa0a8">Zone 2 or 3 needs a Flood Risk Assessment, whatever size the extension is</text>
+        <text x="24" y="376" fontFamily="Helvetica,Arial,sans-serif" fontSize="9.6" fill="#8fa0a8">Source: gov.uk — Flood risk assessments: applying for planning permission</text>
+        <text x="376" y="392" fontFamily="Helvetica,Arial,sans-serif" fontSize="10" fontWeight="700" fill="#e08a2b" letterSpacing="1.3" textAnchor="end">PAUL MARTYN</text>
+      </svg>
+  ),
   "drainage-soakaways-weald-clay-cranleigh": (
       <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
         <defs>

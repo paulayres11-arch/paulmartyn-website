@@ -46,6 +46,176 @@ import { BLOG_ART } from "./blogArt";
  */
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "flood-risk-assessment-extensions",
+    title: "Flood risk and new extensions: what a Flood Risk Assessment covers",
+    category: "Planning & surveys",
+    date: "2026-12-04",
+    seoTitle: "Flood Risk Assessment For An Extension: Do You Need One?",
+    metaDescription:
+      "An extension in Flood Zone 2 or 3 needs a site-specific Flood Risk Assessment whatever size it is. What it has to cover, what it costs, and how to check your zone first.",
+    excerpt:
+      "Planning permission is one hurdle for an extension; the Environment Agency's own Flood Zone map is a separate one, and it doesn't care how small the job is. What a Flood Risk Assessment has to contain, and the ten-minute check that avoids a returned application.",
+    imageAlt:
+      "Illustration of a hillside cross-section running down to a watercourse, banded into Zone 1, Zone 2 and Zone 3, with a house built on a raised plinth straddling the Zone 2/3 boundary, a dashed estimated flood level line reaching the house's raised threshold, and a flood gauge post marked with past local flood years",
+    related: [
+      "drainage-soakaways-weald-clay-cranleigh",
+      "building-on-weald-clay-cranleigh-footings",
+      "cranleigh-driveways-permeable-paving-dropped-kerbs",
+    ],
+    body: [
+      {
+        type: "takeaways",
+        items: [
+          "An extension doesn't need to be large to need a **Flood Risk Assessment (FRA)** — in **Flood Zone 2 or 3**, a site-specific FRA is required for all development, extensions included, whatever route the planning application takes.",
+          "Flood Zone 1 usually needs no FRA at all, with three exceptions: a site of **one hectare or more**, a **Critical Drainage Area**, or a risk flagged by the council's own Strategic Flood Risk Assessment.",
+          "Check your zone on the **Flood Map for Planning** service, not the general 'check your long-term flood risk' tool most homeowners find first — that one is built for a different question and isn't accepted for a planning application.",
+          "A proper FRA follows a fixed checklist: the flood zone, the source of flooding, the **estimated flood level**, and the flood-resistant or flood-resilient measures the design includes — not a paragraph bolted onto a planning statement.",
+          "Cranleigh Waters and the Littlemead Brook have a flooding history going back to **1852**, with High Street flooding bad enough in 1979 and 1981 that the council built flood relief works — reason enough to check before assuming your plot is fine.",
+        ],
+      },
+      {
+        type: "p",
+        text: "We get the call about six months after the extension's finished, not before. The garden's underwater again, the new slab's made the puddle worse, and somebody's asking whether the drawings ever mentioned the brook at the end of the plot. Nobody sets out to build something that floods — it's just that \"flood risk\" sounds like someone else's problem, right up until the Environment Agency's own map says otherwise about your own garden.",
+      },
+      {
+        type: "p",
+        text: "A Flood Risk Assessment, or FRA, is the document that's supposed to catch this before the contract's signed. It isn't needed on every job — most Cranleigh extensions never trigger one — but where it is, it's needed regardless of how small the extension is or how straightforward the planning permission otherwise looks. Treating it as an afterthought is how a simple application comes back invalid.",
+      },
+      {
+        type: "p",
+        text: "This isn't a hypothetical risk for every postcode round here, either. Cranleigh Waters and the Littlemead Brook run through the parish, and between them they've got a flooding history that predates the motor car.",
+      },
+      { type: "h2", text: "Does my extension need a Flood Risk Assessment?" },
+      {
+        type: "p",
+        text: "Whether you need an FRA comes down to one thing: which **Flood Zone** your site sits in, checked against the Environment Agency's own map — not how big or small the extension is. Flood Zones 2 and 3 require a site-specific FRA for all development, including minor householder extensions, with no size exemption. A twenty-square-metre rear extension is treated the same as a much bigger scheme if it's standing in the same zone.",
+      },
+      {
+        type: "p",
+        text: "Flood Zone 1 catches people out the other way: most householder extensions here need no FRA at all, but three situations still require one — a site of **one hectare or more**; a **Critical Drainage Area**, flagged by the council or Environment Agency for a flooding history the main map doesn't capture; or where the council's own Strategic Flood Risk Assessment (Waverley's, prepared by AECOM, was updated November 2018) shows a future risk the national map hasn't caught up with, in which case the site is treated as Zone 2.",
+      },
+      {
+        type: "p",
+        text: "None of this turns on planning permission status. A garden room built as Permitted Development, with no planning application at all, can still sit in a zone that would have required an FRA had you applied — the Building Regulations haven't gone away just because planning has.",
+      },
+      { type: "h2", text: "How do I actually check which zone I'm in?" },
+      {
+        type: "p",
+        text: "This is the step that gets skipped because homeowners find the wrong government service. \"Check your long-term flood risk\" is useful for understanding whether a property might flood day to day, but it explicitly isn't the tool for a planning application. The service you need is the **Flood Map for Planning**, which gives the formal Flood Zone classification an FRA and a planning officer will actually work from.",
+      },
+      {
+        type: "p",
+        text: "Check it before you instruct an architect, not after the drawings are done — moving a WC six inches on a drawing is free; moving it once the foundations are in rarely is. Surrey County Council, as **Lead Local Flood Authority**, holds separate surface water and watercourse data outside the Environment Agency's main river and sea map, so a site can clear the Flood Zone test and still carry a real surface water risk worth checking too.",
+      },
+      {
+        type: "table",
+        caption: "Flood Zones, and what each means for an extension",
+        head: ["Flood Zone", "What it means", "FRA needed for a householder extension?"],
+        rows: [
+          [
+            "Zone 1",
+            "Less than 1-in-1,000 annual chance of river or sea flooding",
+            "Usually not — unless the site is 1 hectare+, in a Critical Drainage Area, or flagged by the council's own flood risk assessment",
+          ],
+          [
+            "Zone 2",
+            "Between 1-in-100 and 1-in-1,000 annual chance (river)",
+            "Yes — for all development, including minor and householder",
+          ],
+          [
+            "Zone 3a",
+            "1-in-100 or greater annual chance (river) / 1-in-200 (sea)",
+            "Yes — the sequential or exception test may also apply",
+          ],
+          [
+            "Zone 3b",
+            "Functional floodplain — land that has to flood somewhere",
+            "Yes — new building is rarely accepted here at all",
+          ],
+        ],
+      },
+      { type: "h2", text: "What does a site-specific Flood Risk Assessment actually have to contain?" },
+      {
+        type: "p",
+        text: "An FRA isn't a paragraph bolted onto a planning statement — gov.uk's own site-specific flood risk assessment checklist sets out what has to be in it, and a council can refuse an application if what's submitted doesn't cover it. At minimum: the site address and a description of the development; the confirmed Flood Zone; the source or sources of flooding being assessed (river, sea, surface water, groundwater, a sewer, a reservoir — often more than one); the **estimated flood level**, meaning the 1-in-100-year river level or 1-in-200-year tidal level; and what flood-resistant or flood-resilient measures the design includes.",
+      },
+      {
+        type: "p",
+        text: "That last point sits in **Approved Document C** of the Building Regulations, which covers resistance to contaminants and moisture and includes guidance on building more resilience into a design in a flood risk area. Flood-resistant construction tries to keep water out altogether, for shallow, short flooding; flood-resilient construction accepts water may get in and is designed to recover quickly — sockets and kitchen units set above a calculated level, non-return valves on drainage, solid rather than cavity construction below the flood line. On Cranleigh Waters, where flooding has historically been fast rather than slow, resilience matters as much as resistance.",
+      },
+      { type: "h2", text: "Do I need to pass the sequential test too?" },
+      {
+        type: "p",
+        text: "The **sequential test** is separate from the FRA: it asks whether reasonably available land at lower flood risk exists instead, and it lives in the National Planning Policy Framework rather than Building Regulations. It's aimed at major development and local plan allocations, not a homeowner extending the house they live in — there's rarely an \"alternative site\" question to ask of your own garden. The **exception test**, which follows for categories such as essential infrastructure in Zone 3, is even less likely to touch an ordinary extension — though the NPPF's December 2024 revision widened the sequential approach to cover flooding from any source, not just rivers and the sea, so a surface-water history shouldn't be waved away just because a site is nowhere near Cranleigh Waters itself.",
+      },
+      { type: "h2", text: "What does a Flood Risk Assessment cost, and what does it do to the timeline?" },
+      {
+        type: "p",
+        text: "There's no fixed national fee, because there's no fixed site: a consultant's price follows the flood zone, the site's size and how many flood sources need assessing, and a well-scoped householder FRA costs considerably less than a complex multi-source one written for a bigger scheme. Get a quote once you know your zone, and be wary of a brief pitched at a far more complex assessment than a single-storey extension needs — a proportionate FRA is cheaper and faster than an over-specified one.",
+      },
+      {
+        type: "p",
+        text: "Where it bites on programme is timing, not the FRA's own turnaround. An application submitted without a required FRA, or with one the Environment Agency's consultation finds inadequate, comes back invalid or gets recommended for refusal — which means resubmitting, with a second householder planning fee: **£548** from 1 April 2026, rising to roughly **£575** from 8 December 2026. Checking the Flood Map for Planning before a single drawing is instructed costs nothing and takes minutes; finding out from a returned application costs weeks and a repeated fee.",
+      },
+      {
+        type: "callout",
+        title: "The saving",
+        text: "A ten-minute check on the Flood Map for Planning service, before an architect's brief is even written, against the alternative — a second £548 (soon roughly £575) householder planning fee and several weeks of lost determination time when an application comes back invalid for a missing or inadequate Flood Risk Assessment.",
+      },
+      {
+        type: "quote",
+        text: "We've had the Environment Agency ask harder questions about a twenty-square-metre single-storey extension than some much bigger jobs get asked on a different street, purely because of where the plot sits against Cranleigh Waters. Check your flood zone before you fall in love with a layout — moving a WC six inches on a drawing is free; moving it once the foundations are in isn't.",
+        attribution: "Paul Martyn, P Martyn Co Ltd",
+      },
+      { type: "h2", text: "Building resilience in anyway — and why that matters more here than most postcodes" },
+      {
+        type: "p",
+        text: "Even on a site that clears the FRA threshold comfortably, some flood-resilient thinking at design stage is cheap insurance: sockets and consumer units set above likely flood height, drainage with non-return valves rather than straight gravity runs, solid rather than easily-ruined floor and wall build-ups. None of it costs much to specify at the drawing stage; most of it costs a great deal to retrofit afterwards.",
+      },
+      {
+        type: "p",
+        text: "Cranleigh's own record makes this a local point, not a generic one. The parish's flood history, documented in the Cranleigh Neighbourhood Plan's own flood risk evidence, goes back as far as **1852**, and the High Street flooded badly enough in December 1979 and June 1981 that the council commissioned an engineering assessment and built flood relief works soon after. Cranleigh Waters and the Littlemead Brook both carry current Environment Agency flood alert areas, with alerts issued repeatedly through winter 2025–26. That doesn't mean every plot is at risk — plenty sit comfortably in Zone 1 — but it's why checking, rather than assuming, is the sensible first move near either watercourse, and why the rainwater strategy matters as much as the flood zone, which is the ground covered in [drainage and soakaways on Cranleigh's Weald clay](/blog/drainage-soakaways-weald-clay-cranleigh).",
+      },
+      {
+        type: "p",
+        text: "If you're at the sketch stage and haven't checked the Flood Map for Planning yet, that's the first thing to do before anything else gets drawn. It's also the kind of site-specific question worth putting to [builders in Cranleigh](/areas/cranleigh) who've priced jobs against this ground and these watercourses for years, rather than working it out from a national template once the drawings are already done.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Do I need a Flood Risk Assessment for a small single-storey extension?",
+        answer:
+          "It depends entirely on your Flood Zone, not the extension's size. In Flood Zone 2 or 3, a site-specific Flood Risk Assessment is required for all development, including a small single-storey extension — there's no minor-development exemption. In Flood Zone 1 you usually don't need one, unless the site is a hectare or more, sits in a Critical Drainage Area, or is flagged by the council's own flood risk evidence.",
+      },
+      {
+        question: "How do I check what flood zone my house is in?",
+        answer:
+          "Use the Environment Agency's Flood Map for Planning service, which gives the formal Flood Zone classification used for planning applications. The separate 'check your long-term flood risk' tool is useful for general awareness but isn't the service to rely on for a planning submission — check this before instructing an architect, so the layout can be designed around it from the start.",
+      },
+      {
+        question: "What's the difference between flood resistant and flood resilient construction?",
+        answer:
+          "Flood-resistant construction tries to keep water out of the building altogether, which works best for shallow, short-duration flooding. Flood-resilient construction accepts that water may get in anyway and is designed to recover quickly afterwards — sockets and kitchen units set above a calculated flood level, non-return valves on drainage, and solid rather than cavity construction below the flood line. Approved Document C covers both approaches.",
+      },
+      {
+        question: "Is Cranleigh itself at risk of flooding?",
+        answer:
+          "Parts of the parish are. Cranleigh Waters and the Littlemead Brook have a documented flooding history going back to 1852, and the High Street flooded badly enough in 1979 and 1981 that the council built flood relief works afterwards. Both watercourses carry current Environment Agency flood alert areas. It doesn't mean every plot is affected — many sit comfortably in Flood Zone 1 — but it's worth checking rather than assuming either way.",
+      },
+      {
+        question: "What happens if my planning application is missing a required Flood Risk Assessment?",
+        answer:
+          "The council can return the application as invalid, or the Environment Agency's consultation response can recommend refusal if the FRA submitted doesn't cover what's required. Either way, you're resubmitting with a second householder planning fee — £548 from 1 April 2026, rising to roughly £575 from 8 December 2026 — and losing several weeks of determination time that a ten-minute check on the Flood Map for Planning would have avoided.",
+      },
+      {
+        question: "Does a Flood Risk Assessment affect my home insurance?",
+        answer:
+          "Not directly — an FRA is a planning document, not an insurance one. But the flood-resilient measures it can prompt at design stage, such as raised sockets or non-return valves on drainage, genuinely reduce future flood damage, which is the kind of thing insurers and schemes like Flood Re care about when pricing a property that sits in a known flood risk area.",
+      },
+    ],
+    art: BLOG_ART["flood-risk-assessment-extensions"],
+  },
+  {
     slug: "drainage-soakaways-weald-clay-cranleigh",
     title:
       "Drainage and soakaways for a Cranleigh extension: SuDS rules and why the Weald clay makes them harder to design",
@@ -61,7 +231,7 @@ export const BLOG_POSTS: BlogPost[] = [
     related: [
       "building-on-weald-clay-cranleigh-footings",
       "cranleigh-driveways-permeable-paving-dropped-kerbs",
-      "septic-tanks-private-drainage-cranleigh",
+      "flood-risk-assessment-extensions",
     ],
     body: [
       {

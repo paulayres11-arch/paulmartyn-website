@@ -381,7 +381,7 @@ a British Standard, an Act, a trade body's guidance.
 - [done 2026-11-13] Asbestos in a pre-2000 house: what a survey finds and when you need one
 - [done 2026-11-20] Japanese knotweed and your mortgage: what a RICS survey actually checks
 - [done 2026-11-27] What an EPC rating actually measures, and why it matters before a renovation
-- [ ] Flood risk and new extensions: what a Flood Risk Assessment covers
+- [done 2026-12-04] Flood risk and new extensions: what a Flood Risk Assessment covers
 - [ ] Cavity wall insulation: when it helps, and when it causes damp
 - [ ] Minimum ceiling heights and head height: what Building Regulations actually say for a loft or basement room
 - [ ] Ventilation in a new bathroom or kitchen: Approved Document F and why extractor fans fail inspection

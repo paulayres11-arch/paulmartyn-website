@@ -46,6 +46,171 @@ import { BLOG_ART } from "./blogArt";
  */
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "render-cranleigh-conservation-area",
+    title: "Rendering a house in Cranleigh: lime render, cement render and what the conservation area expects",
+    category: "Heritage",
+    date: "2026-12-07",
+    seoTitle: "Rendering A House In A Conservation Area: Lime Or Cement?",
+    metaDescription:
+      "Thinking of rendering a Cranleigh house? What needs planning permission in the conservation area, lime render versus cement, and what it costs per m².",
+    excerpt:
+      "A render that looks the same from the pavement can still need planning permission inside Cranleigh's conservation area — and the wrong mix can trap damp in a wall that's stood dry for two hundred years.",
+    imageAlt:
+      "Illustration of a cutaway house wall split in two: the left side built up with breathable lime render and small vapour arrows escaping outward through healthy brick, the right side built up with cracked cement render trapping a blue pool of water against a damp-stained brick base, the two halves joined by an amber VS badge",
+    related: [
+      "re-roofing-cranleigh-cottage-conservation-area",
+      "cranleigh-conservation-area-consent",
+      "part-l-extension-insulation",
+    ],
+    body: [
+      {
+        type: "takeaways",
+        items: [
+          "Rendering a wall that **wasn't rendered before** — or changing how it looks — is not permitted development inside the **Cranleigh Conservation Area**: the General Permitted Development Order withdraws that right on **Article 2(3) land**, so you need planning permission first.",
+          "**Replacing existing render with render of a similar appearance** is normally fine without permission, even in the conservation area — the rule only bites when the look of the wall changes.",
+          "**Lime render breathes; cement render doesn't.** On Cranleigh's older timber-framed and solid-wall cottages, a hard cement coat traps the moisture the wall was built to let out, and the damp usually shows up as cracking, frost damage or a patch that never quite dries.",
+          "Re-render **25% or more of a wall** and Building Regulations would normally expect the insulation behind it upgraded too — a separate sign-off from planning, and one that's easy to miss until building control asks for it.",
+          "Budget roughly **£40–£60 per m²** for a standard sand-and-cement render and **£60–£100 per m²** for a traditional lime render, plus scaffolding — get a site visit before assuming either figure, because the backing wall decides which system will actually work.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The call we get isn't usually about planning permission. It's eighteen months after a cheap re-render, when the hairline cracks that seemed cosmetic have let in enough water that the wall's gone damp from the inside, and nobody can work out why — because the new render still looks fine from the street.",
+      },
+      {
+        type: "p",
+        text: "Render is one of those jobs that looks like a straightforward like-for-like swap and sometimes genuinely is one — and sometimes very much isn't, because what's underneath changes everything. A 1960s cavity wall and a 17th-century timber-framed cottage refronted in brick don't want the same coat on them, and getting it wrong doesn't show up on day one. It shows up two winters later, as damp, as spalling brick, or as a letter from a conservation officer asking why the elevation facing the High Street looks different from the last photograph on file.",
+      },
+      {
+        type: "p",
+        text: "There's also a permission question hiding inside what sounds like a maintenance job, because the planning system treats \"rendering a wall\" and \"re-rendering a wall\" quite differently — one usually needs nothing from the council, the other can need an application you didn't know to make.",
+      },
+      { type: "h2", text: "Do I need planning permission to render a house in Cranleigh?" },
+      {
+        type: "p",
+        text: "It depends on what's there already, not on how big the job is. Under the General Permitted Development Order, a dwelling on \"Article 2(3) land\" — which covers every conservation area, Cranleigh's included — loses the automatic right to clad its exterior with stone, artificial stone, pebble dash, render, timber, plastic or tiles. Put plainly: rendering a wall that's currently bare brick, or changing the appearance of what's there now, needs planning permission first, wherever in the conservation area the house sits.",
+      },
+      {
+        type: "p",
+        text: "The exception is doing what's already there again. Planning Portal guidance is clear that replacing existing render with render of a similar appearance doesn't need permission, inside a conservation area or out of it — because the rule targets a change in how a wall looks, not maintaining it. The practical test is simple: are you putting a new finish on a wall that didn't have one, or changing its colour or texture noticeably? That needs an application. Matching what's failing, with the same kind of render in roughly the same finish? That doesn't.",
+      },
+      {
+        type: "p",
+        text: "If the house is listed — and Cranleigh parish has around eighty, almost all Grade II, plus **174 Buildings of Local Merit** that Waverley still weighs in a decision even though they carry no statutory listing — none of the permitted development rights above apply at all. Any change to a listed building's external finish needs **Listed Building Consent**, regardless of how modest it looks on paper.",
+      },
+      { type: "h2", text: "What's the actual difference between lime render and cement render?" },
+      {
+        type: "p",
+        text: "Pretty much everything that matters on an old wall, and almost nothing on a modern one. Lime render is vapour-permeable — moisture that gets into the wall, from driving rain or rising damp, can evaporate back out through it. Cement render is close to the opposite: hard, largely impermeable, and very good at sealing moisture in rather than out. The Society for the Protection of Ancient Buildings (SPAB) sets this out plainly in its technical guidance on breathability: water that gets past a cement coat — usually through the hairline cracks a strong cement mix develops as it cures — has nowhere to go but further into the wall, because the render itself won't let it back out again.",
+      },
+      {
+        type: "p",
+        text: "On a 20th-century cavity wall built to take a harder modern finish, that's rarely a problem. On the 15th–17th century timber-framed cottages Cranleigh's High Street is largely built from — most refronted in brick or stone during the 18th and 19th centuries, over a softer original wall — it's a real one. A cement coat applied over a wall that was built, and has stood for two centuries, to breathe through a lime finish can trap enough moisture to rot timber, break down soft brick and push damp through to the inside. By the time it shows, the render's usually been on for years.",
+      },
+      {
+        type: "quote",
+        text: "We get called out to strip cement render off a cottage wall more often than we get called to put it on. Nine times out of ten the house was rendered with the wrong mix twenty or thirty years ago, it's looked fine the whole time, and then one winter the damp comes through on the inside and nobody can explain it, because the outside's untouched. Match the render to the wall, not to whatever's cheapest that week.",
+        attribution: "Paul Martyn, P Martyn Co Ltd",
+      },
+      { type: "h2", text: "Will Building Regulations get involved as well as planning permission?" },
+      {
+        type: "p",
+        text: "Often, yes, and it's a separate hurdle from planning that catches people who've only thought about the council's planning department. Where **25% or more of an external wall** is re-rendered, re-clad or re-plastered, Planning Portal guidance on Building Regulations says the regulations would normally apply, and the wall's insulation would normally need upgrading as far as is technically and economically feasible alongside the new finish — the same \"25% of an element\" trigger that applies when a roof's re-covered, which we've covered in full in [why your extension needs more insulation than the house](/blog/part-l-extension-insulation).",
+      },
+      {
+        type: "p",
+        text: "It's worth raising with building control before the scaffold goes up, not after, because the answer changes what goes under the new coat. A thin layer of external insulation behind a breathable lime system can often meet the upgrade requirement without changing how the wall performs — but it has to be designed in, not bolted on once the old render's already off the wall.",
+      },
+      { type: "h2", text: "What does render cost in Cranleigh, and how long does it take?" },
+      {
+        type: "table",
+        caption: "What render costs in Cranleigh, roughly, per m² installed",
+        head: ["System", "Typical cost", "What it needs underneath"],
+        rows: [
+          [
+            "Sand-and-cement render (2–3 coat)",
+            "£40 – £60 per m²",
+            "A sound, modern masonry or blockwork wall — rarely right for soft or historic brick",
+          ],
+          [
+            "Traditional lime render (3-coat, lime putty or NHL)",
+            "£60 – £100 per m²",
+            "Timber-framed, cob or soft old brick walls, and any conservation area repair",
+          ],
+          [
+            "Modern through-colour or silicone render system",
+            "£70 – £110 per m²",
+            "New build or a wall already externally insulated — rarely right for an old cottage",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "None of those figures are a quote — get two or three for your own wall, because the price swings on how much of the old coat has to come off first, and hacking off failed cement render usually costs more than the new render itself. Scaffolding sits on top again, and if it has to stand on the pavement rather than entirely on your own land, it needs its own licence from Surrey County Council, which [we've covered separately](/blog/scaffolding-licence-pavement-neighbour-access).",
+      },
+      {
+        type: "callout",
+        title: "The saving",
+        text: "Checking before you instruct a renderer, rather than after a neighbour or the council spots the change: a retrospective application still costs the **£548** householder planning fee (rising to roughly **£575** from 8 December 2026), and a scaffold that has to come down and go back up once consent's granted can mean several weeks of lost season on top — against a conversation with a conservation officer that costs nothing and usually takes one phone call.",
+      },
+      { type: "h2", text: "What does Waverley actually want to see on a conservation area application?" },
+      {
+        type: "p",
+        text: "A householder application to render a wall in the conservation area isn't judged against a generic checklist. Waverley's Residential Extensions SPD, adopted 12 October 2010, sets the general expectation that an alteration should respect the character of the host building and the wider street scene, and a conservation officer reading a render application for the Cranleigh Conservation Area is looking for exactly that: a finish, texture and colour that sits with the house's own age and its neighbours', not whatever's quickest to buy. A smooth modern render on a timber-framed High Street cottage reads as wrong in a way an officer will usually ask you to change before approval, however tidy the workmanship is.",
+      },
+      {
+        type: "p",
+        text: "Bring a sample panel and the proposed colour to that conversation early, and be ready to say what render type you're matching and why — \"lime, because the original wall is\" or \"cement, because that's what's there now and the wall's modern\" is a far easier conversation than turning up with a finish already decided and an officer working backwards from it.",
+      },
+      { type: "h2", text: "Can I patch a cracked section instead of re-rendering the whole wall?" },
+      {
+        type: "p",
+        text: "Sometimes, and it's usually the cheaper first move — but patch it with the wrong mix and you've made the same mistake in miniature. A cement patch dropped into a lime render repair does what a full cement re-render does, just on a smaller scale: it seals that one section while the surrounding lime keeps breathing, and the patch usually cracks at its own edge within a season or two, because the two materials move differently as they dry and expand. SPAB's own guidance on render repair is consistent on this: match the patch to what's already there, not to what's in the merchant's yard that week.",
+      },
+      {
+        type: "p",
+        text: "On a conservation area wall, a small like-for-like patch repair is also the job least likely to need permission at all — it's maintenance, not a change of appearance — which makes it the sensible route when the damage is genuinely local rather than a sign the whole coat has failed.",
+      },
+      {
+        type: "p",
+        text: "If the wall's failing and you're weighing a quick cement patch against doing it properly, it's worth getting the backing wall looked at before either — what's underneath decides which render will actually last, and that's a site-specific question no price list can answer for you. It's the kind of thing worth putting to [builders in Cranleigh](/areas/cranleigh) who've stripped enough cement off enough old cottages round the village to know which wall is which before the first scraper goes in.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Do I need planning permission to render my house in Cranleigh?",
+        answer:
+          "If the wall isn't rendered now and you want to render it, or you're changing the appearance of an existing finish, yes — rendering is excluded from permitted development on Article 2(3) land, which covers the whole Cranleigh Conservation Area. Replacing existing render with render of a similar appearance doesn't need permission. If the house is listed, any change needs Listed Building Consent regardless.",
+      },
+      {
+        question: "What's the difference between lime render and cement render?",
+        answer:
+          "Lime render is vapour-permeable, so moisture that gets into an old wall can evaporate back out through it. Cement render is largely impermeable and tends to trap that moisture instead, which is why a cement coat on a timber-framed or soft-brick cottage often ends in damp or cracking, even though the problem can take a couple of winters to show.",
+      },
+      {
+        question: "Does rendering a house trigger Building Regulations as well as planning permission?",
+        answer:
+          "It can. Where 25% or more of an external wall is re-rendered, re-clad or re-plastered, Building Regulations would normally expect the wall's insulation to be upgraded as far as is technically and economically feasible, separately from any planning permission needed for the change of appearance. Raise it with building control before the old render comes off.",
+      },
+      {
+        question: "How much does it cost to render a house in Cranleigh?",
+        answer:
+          "As a guide: roughly £40–£60 per m² for a standard sand-and-cement render, and £60–£100 per m² for a traditional lime render, before scaffolding and before stripping any failed existing coat, which usually adds to the price. Get a site visit rather than relying on a figure per m² alone — what's underneath the old render decides which system will actually work.",
+      },
+      {
+        question: "Can I patch cracked render instead of redoing the whole wall?",
+        answer:
+          "Often, yes, and it's usually the sensible first move — as long as the patch matches what's already there. Dropping a cement patch into a lime-rendered wall tends to fail at its own edges within a season or two, because the two materials expand and dry at different rates. A genuine like-for-like patch is also the repair least likely to need planning permission in a conservation area.",
+      },
+      {
+        question: "Does a listed building in Cranleigh need separate consent to be rendered?",
+        answer:
+          "Yes. Listed buildings carry no permitted development rights for external alterations, so any change to the render — including switching from cement back to lime — needs Listed Building Consent from Waverley, whatever the conservation area rules would otherwise allow. Around eighty buildings in the parish are listed, almost all Grade II.",
+      },
+    ],
+    art: BLOG_ART["render-cranleigh-conservation-area"],
+  },
+  {
     slug: "flood-risk-assessment-extensions",
     title: "Flood risk and new extensions: what a Flood Risk Assessment covers",
     category: "Planning & surveys",
@@ -3644,6 +3809,7 @@ export const BLOG_POSTS: BlogPost[] = [
     imageAlt:
       "Illustration of a Cranleigh cottage roof split in two: weathered original clay tiles on the left labelled ORIGINAL, freshly matched replacement tiles on the right labelled MATCHED REPLACEMENT with scaffolding against them and a question-mark badge reading LISTED? ASK WAVERLEY FIRST, plus an inset cross-section of the roof build-up showing tile, batten, BS 5534 underlay, Part L insulation and rafter layers",
     related: [
+      "render-cranleigh-conservation-area",
       "cranleigh-conservation-area-consent",
       "cranleigh-buildings-of-local-merit",
       "loft-conversions-cranleigh-roof-types",

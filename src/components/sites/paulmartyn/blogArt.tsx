@@ -16,6 +16,69 @@ import type { ReactNode } from "react";
  * corner, per the blog brief.
  */
 export const BLOG_ART: Record<string, ReactNode> = {
+  "render-cranleigh-conservation-area": (
+      <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="rcwWall" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#e9e2d2" /><stop offset="1" stopColor="#d9cfb8" />
+          </linearGradient>
+          <linearGradient id="rcwBrickGood" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#c58462" /><stop offset="1" stopColor="#a06a4a" />
+          </linearGradient>
+          <linearGradient id="rcwBrickDamp" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#9d6044" /><stop offset=".55" stopColor="#6e4a38" /><stop offset="1" stopColor="#3f2d24" />
+          </linearGradient>
+          <linearGradient id="rcwLime" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#f5f0e4" /><stop offset="1" stopColor="#e4dcc6" />
+          </linearGradient>
+          <linearGradient id="rcwCement" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#b8bcbe" /><stop offset="1" stopColor="#8d9194" />
+          </linearGradient>
+          <linearGradient id="rcwWater" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#6fb3d8" /><stop offset="1" stopColor="#2c6f99" />
+          </linearGradient>
+          <linearGradient id="rcwGround" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#8a6a4c" /><stop offset="1" stopColor="#6c5038" />
+          </linearGradient>
+        </defs>
+
+        <rect width="400" height="105" fill="#cfe3ee" />
+        <text x="24" y="32" fontFamily="Helvetica,Arial,sans-serif" fontSize="15" fontWeight="700" fill="#1f2a30">Same wall, two different renders</text>
+        <text x="24" y="52" fontFamily="Helvetica,Arial,sans-serif" fontSize="11" fill="#48555c">Lime breathes; cement traps what&apos;s underneath</text>
+
+        <rect x="0" y="105" width="400" height="185" fill="url(#rcwWall)" />
+        <text x="129" y="128" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="11.5" fontWeight="700" fill="#2f4a22" letterSpacing=".3">LIME RENDER</text>
+        <text x="271" y="128" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="11.5" fontWeight="700" fill="#7a2c20" letterSpacing=".3">CEMENT RENDER</text>
+
+        {/* lime column: healthy brick, breathable render, vapour escaping */}
+        <rect x="106" y="140" width="60" height="140" fill="url(#rcwBrickGood)" stroke="#7a4a34" strokeWidth="1" />
+        <path d="M106 152 h60 M106 170 h60 M106 188 h60 M106 206 h60 M106 224 h60 M106 242 h60 M106 260 h60" stroke="#8a5a3e" strokeWidth=".8" opacity=".5" />
+        <rect x="92" y="140" width="14" height="140" fill="url(#rcwLime)" stroke="#c9bd9e" strokeWidth="1" />
+        <path d="M99 266 q5 -10 0 -20 M99 226 q5 -10 0 -20 M99 186 q5 -10 0 -20 M99 150 q4 -8 0 -14" stroke="#ffffff" strokeWidth="1.6" strokeLinecap="round" fill="none" opacity=".85" />
+        <text x="129" y="273" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="7.2" fill="#2f4a22">moisture escapes through the render</text>
+
+        {/* cement column: damp-stained brick, cracked render, water trapped and pooling */}
+        <rect x="234" y="140" width="60" height="140" fill="url(#rcwBrickDamp)" stroke="#4a362a" strokeWidth="1" />
+        <path d="M234 152 h60 M234 170 h60 M234 188 h60 M234 206 h60 M234 224 h60 M234 242 h60 M234 260 h60" stroke="#5a4232" strokeWidth=".8" opacity=".5" />
+        <rect x="294" y="140" width="14" height="140" fill="url(#rcwCement)" stroke="#6b6f71" strokeWidth="1" />
+        <path d="M297 158 l4 10 l-4 10 l4 10 l-4 10 l4 10 l-4 10" stroke="#4a4e50" strokeWidth="1" fill="none" />
+        <path d="M300 148 q3 20 0 40 q-3 20 0 40 q3 20 0 40" stroke="url(#rcwWater)" strokeWidth="3.2" fill="none" opacity=".85" />
+        <ellipse cx="300" cy="277" rx="10" ry="5" fill="url(#rcwWater)" opacity=".85" />
+        <text x="271" y="273" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="7.2" fill="#7a2c20">water trapped against the brick</text>
+
+        {/* ground either side, and the amber VS badge tying the comparison together */}
+        <rect x="80" y="280" width="100" height="10" fill="url(#rcwGround)" />
+        <rect x="220" y="280" width="100" height="10" fill="url(#rcwGround)" />
+        <circle cx="200" cy="202" r="22" fill="#e08a2b" stroke="#1f2a30" strokeWidth="1.5" />
+        <text x="200" y="208" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="15" fontWeight="700" fill="#1f2a30">VS</text>
+
+        <rect y="290" width="400" height="110" fill="#1f2a30" />
+        <text x="24" y="316" fontFamily="Helvetica,Arial,sans-serif" fontSize="15" fontWeight="700" fill="#e8e4dc">Match the render to the wall, not the price</text>
+        <text x="24" y="342" fontFamily="Helvetica,Arial,sans-serif" fontSize="12" fill="#8fa0a8">Cement on an old wall often ends in damp it never had before</text>
+        <text x="24" y="366" fontFamily="Helvetica,Arial,sans-serif" fontSize="9.6" fill="#8fa0a8">Source: SPAB — breathability and old buildings; Planning Portal — permitted development</text>
+        <text x="376" y="388" fontFamily="Helvetica,Arial,sans-serif" fontSize="10" fontWeight="700" fill="#e08a2b" letterSpacing="1.3" textAnchor="end">PAUL MARTYN</text>
+      </svg>
+  ),
   "flood-risk-assessment-extensions": (
       <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
         <defs>

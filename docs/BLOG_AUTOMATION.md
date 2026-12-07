@@ -348,12 +348,17 @@ Cranleigh topics — work through these:
 - [done 2026-11-25] Removing an internal wall in a Cranleigh cottage: when you need a structural engineer and building control sign-off
 - [done 2026-11-30] Self-build and infill plots in Cranleigh: what the settlement boundary and neighbourhood plan mean for a new house
 - [done 2026-12-02] Drainage and soakaways for a Cranleigh extension: SuDS rules and why the Weald clay makes them harder to design
-- [ ] Render and external wall finishes on a Cranleigh house: lime render, cement render and what the conservation area expects
+- [done 2026-12-07] Render and external wall finishes on a Cranleigh house: lime render, cement render and what the conservation area expects
 - [ ] Underpinning and subsidence repair for a Cranleigh home on Weald clay: what triggers it and what it costs
 - [ ] Rights of light and overlooking when extending in Cranleigh: what actually stops a project
 - [ ] Replacing an oil tank or fitting a heat pump in a Cranleigh home off the gas grid: planning and building control
 - [ ] Extending a listed building in Cranleigh: what Listed Building Consent actually covers, and curtilage listing
 - [ ] Flat roof extensions in Cranleigh: materials, warranties and Part L requirements
+- [ ] Rainwater goods on a Cranleigh cottage: cast iron versus plastic guttering in the conservation area
+- [ ] Retaining walls and sloping gardens in Cranleigh: when you need a structural engineer, and what it costs
+- [ ] Shared drives, easements and access rights for a Cranleigh infill plot: what a solicitor and surveyor check before you build
+- [ ] Oak framing repairs and green oak extensions in Cranleigh: cost and what the conservation area expects
+- [ ] Converting a stable or outbuilding on a Cranleigh smallholding into living accommodation: the planning tests
 
 
 ### Stream B — knowledge (no place name) — ONE OUT OF EVERY THREE POSTS

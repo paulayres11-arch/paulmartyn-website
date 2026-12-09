@@ -46,6 +46,198 @@ import { BLOG_ART } from "./blogArt";
  */
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "underpinning-subsidence-weald-clay-cranleigh",
+    title: "Underpinning and subsidence repair in Cranleigh: what triggers it on Weald clay, and what it costs",
+    category: "Foundations",
+    date: "2026-12-09",
+    seoTitle: "Subsidence Cracks In Cranleigh: Signs And Underpinning Costs",
+    metaDescription:
+      "A seasonal crack on Cranleigh's Weald clay isn't always subsidence. What actually triggers it, what your insurer does before underpinning, and what it costs.",
+    excerpt:
+      "An August crack above a window can look like the start of a five-figure underpinning job. On Cranleigh's Weald clay it's almost always a tree, a dry summer and a cause worth diagnosing properly before anyone reaches for a digger.",
+    imageAlt:
+      "Illustration of a ground cutaway showing a tree's roots drawing moisture from shrunken, fissured Weald clay on one side, and a house wall with a diagonal crack widening toward the top sitting on an original shallow footing, with a new mass-concrete underpinning block added beneath it, reaching below the root zone",
+    related: [
+      "building-on-weald-clay-cranleigh-footings",
+      "trees-and-foundation-depth-cranleigh",
+      "party-wall-notice-timing",
+    ],
+    body: [
+      {
+        type: "takeaways",
+        items: [
+          "A hairline crack that opens up every August and closes again by winter is usually the **Weald clay** drying and shrinking near a tree root, not a structural fault — but a crack over **3mm** wide, diagonal, and wider at the top than the bottom is worth getting looked at.",
+          "**Subsidence, settlement and heave** are three different movements with three different fixes. Treating one as another is the single most common reason homeowners end up paying for the wrong remedy.",
+          "Insurers monitor a moving crack for a full season — often through a dry summer — before agreeing a remedy, and most Cranleigh subsidence claims are resolved by managing a tree, not by underpinning.",
+          "Underpinning itself typically runs **£1,000–£3,000 per linear metre** depending on the method, with a full job on an ordinary house commonly landing between **£5,000 and £15,000** — and that's before the months of monitoring that usually come first.",
+          "Underpinning is **notifiable Building Regulations work** whatever its size, and if it touches a shared wall it needs a **party structure notice** under the Party Wall etc. Act 1996 — two months' notice, not the one month an ordinary foundation dig needs.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Every August we get the same phone call. A crack's appeared above a window or door that wasn't there in spring, and somebody's already read three forums and decided the house needs underpinning before anyone's actually looked at it. Most of the time it doesn't.",
+      },
+      {
+        type: "p",
+        text: "Cranleigh sits on Weald clay — one of the most shrink-swell reactive soils in the country, which the British Geological Survey blames for roughly £540 million of UK subsidence damage after the 1991 drought alone. A dry summer, a mature tree pulling moisture out of the clay under a shallow Victorian or Edwardian footing, and a crack opens up that genuinely wasn't there the year before. It's common here, and it's also, in most cases, nothing like the disaster it looks like from the kitchen table.",
+      },
+      {
+        type: "p",
+        text: "The expensive mistake isn't missing a real subsidence problem — it's assuming every seasonal crack is one, and either panicking into structural work that was never needed, or ignoring a crack that's actually getting worse until a second dry summer makes it harder and more expensive to put right.",
+      },
+      { type: "h2", text: "How do I know if a crack is subsidence, or just the house settling?" },
+      {
+        type: "p",
+        text: "Engineers and insurers both lean on **BRE Digest 251**, which classifies cracking by width and behaviour into six categories, from cosmetic hairline cracking up to damage serious enough to affect stability. Width matters, but it's not the whole story — whether a crack is still moving matters more than how wide it measures on the day you find it, which is why an assessment looks at trend as well as size.",
+      },
+      {
+        type: "ul",
+        items: [
+          "It's diagonal, and wider at the top than the bottom",
+          "It's wider than about 3mm — roughly the edge of a 10p coin",
+          "It runs through brickwork or render, not just internal plaster",
+          "Doors and windows have started sticking at the same time",
+          "It gets worse through a dry summer and doesn't fully close up over winter",
+        ],
+      },
+      {
+        type: "p",
+        text: "A crack missing most of those — vertical, hairline, appeared in the first year or two after the house was built or extended, and hasn't changed size since — is almost always ordinary settlement as new work beds in and plaster dries out. It needs decorating, not a structural engineer.",
+      },
+      {
+        type: "table",
+        caption: "BRE Digest 251: how crack width is generally read",
+        head: ["Category", "Typical crack width", "What it usually points to"],
+        rows: [
+          ["0 – 1", "Hairline, up to 1mm", "Cosmetic — normal shrinkage, decorating only"],
+          ["2", "Up to 5mm", "Minor — commonly settlement; monitor for change"],
+          ["3", "5 – 15mm", "Moderate — get a professional assessment"],
+          ["4", "15 – 25mm", "Severe — structural repair likely, possibly underpinning"],
+          ["5", "Over 25mm", "Serious — stability affected; underpinning likely needed"],
+        ],
+      },
+      {
+        type: "p",
+        text: "Treat these bands as a guide, not a diagnosis — BRE's own Digest is clear that several factors beyond width affect the category, and two cracks of the same width can mean very different things depending on where they are and whether they're still growing. That judgement is what you're paying a structural engineer for, not a tape measure.",
+      },
+      { type: "h2", text: "What actually causes subsidence on Cranleigh's Weald clay?" },
+      {
+        type: "p",
+        text: "Cranleigh's clay is shrink-swell reactive: it loses volume as it dries out and regains it as it wets back up, and that movement happens mostly in the top metre or so of ground — exactly where an older, shallow footing usually sits. We've covered the mechanism in full in [the tree in your garden sets your foundation depth](/blog/trees-and-foundation-depth-cranleigh) and [building on Weald clay around Cranleigh](/blog/building-on-weald-clay-cranleigh-footings): a mature tree within its root influence pulls moisture out of the clay faster than rainfall can replace it, especially through a dry summer, and the ground beneath the footing shrinks away from it unevenly.",
+      },
+      {
+        type: "p",
+        text: "Older houses are more exposed than newer ones. A Victorian or Edwardian cottage sits on a shallow footing designed for the loads of its day, long before anyone thought about root influence zones — a modern extension, by contrast, is expected to go in well below the depth clay near a mature tree can reach. That's a large part of why subsidence on this clay reads as an old-house problem.",
+      },
+      { type: "h2", text: "What happens when I report a crack to my insurer?" },
+      {
+        type: "p",
+        text: "A loss adjuster or structural engineer visits first, then — assuming the damage could be subsidence — the insurer usually fits crack monitoring gauges and watches the crack over a full season, often deliberately through a dry summer. That's standard practice, not the insurer dragging its feet: clay movement is seasonal, and a crack that looks alarming in August can close most of the way back up by the following spring on its own.",
+      },
+      {
+        type: "quote",
+        text: "Nine times out of ten the call in August is the same tree doing the same thing it did last August, on the same clay. We've had people ring convinced they need a six-figure underpinning job over a crack that quietly closed back up by November. Get it monitored properly first — it's usually the cheaper answer, and it's almost always the right one.",
+        attribution: "Paul Martyn, P Martyn Co Ltd",
+      },
+      {
+        type: "p",
+        text: "If you're not going through insurance — buying a house with a disclosed history, say — a structural engineer's own site visit and report typically costs **£1,500–£3,000**, the same figure as for any other structural question on this site. It's worth having before you decide anything, insured route or not.",
+      },
+      { type: "h2", text: "Does the house actually need underpinning?" },
+      {
+        type: "p",
+        text: "Less often than the word gets used. Where the cause is a tree and the damage is moderate, the usual fix is tree management — a qualified arboriculturalist pollarding, crown-reducing or removing it — rather than underpinning the building. Once the tree's demand on the clay eases, the ground typically rehydrates over the following wetter seasons and the movement stops. Underpinning tends to be reserved for continuing or severe movement (BRE Category 4 or 5), or where the cause genuinely can't be removed.",
+      },
+      {
+        type: "callout",
+        title: "The saving",
+        text: "A full underpinning job on an ordinary semi commonly runs to £10,000–£15,000 or more. A site investigation and a season of proper monitoring that shows the real cause was a tree needing a few hundred pounds of crown-reduction — rather than the building itself failing — can mean no underpinning at all. Paying for the diagnosis first is routinely the difference between a four-figure job and a five-figure one.",
+      },
+      {
+        type: "p",
+        text: "One real caution: felling a tree outright, rather than managing it gradually, can cause the opposite problem. The clay it was drawing moisture from starts to rehydrate and swell, which can push a shallow foundation upward — **heave** — and heave can be slower to resolve and just as damaging as the subsidence it's meant to fix. NHBC's own Standards set out heave precautions for building near trees for exactly this reason. Don't reach for a chainsaw before someone's looked at the ground.",
+      },
+      { type: "h2", text: "What does underpinning cost, and how long does it take?" },
+      {
+        type: "table",
+        caption: "Underpinning methods and what they typically cost",
+        head: ["Method", "Typical cost", "Suits"],
+        rows: [
+          [
+            "Mass concrete underpinning (traditional)",
+            "£1,000 – £2,000 per linear metre",
+            "Straightforward access, dug and poured in short sections",
+          ],
+          [
+            "Mini-piled underpinning",
+            "£1,500 – £3,000 per linear metre",
+            "Deeper or unstable ground, or where plant access is tight",
+          ],
+          [
+            "Resin injection underpinning",
+            "£800 – £1,500 per injection point",
+            "Lighter movement, less disruptive, where ground conditions suit it",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "None of those figures are a quote — the right method depends on what a ground investigation finds, not a price list. A typical whole-house job lands around **£5,000–£15,000**; a large or hard-to-access property can run well past **£60,000** once fees, scaffolding and reinstatement are added. The works themselves are usually quicker than people expect — dug and poured in short bays over a few weeks so the wall's never left unsupported — but the monitoring beforehand, often a full season or more, is usually the longer part.",
+      },
+      { type: "h2", text: "Will I need a party wall notice or building control sign-off?" },
+      {
+        type: "p",
+        text: "Yes to building control, essentially always. Underpinning counts as **building work** under the Building Regulations whatever its size, so it needs an application — see [what a completion certificate is actually for](/blog/building-control-completion-certificate) for how that process ends.",
+      },
+      {
+        type: "p",
+        text: "The Party Wall etc. Act 1996 can also apply. Underpinning that touches, cuts into or supports a **shared party wall** needs a party structure notice — the same **two months'** notice as cutting into, raising or removing part of a shared wall, set out in full in [the party wall notice that sets your start date](/blog/party-wall-notice-timing). A dig alone within **three metres** of a neighbour's building, and deeper than their foundations — or **six metres** on the 45-degree rule — needs the shorter one-month adjacent excavation notice instead, even with no shared wall involved.",
+      },
+      { type: "h2", text: "Does a past subsidence claim make the house harder to sell later?" },
+      {
+        type: "p",
+        text: "Not impossible, but it has to be handled properly. Sellers are expected to disclose a known subsidence history on the standard property information form, and a buyer's solicitor or lender will usually want evidence the cause was identified and professionally repaired, sometimes with an ongoing monitoring certificate. Specialist insurers will generally still cover a properly repaired property, typically at a higher premium than one with no history — a good reason to diagnose and properly fix a crack now, even with no sale in mind.",
+      },
+      {
+        type: "p",
+        text: "If a crack's opened up since the summer and you're not sure whether to worry, get it looked at before doing anything else — someone who's dug footings into this clay for years can usually tell a seasonal shrinkage crack from a real subsidence problem in the time it takes to walk round the garden, which beats researching underpinning costs at midnight. It's the kind of judgement [builders in Cranleigh](/areas/cranleigh) who know this ground make routinely, long before anyone needs to say the word underpinning.",
+      },
+    ],
+    faqs: [
+      {
+        question: "How do I know if a crack in my house is subsidence?",
+        answer:
+          "Look at the shape and the trend, not just the width. A diagonal crack that's wider at the top than the bottom, runs through brickwork as well as plaster, is over about 3mm wide, and gets worse through a dry summer without closing up over winter is worth a professional assessment. A vertical hairline crack that appeared in the first year or two after building work and has stayed the same size since is almost always ordinary settlement.",
+      },
+      {
+        question: "What's the difference between subsidence, settlement and heave?",
+        answer:
+          "Settlement is a new or altered part of the building bedding down onto its own foundations — normal, and it usually stabilises within a year or two. Subsidence is the ground itself moving down, typically because clay has dried out and shrunk, often near a tree. Heave is the opposite: clay swelling back up, usually once a tree's removed and the moisture it was drawing out returns to the ground, which can push a shallow foundation upward just as damagingly as subsidence pulls it down.",
+      },
+      {
+        question: "Will my home insurance pay for underpinning?",
+        answer:
+          "If subsidence is confirmed as the cause, most buildings policies cover the repair, underpinning included where it's genuinely needed — but insurers monitor a moving crack over a full season, often through a dry summer, before agreeing a remedy, and plenty of cases are resolved by managing a tree rather than underpinning at all. Report a suspected subsidence crack promptly; letting it sit while it gets worse rarely helps the claim.",
+      },
+      {
+        question: "How much does underpinning cost in Cranleigh?",
+        answer:
+          "As a guide, underpinning itself typically runs £1,000–£3,000 per linear metre depending on the method, with a full job on an ordinary house commonly totalling £5,000–£15,000, and considerably more on a larger or harder-to-access property once fees, scaffolding and reinstatement are added. Get a site-specific assessment — the right figure depends entirely on what's found once the ground investigation's done.",
+      },
+      {
+        question: "Do I need planning permission or building control for underpinning?",
+        answer:
+          "Underpinning doesn't normally need planning permission, but it's notifiable Building Regulations work regardless of size, so a building control application is needed. If it touches or supports a shared party wall, it also needs a party structure notice under the Party Wall etc. Act 1996, with two months' notice to the neighbour before work can start.",
+      },
+      {
+        question: "Does a past subsidence claim make a house harder to sell?",
+        answer:
+          "Not impossible, but it does need handling properly. Sellers are expected to disclose a known subsidence history, and buyers' solicitors and lenders usually want evidence the cause was identified and properly repaired, sometimes with an ongoing monitoring certificate. Specialist insurers will generally still cover a well-repaired property, typically at a higher premium than an undamaged one.",
+      },
+    ],
+    art: BLOG_ART["underpinning-subsidence-weald-clay-cranleigh"],
+  },
+  {
     slug: "render-cranleigh-conservation-area",
     title: "Rendering a house in Cranleigh: lime render, cement render and what the conservation area expects",
     category: "Heritage",
@@ -5504,6 +5696,7 @@ export const BLOG_POSTS: BlogPost[] = [
     imageAlt:
       "Illustration of a garden cutaway on Weald Clay showing cracked dry clay under a sunny sky on one side and swollen, wet clay under a rain cloud on the other, meeting beneath a house drawn with a stepped foundation joining a shallow old footing to a deeper new one",
     related: [
+      "underpinning-subsidence-weald-clay-cranleigh",
       "drainage-soakaways-weald-clay-cranleigh",
       "cranleigh-driveways-permeable-paving-dropped-kerbs",
       "trees-and-foundation-depth-cranleigh",

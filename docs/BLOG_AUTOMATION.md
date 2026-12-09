@@ -349,7 +349,7 @@ Cranleigh topics — work through these:
 - [done 2026-11-30] Self-build and infill plots in Cranleigh: what the settlement boundary and neighbourhood plan mean for a new house
 - [done 2026-12-02] Drainage and soakaways for a Cranleigh extension: SuDS rules and why the Weald clay makes them harder to design
 - [done 2026-12-07] Render and external wall finishes on a Cranleigh house: lime render, cement render and what the conservation area expects
-- [ ] Underpinning and subsidence repair for a Cranleigh home on Weald clay: what triggers it and what it costs
+- [done 2026-12-09] Underpinning and subsidence repair for a Cranleigh home on Weald clay: what triggers it and what it costs
 - [ ] Rights of light and overlooking when extending in Cranleigh: what actually stops a project
 - [ ] Replacing an oil tank or fitting a heat pump in a Cranleigh home off the gas grid: planning and building control
 - [ ] Extending a listed building in Cranleigh: what Listed Building Consent actually covers, and curtilage listing

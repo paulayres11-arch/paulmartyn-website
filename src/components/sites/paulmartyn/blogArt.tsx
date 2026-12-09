@@ -16,6 +16,77 @@ import type { ReactNode } from "react";
  * corner, per the blog brief.
  */
 export const BLOG_ART: Record<string, ReactNode> = {
+  "underpinning-subsidence-weald-clay-cranleigh": (
+      <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="uscSky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#f3d9a0" /><stop offset="1" stopColor="#f6e8c8" />
+          </linearGradient>
+          <linearGradient id="uscGround" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#9c7a52" /><stop offset="1" stopColor="#6e5436" />
+          </linearGradient>
+          <linearGradient id="uscCanopy" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#6fa15a" /><stop offset="1" stopColor="#4c7a3e" />
+          </linearGradient>
+          <linearGradient id="uscTrunk" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stopColor="#5a4330" /><stop offset="1" stopColor="#3f2f22" />
+          </linearGradient>
+          <linearGradient id="uscBrick" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#c58462" /><stop offset="1" stopColor="#9d6044" />
+          </linearGradient>
+          <linearGradient id="uscConcrete" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#b8bcbe" /><stop offset="1" stopColor="#8d9194" />
+          </linearGradient>
+        </defs>
+
+        <rect width="400" height="115" fill="url(#uscSky)" />
+        <circle cx="356" cy="40" r="22" fill="#f3b94a" opacity=".9" />
+        <text x="24" y="32" fontFamily="Helvetica,Arial,sans-serif" fontSize="15" fontWeight="700" fill="#1f2a30">The clay moves before the house does</text>
+        <text x="24" y="52" fontFamily="Helvetica,Arial,sans-serif" fontSize="11" fill="#5c4a30">A dry summer and a tree root, not a structural fault</text>
+        <text x="24" y="70" fontFamily="Helvetica,Arial,sans-serif" fontSize="10" fontWeight="700" fill="#a8671f" letterSpacing=".4">DRY SUMMER</text>
+
+        <rect x="0" y="115" width="400" height="175" fill="url(#uscGround)" />
+
+        {/* tree and roots, left side, drawing moisture from the clay */}
+        <rect x="68" y="150" width="12" height="70" fill="url(#uscTrunk)" />
+        <ellipse cx="74" cy="130" rx="46" ry="34" fill="url(#uscCanopy)" />
+        <ellipse cx="50" cy="145" rx="26" ry="20" fill="url(#uscCanopy)" opacity=".9" />
+        <ellipse cx="100" cy="145" rx="26" ry="20" fill="url(#uscCanopy)" opacity=".9" />
+        <path d="M74 220 q30 10 60 28 q24 14 48 20" stroke="#4a3722" strokeWidth="3.4" fill="none" strokeLinecap="round" />
+        <path d="M74 220 q24 22 50 46 q18 16 34 30" stroke="#4a3722" strokeWidth="2.6" fill="none" strokeLinecap="round" opacity=".85" />
+        <path d="M74 220 q36 2 74 10 q30 6 56 2" stroke="#4a3722" strokeWidth="2.2" fill="none" strokeLinecap="round" opacity=".7" />
+        <path d="M110 225 l-5 10 M150 240 l-5 10 M190 255 l-5 9 M218 262 l-5 9" stroke="#3a2a1a" strokeWidth="1.4" strokeLinecap="round" opacity=".6" />
+
+        {/* dashed moisture pulled from the clay toward the roots */}
+        <path d="M150 260 q-10 -14 -30 -18" stroke="#f3d9a0" strokeWidth="1.6" strokeDasharray="3 3" fill="none" opacity=".8" />
+        <path d="M200 268 q-10 -16 -36 -22" stroke="#f3d9a0" strokeWidth="1.6" strokeDasharray="3 3" fill="none" opacity=".8" />
+
+        {/* shrunken, fissured clay texture under the roots */}
+        <path d="M90 238 l14 10 l-6 12 l16 8 l-8 14 l18 6" stroke="#4a3722" strokeWidth="1.1" fill="none" opacity=".55" />
+        <path d="M150 250 l12 10 l-8 10 l16 10 l-10 12" stroke="#4a3722" strokeWidth="1.1" fill="none" opacity=".55" />
+        <text x="130" y="284" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="7.4" fill="#2f2316">clay shrinks as roots draw out moisture</text>
+
+        {/* house wall, right side, on its original footing with a diagonal crack */}
+        <rect x="268" y="150" width="90" height="75" fill="url(#uscBrick)" stroke="#7a4a34" strokeWidth="1" />
+        <path d="M268 164 h90 M268 180 h90 M268 196 h90 M268 212 h90" stroke="#8a5a3e" strokeWidth=".8" opacity=".5" />
+        <rect x="262" y="222" width="102" height="14" fill="#c9bfae" stroke="#9c9280" strokeWidth="1" />
+        <text x="313" y="217" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="6.6" fill="#4a362a" opacity=".8">original footing</text>
+
+        <path d="M300 225 l6 -16 l-4 -14 l7 -15 l-3 -14 l6 -16" stroke="#2a1a14" strokeWidth="2.2" fill="none" strokeLinecap="round" />
+        <text x="332" y="165" fontFamily="Helvetica,Arial,sans-serif" fontSize="7" fontWeight="700" fill="#7a2c20">crack widens toward the top</text>
+
+        {/* new mass-concrete underpinning beneath the original footing, past root depth */}
+        <rect x="270" y="236" width="86" height="34" fill="url(#uscConcrete)" stroke="#6b6f71" strokeWidth="1" />
+        <path d="M270 252 h86 M292 236 v34 M314 236 v34 M336 236 v34" stroke="#6b6f71" strokeWidth=".7" opacity=".6" />
+        <text x="313" y="280" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="7.2" fontWeight="700" fill="#2f3335">new concrete below the root zone</text>
+
+        <rect y="290" width="400" height="110" fill="#1f2a30" />
+        <text x="24" y="316" fontFamily="Helvetica,Arial,sans-serif" fontSize="15" fontWeight="700" fill="#e8e4dc">Most cracks are not the house failing</text>
+        <text x="24" y="342" fontFamily="Helvetica,Arial,sans-serif" fontSize="12" fill="#8fa0a8">The clay around it is drying out, then wetting back up</text>
+        <text x="24" y="366" fontFamily="Helvetica,Arial,sans-serif" fontSize="9.6" fill="#8fa0a8">Source: British Geological Survey — shrink-swell hazard; BRE Digest 251</text>
+        <text x="376" y="388" fontFamily="Helvetica,Arial,sans-serif" fontSize="10" fontWeight="700" fill="#e08a2b" letterSpacing="1.3" textAnchor="end">PAUL MARTYN</text>
+      </svg>
+  ),
   "render-cranleigh-conservation-area": (
       <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
         <defs>

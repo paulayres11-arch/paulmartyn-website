@@ -16,6 +16,76 @@ import type { ReactNode } from "react";
  * corner, per the blog brief.
  */
 export const BLOG_ART: Record<string, ReactNode> = {
+  "cavity-wall-insulation-damp": (
+      <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="cwiSky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#cfe3ee" /><stop offset="1" stopColor="#dfeaf0" />
+          </linearGradient>
+          <linearGradient id="cwiBrick" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#c58462" /><stop offset="1" stopColor="#9d6044" />
+          </linearGradient>
+          <linearGradient id="cwiBrickDamp" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#9d6044" /><stop offset=".6" stopColor="#6e4a38" /><stop offset="1" stopColor="#3f2d24" />
+          </linearGradient>
+          <linearGradient id="cwiFill" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#f3d9a0" /><stop offset="1" stopColor="#e8c178" />
+          </linearGradient>
+          <linearGradient id="cwiWater" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#6fb3d8" /><stop offset="1" stopColor="#2c6f99" />
+          </linearGradient>
+          <linearGradient id="cwiGround" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#8a6a4c" /><stop offset="1" stopColor="#6c5038" />
+          </linearGradient>
+        </defs>
+
+        <rect width="400" height="105" fill="url(#cwiSky)" />
+        <text x="24" y="32" fontFamily="Helvetica,Arial,sans-serif" fontSize="15" fontWeight="700" fill="#1f2a30">Same cavity, two different results</text>
+        <text x="24" y="52" fontFamily="Helvetica,Arial,sans-serif" fontSize="11" fill="#48555c">Fill it right and it&apos;s dry; fill a bad cavity and water finds a bridge</text>
+
+        <rect x="0" y="105" width="400" height="185" fill="#e9e2d2" />
+        <text x="129" y="128" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="11" fontWeight="700" fill="#2f4a22" letterSpacing=".3">SURVEYED FIRST</text>
+        <text x="271" y="128" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="11" fontWeight="700" fill="#7a2c20" letterSpacing=".3">NOT SURVEYED</text>
+
+        {/* left column: outer leaf, cavity evenly filled, inner leaf, dry */}
+        <rect x="98" y="140" width="22" height="140" fill="url(#cwiBrick)" stroke="#7a4a34" strokeWidth="1" />
+        <path d="M98 152 h22 M98 170 h22 M98 188 h22 M98 206 h22 M98 224 h22 M98 242 h22 M98 260 h22" stroke="#8a5a3e" strokeWidth=".7" opacity=".5" />
+        <rect x="120" y="140" width="24" height="140" fill="url(#cwiFill)" stroke="#c9a35a" strokeWidth="1" />
+        <circle cx="128" cy="150" r="2" fill="#fff" opacity=".5" /><circle cx="136" cy="160" r="2" fill="#fff" opacity=".5" /><circle cx="130" cy="172" r="2" fill="#fff" opacity=".5" />
+        <circle cx="138" cy="186" r="2" fill="#fff" opacity=".5" /><circle cx="127" cy="198" r="2" fill="#fff" opacity=".5" /><circle cx="137" cy="210" r="2" fill="#fff" opacity=".5" />
+        <circle cx="129" cy="224" r="2" fill="#fff" opacity=".5" /><circle cx="139" cy="236" r="2" fill="#fff" opacity=".5" /><circle cx="128" cy="250" r="2" fill="#fff" opacity=".5" />
+        <circle cx="137" cy="264" r="2" fill="#fff" opacity=".5" /><circle cx="130" cy="274" r="2" fill="#fff" opacity=".5" />
+        <rect x="144" y="140" width="16" height="140" fill="#e4dcc6" stroke="#c9bd9e" strokeWidth="1" />
+        <circle cx="109" cy="160" r="2.2" fill="#5a4030" /><circle cx="109" cy="220" r="2.2" fill="#5a4030" />
+        <text x="130" y="273" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="6.6" fill="#2f4a22">cavity filled level, top to bottom</text>
+
+        {/* right column: outer leaf, insulation only partway, debris bridging, water tracking to damp patch */}
+        <rect x="246" y="140" width="22" height="140" fill="url(#cwiBrickDamp)" stroke="#4a362a" strokeWidth="1" />
+        <path d="M246 152 h22 M246 170 h22 M246 188 h22 M246 206 h22 M246 224 h22 M246 242 h22 M246 260 h22" stroke="#5a4232" strokeWidth=".7" opacity=".5" />
+        <rect x="268" y="210" width="24" height="70" fill="url(#cwiFill)" stroke="#c9a35a" strokeWidth="1" opacity=".9" />
+        <circle cx="276" cy="222" r="2" fill="#fff" opacity=".5" /><circle cx="284" cy="238" r="2" fill="#fff" opacity=".5" /><circle cx="278" cy="256" r="2" fill="#fff" opacity=".5" /><circle cx="286" cy="268" r="2" fill="#fff" opacity=".5" />
+        <ellipse cx="280" cy="196" rx="13" ry="7" fill="#7a6a52" stroke="#4a3f30" strokeWidth="1" />
+        <text x="280" y="187" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="6.2" fill="#4a362a" fontWeight="700">debris</text>
+        <path d="M280 148 q2 20 0 40 q3 10 0 16" stroke="url(#cwiWater)" strokeWidth="3" fill="none" opacity=".9" />
+        <rect x="292" y="140" width="16" height="140" fill="#9d6044" stroke="#6b4a34" strokeWidth="1" opacity=".9" />
+        <path d="M296 150 q4 60 -1 120" stroke="#2c6f99" strokeWidth="2.4" fill="none" opacity=".75" />
+        <ellipse cx="299" cy="272" rx="9" ry="5" fill="url(#cwiWater)" opacity=".85" />
+        <circle cx="257" cy="160" r="2.2" fill="#2a1f18" /><circle cx="257" cy="220" r="2.2" fill="#2a1f18" />
+        <text x="280" y="131" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="6.6" fill="#7a2c20">bridges the gap, water tracks through</text>
+
+        {/* VS badge */}
+        <circle cx="200" cy="210" r="19" fill="#1f2a30" />
+        <text x="200" y="215" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="13" fontWeight="700" fill="#e08a2b">VS</text>
+
+        <rect x="0" y="134" width="400" height="156" fill="url(#cwiGround)" opacity="0" />
+
+        <rect y="290" width="400" height="110" fill="#1f2a30" />
+        <text x="24" y="316" fontFamily="Helvetica,Arial,sans-serif" fontSize="15" fontWeight="700" fill="#e8e4dc">Survey the cavity before the drill</text>
+        <text x="24" y="342" fontFamily="Helvetica,Arial,sans-serif" fontSize="12" fill="#8fa0a8">Most &quot;insulation damp&quot; is a defect the survey should have caught</text>
+        <text x="24" y="366" fontFamily="Helvetica,Arial,sans-serif" fontSize="9.6" fill="#8fa0a8">Source: BRE Report BR 262 / BS 8104; Energy Saving Trust; CIGA</text>
+        <text x="376" y="388" fontFamily="Helvetica,Arial,sans-serif" fontSize="10" fontWeight="700" fill="#e08a2b" letterSpacing="1.3" textAnchor="end">PAUL MARTYN</text>
+      </svg>
+  ),
   "underpinning-subsidence-weald-clay-cranleigh": (
       <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
         <defs>

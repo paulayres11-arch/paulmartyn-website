@@ -46,6 +46,188 @@ import { BLOG_ART } from "./blogArt";
  */
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "cavity-wall-insulation-damp",
+    title: "Cavity wall insulation: when it helps, and when it causes damp",
+    category: "Insulation & energy",
+    date: "2026-12-11",
+    seoTitle: "Cavity Wall Insulation: When It Helps, When It Causes Damp",
+    metaDescription:
+      "Cavity wall insulation can cut heat loss, but fitted in the wrong wall it can trap damp instead. How to tell if your house is a suitable candidate first.",
+    excerpt:
+      "A warm, dry house can turn damp two winters after someone fills the cavity wall — not because the insulation failed, but because the wall was never checked properly first. Here's how to tell if yours is a suitable candidate.",
+    imageAlt:
+      "Illustration comparing two house wall cutaways: on the left, a cavity evenly filled with insulation and a dry brick face; on the right, insulation only in the lower cavity with mortar debris bridging the gap and a track of water running down to a damp patch inside, the two joined by an amber VS badge",
+    related: [
+      "part-l-extension-insulation",
+      "damp-rising-penetrating-condensation",
+      "extending-1930s-semi-cranleigh",
+    ],
+    body: [
+      {
+        type: "takeaways",
+        items: [
+          "Cavity wall insulation only works where there's a genuine cavity to fill. A **pre-1920s solid-wall** cottage has nothing to insulate this way, and some early cavity walls from the 1920s are narrow enough that Historic England advises treating them as solid too.",
+          "Correctly installed in a suitable wall, it rarely causes damp. When it does, the cause is almost always a defect a proper survey should have caught — mortar or debris bridging the cavity, a cracked render or leaking gutter already letting water in, or a cavity narrower than about **50mm** — not the insulation material itself.",
+          "A **borescope survey** before any hole is drilled checks the cavity's width, condition and exposure. Skipping it is how a warm, dry house ends up with a damp patch two winters later.",
+          "**CIGA** issues a **25-year guarantee** through the installer — keep the certificate. Removing a failed installation typically costs **£1,500–£2,600**, roughly what it cost to install in the first place.",
+          "The **Great British Insulation Scheme** closed to new applications on **31 March 2026** and **ECO4** runs out on **31 December 2026**, mostly for homes with the lowest EPC ratings. The **Warm Homes Plan** is meant to replace both, but 2026 eligibility details are still being finalised — check gov.uk before assuming you qualify.",
+        ],
+      },
+      {
+        type: "p",
+        text: "We get the call most often in late winter: a patch of damp has appeared on a wall dry for decades, and the one thing that changed was filling the cavity with insulation a year or two before. The first assumption is always that the insulation is to blame.",
+      },
+      {
+        type: "p",
+        text: "It almost never is, on its own. Cavity wall insulation has been fitted in millions of British homes since the 1970s without a problem, and usually does exactly what it says on the leaflet. Where it does go wrong, the insulation is usually the thing that exposed a defect that was already there — cracked render, an overflowing gutter, debris left in the cavity from the original build — rather than the thing that caused the problem itself. The expensive version of this mistake is paying to install it, then paying again a year or two later to take it out, when a proper survey beforehand would have caught the problem for the price of an afternoon.",
+      },
+      { type: "h2", text: "Does my house actually have a cavity to insulate?" },
+      {
+        type: "p",
+        text: "Not every wall has one. Cavity wall construction — two separate brick or block leaves with a gap between them — became standard from around the 1920s onward. Before that, most houses were solid brick or stone, with nothing to fill at all.",
+      },
+      {
+        type: "ul",
+        items: [
+          "All-stretcher brickwork on the outer leaf (every brick laid lengthways) usually points to a cavity wall from the 1920s onward — not conclusive by itself.",
+          "A mix of headers and stretchers in a Flemish or English bond pattern usually means a solid wall, typically pre-1920.",
+          "A wall over about 260mm thick (roughly 10 inches) is more likely solid; a cavity wall is usually nearer 250–300mm including the gap.",
+          "The only reliable check is a borescope look inside the cavity, which a competent installer should do before quoting, not after taking a deposit.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Cranleigh has both kinds of stock standing side by side. The parish's timber-framed cottages and its more than eighty listed buildings, covered in [Cranleigh heritage: the second list your house might be on](/blog/cranleigh-buildings-of-local-merit), are solid-walled and simply aren't candidates for cavity fill — they need internal or external wall insulation instead, a different job entirely. The 1930s semis covered in [extending a 1930s semi in Cranleigh](/blog/extending-1930s-semi-cranleigh) are a different story: proper cavity construction, and usually a reasonable candidate, subject to the checks below.",
+      },
+      { type: "h2", text: "What does cavity wall insulation cost, and what does it actually save?" },
+      {
+        type: "p",
+        text: "As a national guide, a typical three-bedroom semi costs roughly **£1,000–£2,700** to insulate, and the **Energy Saving Trust**'s own figures put the typical annual saving for a gas-heated semi at around **£200–£300**. Get a site-specific quote: cavity size, wall area, wall condition and heating fuel all move that number.",
+      },
+      {
+        type: "table",
+        caption: "What cavity wall insulation costs — and what it costs to put right if the wall wasn't suitable",
+        head: ["Item", "Typical figure (national guide)"],
+        rows: [
+          ["Installing cavity wall insulation, typical 3-bed semi", "£1,000 – £2,700"],
+          ["Typical annual saving, gas-heated semi (Energy Saving Trust)", "£200 – £300"],
+          ["Borescope suitability survey", "Often free with an accredited installer"],
+          ["Removing a failed cavity fill", "£1,500 – £2,600"],
+        ],
+      },
+      { type: "h2", text: "When does cavity wall insulation actually cause damp?" },
+      {
+        type: "p",
+        text: "The insulation itself doesn't generate water. What it can do is stop a cavity doing the one job it has always done — breaking the path for water that gets past the outer leaf, so it runs down the brick and away rather than reaching the inner leaf and the plaster. Fill that badly, or fill a cavity that was never a good candidate, and water that used to drain harmlessly can bridge across to the inner wall instead.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Mortar or building debris left in the cavity from construction, bridging the gap and giving water a route across",
+          "Cracked render, a slipped tile or an overflowing gutter already letting more water into the cavity than the design assumed",
+          "A cavity narrower than about **50mm**, which most installers treat as unsuitable for standard fill",
+          "A wall facing severe wind-driven rain, where the fill type or cavity width wasn't right for the exposure (see below)",
+        ],
+      },
+      {
+        type: "p",
+        text: "That's also why a new damp patch after cavity fill is so often mistaken for the insulation failing, when it's really one of three quite different problems covered properly in [damp: rising, penetrating and condensation are three different problems](/blog/damp-rising-penetrating-condensation). A gutter that's been overflowing onto the same patch of wall for two winters shows up as damp whether or not the cavity's been filled — the insulation just happened to be the most recent thing anyone did to the wall.",
+      },
+      {
+        type: "quote",
+        text: "We get called out more for cavity wall insulation that's gone wrong than we ever get called to fit it ourselves. Nine times out of ten the insulation isn't the real problem — it's a cracked bit of render or a gutter that's been overflowing for two winters that nobody looked at before the hole got drilled. Get the wall checked properly first and most of these jobs never happen at all.",
+        attribution: "Paul Martyn, P Martyn Co Ltd",
+      },
+      { type: "h2", text: "Is a Cranleigh house too exposed for cavity fill?" },
+      {
+        type: "p",
+        text: "Exposure to wind-driven rain is assessed using BRE's own mapping, drawn from **BRE Report BR 262** and the calculation method in **BS 8104**, which sorts a site into one of four zones from sheltered to very severe. A narrow cavity is riskier the more exposed the site is — **NHBC**'s own guidance only accepts full-fill insulation in the most exposed, very severe zone where the cavity is at least **150mm** wide.",
+      },
+      {
+        type: "table",
+        caption: "Wind-driven rain exposure zones (BRE BR 262 / BS 8104) and what they generally mean for cavity fill",
+        head: ["Exposure zone", "Typical driving rain index", "What it generally means for cavity fill"],
+        rows: [
+          ["Sheltered", "Up to 33 litres/m² per spell", "Standard fill normally suitable, subject to survey"],
+          ["Moderate", "33 – 56.5 litres/m² per spell", "Usually suitable; cavity width and wall condition checked"],
+          ["Severe", "56.5 – 100 litres/m² per spell", "Needs a sound external leaf, often a wider cavity; some fill types ruled out"],
+          ["Very severe", "100+ litres/m² per spell", "Full fill usually unsuitable below about 150mm; partial fill or external insulation often preferred"],
+        ],
+      },
+      {
+        type: "p",
+        text: "Cranleigh sits inland on the Low Weald, away from the coastal and hilltop sites that carry the highest exposure ratings, so most houses here fall toward the sheltered or moderate end of the map. That's a general steer, not a certificate for your own wall — an exposed gable, a south-westerly elevation, or a site up on the Surrey Hills fringe can sit in a higher band, and the map can't account for local shelter. A site-specific check under BS 8104 is what actually settles it, not a postcode guess.",
+      },
+      { type: "h2", text: "What should happen before anyone drills a hole?" },
+      {
+        type: "ul",
+        items: [
+          "A borescope survey of the cavity itself for debris, mortar bridging and wall tie condition — not just a look at the brickwork from the pavement",
+          "A check for existing damp or defects — cracked render, failed pointing, a leaking gutter — fixed before insulation goes in, not after",
+          "An exposure assessment, and a fill material chosen to suit it: mineral wool, EPS beads and polyurethane foam each behave differently in a wet cavity",
+          "Installation by a company certified under a recognised scheme, with the material itself holding current BBA certification",
+          "A CIGA (or equivalent) guarantee certificate, issued and kept somewhere you can find it — not just promised verbally",
+        ],
+      },
+      {
+        type: "p",
+        text: "Any publicly funded installation also has to follow **PAS 2035/2030**, the retrofit standard that requires this kind of assessment before work starts — worth asking for even if you're paying yourself.",
+      },
+      {
+        type: "callout",
+        title: "The saving",
+        text: "A borescope survey before installation — often free, rarely more than a couple of hundred pounds where it isn't — is what catches debris bridging the cavity or a wall that's genuinely too exposed, before anyone drills a single hole. Skip it and the sequence is usually: **£1,000–£2,700** to install, a damp patch within a couple of winters, then **£1,500–£2,600** to take it all back out again — most of a job's cost, twice, for nothing.",
+      },
+      { type: "h2", text: "What funding is available in 2026?" },
+      {
+        type: "p",
+        text: "Less than there was. The **Great British Insulation Scheme** closed to new applications on **31 March 2026**, and **ECO4** ends on **31 December 2026**, with funding by this stage weighted heavily toward homes with the lowest EPC ratings — broadly F and G. The government's **Warm Homes Plan**, a roughly £15bn programme over this Parliament, is meant to pick up where both leave off, including cavity insulation, but its detailed 2026 eligibility rules were still being worked through at the time of writing. Check gov.uk directly rather than relying on an installer's sales pitch.",
+      },
+      { type: "h2", text: "What if I already have cavity wall insulation and now have damp?" },
+      {
+        type: "p",
+        text: "Find the installation certificate first — **CIGA**'s 25-year guarantee is only as good as the paperwork behind it — and go to the installer before anyone else. Before assuming the insulation is at fault at all, rule out the far more common causes covered in [damp: rising, penetrating and condensation are three different problems](/blog/damp-rising-penetrating-condensation), including condensation from a failed extract fan, which is also where [trickle vents, condensation and Approved Document F](/blog/trickle-vents-approved-document-f) comes in. If the cavity fill genuinely is the cause, removal is a specialist job, typically **£1,500–£2,600** for an ordinary semi.",
+      },
+      {
+        type: "p",
+        text: "If you're not sure whether your own walls are a good candidate, it's worth having someone look at the cavity itself before a single hole gets drilled — the kind of check that [builders in Cranleigh](/areas/cranleigh) who've seen both the successes and the comebacks will happily do before recommending anything.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Does cavity wall insulation cause damp?",
+        answer:
+          "Rarely on its own, in a wall that was a suitable candidate to begin with. Where damp follows an installation, the cause is almost always a pre-existing defect the survey should have found — mortar or debris bridging the cavity, a cracked render or faulty gutter already letting water in, or a cavity narrower than around 50mm — rather than the insulation material itself failing.",
+      },
+      {
+        question: "How do I know if my house has a cavity wall?",
+        answer:
+          "Houses built from the 1920s onward are usually cavity-walled; most built before that are solid brick or stone. All-stretcher brickwork on the outer leaf and a wall around 250–300mm thick both point to a cavity, but the only reliable check is a borescope survey of the cavity itself, which a competent installer should carry out before quoting.",
+      },
+      {
+        question: "How much does cavity wall insulation cost, and how much does it save?",
+        answer:
+          "As a national guide, a typical three-bedroom semi costs roughly £1,000–£2,700 to insulate, with the Energy Saving Trust putting the typical annual saving for a gas-heated semi at around £200–£300. Get a site-specific quote, since cavity size, wall area and fuel type all change the figure.",
+      },
+      {
+        question: "Is cavity wall insulation still funded in 2026?",
+        answer:
+          "Only partly. The Great British Insulation Scheme closed to new applications on 31 March 2026, and ECO4 runs out on 31 December 2026 with funding now weighted toward the lowest-EPC homes. The government's Warm Homes Plan is meant to take over from both, but its detailed eligibility rules for 2026 were still being finalised at the time of writing — check gov.uk before assuming you qualify.",
+      },
+      {
+        question: "What do I do if I already have cavity wall insulation and now have a damp patch?",
+        answer:
+          "Find your installation certificate first — CIGA's 25-year guarantee is only as good as the paperwork behind it — and contact the installer before anyone else. Rule out the other common causes of damp, such as a blocked gutter, cracked render or poor bathroom ventilation, before assuming the insulation is at fault, since those are far more common and cheaper to fix. If the cavity fill genuinely is the cause, removal typically costs £1,500–£2,600.",
+      },
+      {
+        question: "Can a solid-wall Cranleigh cottage have cavity wall insulation?",
+        answer:
+          "No — a solid brick or stone wall has no cavity to fill, and some early cavity walls from the 1920s are narrow enough that Historic England advises treating them the same way. A solid-walled cottage needs internal or external wall insulation instead, a different product and a different survey entirely.",
+      },
+    ],
+    art: BLOG_ART["cavity-wall-insulation-damp"],
+  },
+  {
     slug: "underpinning-subsidence-weald-clay-cranleigh",
     title: "Underpinning and subsidence repair in Cranleigh: what triggers it on Weald clay, and what it costs",
     category: "Foundations",
@@ -5342,7 +5524,7 @@ export const BLOG_POSTS: BlogPost[] = [
     related: [
       "tiles-are-not-waterproof",
       "trickle-vents-approved-document-f",
-      "cranleigh-victorian-cottage-rewire-replumb",
+      "cavity-wall-insulation-damp",
     ],
     body: [
       {

@@ -46,6 +46,201 @@ import { BLOG_ART } from "./blogArt";
  */
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "rights-of-light-overlooking-cranleigh",
+    title: "Rights of light and overlooking when extending in Cranleigh: what actually stops a project",
+    category: "Planning & surveys",
+    date: "2026-12-14",
+    seoTitle: "Rights Of Light And Overlooking: What Stops An Extension",
+    metaDescription:
+      "A Cranleigh extension can pass planning and still face a neighbour's right-to-light claim — two separate problems, and what getting either wrong costs.",
+    excerpt:
+      "Getting planning permission for a Cranleigh extension settles nothing about a neighbour's right to light — and that gap is exactly how a finished project ends up back in court. Here's what the two separate problems actually involve.",
+    imageAlt:
+      "Illustration split into two scenes: on the left, sunlight rays reaching a window across a dashed boundary line beside a small scale-of-justice icon, labelled right to light; on the right, two houses facing each other with a dashed measuring line and an eye icon between their upper windows, labelled overlooking, both above a dark band reading permission settles one of these — not both.",
+    related: [
+      "fences-gates-boundary-walls-cranleigh",
+      "party-wall-notice-timing",
+      "cranleigh-conservation-area-consent",
+    ],
+    body: [
+      {
+        type: "takeaways",
+        items: [
+          "Right to light and overlooking are two separate problems: one decided by a court under the **Prescription Act 1832**, the other by Waverley's planning officers as a material consideration. Confusing the two is how homeowners get blindsided.",
+          "**Planning permission does not protect you from a right-to-light claim.** A neighbour whose window has had uninterrupted daylight for **20 years** can still bring a civil claim against a fully-permitted, fully-built extension — permission has no power over it at all.",
+          "**Overlooking is assessed before you build, not after.** Waverley weighs it under its adopted Residential Extensions SPD, looking at distance and the angle of view between windows rather than one fixed rule — get the design right at the application stage, because there's no equivalent fix once consent is granted.",
+          "A **light obstruction notice** under the Rights of Light Act 1959 lets you register a notional obstruction as a local land charge, stopping a neighbour's 20-year clock running — worth knowing if you plan to extend later and want to protect your options now.",
+          "Get this wrong and the downside isn't a redesign — courts have ordered completed extensions cut back years after the roof went on, regardless of planning consent. Checking it first costs a conversation with a surveyor; not checking it can cost the extension itself.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Every so often we get a call from a homeowner who did everything right — planning permission granted, extension built — and is now holding a solicitor's letter saying a neighbour's bathroom window has had an unobstructed view of the sky for thirty years, and the new roofline has taken enough of it to matter. The question that follows is always some version of 'but we got planning permission — doesn't that cover this?' It doesn't, and that gap is where this kind of dispute comes from.",
+      },
+      {
+        type: "p",
+        text: "Overlooking causes the opposite confusion. Homeowners often treat it as a minor courtesy issue — something a chat over the fence can sort out — when it's actually one of the things Waverley's planning officers weigh formally against any extension that puts a new window, balcony or roof terrace within sight of next door. Get it wrong at the drawing stage and the fix is a redesign or a refusal, not a legal letter years later.",
+      },
+      {
+        type: "p",
+        text: "Both issues are genuinely local on Cranleigh's tighter plots — the close-set Victorian and Edwardian cottages near the High Street, and the 1930s semis extending into gardens that back almost onto a neighbour's. The closer two houses sit, the more both are worth checking properly before anyone picks up a spade.",
+      },
+      { type: "h2", text: "Right to light and overlooking: why they're not the same problem" },
+      {
+        type: "p",
+        text: "It's an easy mix-up, because both involve a neighbour's windows. But they sit in different parts of the law, decided by different people, at different points in a project.",
+      },
+      {
+        type: "ul",
+        items: [
+          "**Right to light** is a private civil right between two property owners, regardless of planning permission, enforced by the courts, not the council.",
+          "**Overlooking**, sometimes called loss of privacy, is a planning issue — a material consideration a council weighs when deciding whether to grant permission, with no life outside that process.",
+          "A right-to-light claim can be brought years after a building is finished. An overlooking objection only has teeth at the application and appeal stage — once permission is granted and unchallenged, it's settled.",
+        ],
+      },
+      { type: "h2", text: "What is a right to light, and how does my neighbour get one?" },
+      {
+        type: "p",
+        text: "Under **section 3 of the Prescription Act 1832**, a window that has enjoyed daylight continuously for **20 years** acquires a legal right to that light — an 'ancient light', in older case law. The neighbour can't then build something that cuts it below what the law treats as adequate, even on their own land, even with planning permission in hand.",
+      },
+      {
+        type: "ul",
+        items: [
+          "The 20 years must be **uninterrupted** — RICS guidance notes a hoarding or wall blocking the window for a year or more resets the clock.",
+          "A right can also arise at common law under **lost modern grant**, which doesn't depend on the same fixed 20-year run.",
+          "It attaches to the **window**, not the building — a right for one window says nothing about any other opening.",
+          "It's a right to adequate light for the room's ordinary use, not to every bit of sky currently visible.",
+        ],
+      },
+      { type: "h2", text: "Does my planning permission protect me from a right-to-light claim?" },
+      {
+        type: "p",
+        text: "No — and this is the single most common misunderstanding we come across. **Planning permission and a civil right to light work completely independently.** A council granting consent is testing the proposal against planning policy; it has no power to extinguish a neighbour's private legal right, and doesn't attempt to.",
+      },
+      {
+        type: "p",
+        text: "In practice, a scheme can clear every planning hurdle, get built, and still face a claim for an injunction or damages, because the two systems were never answering the same question. The government's own **Practice Guide 62a** on rights to light makes the same point: a registered title doesn't record whether a neighbour holds a right to light over it, so a title search won't flag the risk either.",
+      },
+      {
+        type: "quote",
+        text: "We've had a scheme get full planning permission and still end up in a difficult conversation, because nobody checked how long next door's kitchen window had looked out over open sky. Planning doesn't touch that at all — on Cranleigh's older, tighter plots it's worth sorting before the trench is dug, not after the scaffolding goes up.",
+        attribution: "Paul Martyn, P Martyn Co Ltd",
+      },
+      { type: "h2", text: "How do I check for a right-to-light risk before I build?" },
+      {
+        type: "p",
+        text: "There's no register listing every right to light in Cranleigh, because most are never formally recorded — they simply exist once 20 years has passed. The practical check is a site-specific one.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Look at how long the neighbouring window has existed, and whether it's had a clear, unobstructed outlook for anything like 20 years.",
+          "A **right-to-light assessment** from a chartered surveyor models the loss against the existing level, using the method in the RICS professional standard on rights of light.",
+          "Check the **Local Land Charges register** for any **light obstruction notice** already registered against your own property under the Rights of Light Act 1959.",
+          "To protect your own future plans, you can register a light obstruction notice now, via a certificate from the **Upper Tribunal (Lands Chamber)** — it stops a neighbour's 20-year clock before it starts.",
+        ],
+      },
+      {
+        type: "p",
+        text: "None of this is usually needed for a modest single-storey rear extension well clear of a boundary. It becomes worth doing properly on a tighter plot, a two-storey addition close to a long-standing neighbouring window, or anywhere a loft conversion or dormer changes a roofline that's sat unchanged for decades.",
+      },
+      { type: "h2", text: "Is overlooking a planning issue, and how does Waverley assess it?" },
+      {
+        type: "p",
+        text: "Yes — unlike right to light, overlooking is squarely a planning matter, assessed before a brick is laid. Loss of privacy is a recognised **material consideration**, weighed against every application under Waverley's adopted **Residential Extensions SPD** (12 October 2010).",
+      },
+      {
+        type: "ul",
+        items: [
+          "There's no single national metre rule — officers weigh **distance and the angle of view** between facing habitable-room windows. Some councils use a rule of thumb of around 21 metres between facing windows, but that's guidance, not a figure fixed in law.",
+          "A high-level or secondary window, or one with a raised sill, is often judged less harmful than a full-height window at eye level, even over a shorter distance.",
+          "Obscure glazing, or a high-level-only opening, is a common condition used to make a borderline design acceptable, rather than an outright refusal.",
+          "**Loss of property value** from being overlooked is not itself a material consideration — councils and the Local Government and Social Care Ombudsman have both confirmed that.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Get the design wrong and the outcome is a refusal now, or a redesign at your own cost — not a letter years later. **gov.uk's own figures** put the median decision time for a householder appeal at around **12 weeks**, on top of the original application — real time, lost because a window or balcony wasn't set back far enough at the drawing stage.",
+      },
+      { type: "h2", text: "Does the Party Wall Act deal with rights of light?" },
+      {
+        type: "p",
+        text: "No — and this is the other common mix-up. The **Party Wall etc. Act 1996** covers shared walls, structures near the boundary, and excavation close to a neighbour's foundations. It has its own notice periods, covered in [the party wall notice that sets your start date](/blog/party-wall-notice-timing), and its own surveyors, from **£1,000** where a neighbour dissents. None of that touches daylight — serving a party wall notice does nothing to protect, or threaten, anyone's light.",
+      },
+      {
+        type: "p",
+        text: "The same goes for a [fence, gate or boundary wall](/blog/fences-gates-boundary-walls-cranleigh): raising or lowering one changes what's visible over it, which can affect overlooking, but that's a different consent question entirely from either right to light or a planning privacy objection.",
+      },
+      { type: "h2", text: "What does getting this wrong actually cost?" },
+      {
+        type: "table",
+        caption: "Right to light and overlooking — two different problems",
+        head: ["", "Right to light", "Overlooking / loss of privacy"],
+        rows: [
+          ["Legal basis", "A private civil right (Prescription Act 1832, or lost modern grant)", "A planning consideration under Waverley's SPD"],
+          ["Who decides", "The courts, if a neighbour claims", "Waverley's officers, or an appeal inspector"],
+          ["When it bites", "Any time, even after completion", "At the application and appeal stage"],
+          ["Effect of planning permission", "None — it can't remove a civil right", "Decisive once granted and unchallenged"],
+          ["Typical remedy", "Damages, or an injunction to alter or remove works", "A refusal, a glazing condition, or a redesign"],
+        ],
+      },
+      {
+        type: "table",
+        caption: "What a dispute over light or overlooking can cost, in money and time",
+        head: ["Item", "Figure"],
+        rows: [
+          ["Householder planning application fee", "£575, from 8 December 2026"],
+          ["Householder appeal, written representations", "Median 12 weeks, mean 14 weeks to decision (gov.uk)"],
+          ["Right to light by uninterrupted daylight", "20 years (Prescription Act 1832), or longer under lost modern grant"],
+          ["Challenge window after a Light Obstruction Notice", "12 months, or the neighbour's 20-year clock keeps running"],
+          ["Party wall surveyor, on dissent (unrelated to light)", "from £1,000"],
+        ],
+      },
+      {
+        type: "callout",
+        title: "The saving",
+        text: "Checking before you dig costs a conversation and a few sketches; checking after you build can cost far more. In **HKRUK II (CHC) Ltd v Heaney [2010]**, the High Court ordered a completed extension cut back despite the loss of light being under 1% — the developer's own estimate for the remedial work ran past **£1 million**. Most Cranleigh projects are nowhere near that scale, but the principle holds regardless: permission doesn't decide this, and a court can act after the roof's gone on.",
+      },
+      {
+        type: "p",
+        text: "On Cranleigh's older, close-set plots — the cottages inside the [Cranleigh Conservation Area](/blog/cranleigh-conservation-area-consent) as much as the tighter 1930s semis further out — both issues are worth raising at the first sketch, not after an application's gone in. Getting them right at that stage is the kind of local judgement call worth having from [builders in Cranleigh](/areas/cranleigh) who've had both conversations before, rather than discovering either one by letter.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Does planning permission give me a right to block my neighbour's light?",
+        answer:
+          "No. Planning permission and the right to light are decided under completely separate systems — a council grants permission based on planning policy, and has no power to remove a neighbour's civil right to light under the Prescription Act 1832. A fully-permitted, fully-built extension can still be the subject of a right-to-light claim.",
+      },
+      {
+        question: "How many years does a neighbour need before they have a right to light?",
+        answer:
+          "Generally 20 years of uninterrupted daylight to a window, under section 3 of the Prescription Act 1832. A right can also arise at common law under the doctrine of lost modern grant, which doesn't depend on the same fixed period. An interruption lasting a year or more, such as a hoarding left in place, resets the 20-year clock.",
+      },
+      {
+        question: "Can my neighbour stop my extension because it overlooks their garden?",
+        answer:
+          "They can object, and the council will weigh overlooking as a material consideration when deciding the application — but it's the council's decision, not the neighbour's. Waverley assesses it under its Residential Extensions SPD, looking at the distance and angle of view between facing windows rather than a single fixed rule.",
+      },
+      {
+        question: "What is a light obstruction notice?",
+        answer:
+          "A mechanism under the Rights of Light Act 1959 that lets a property owner register a notional obstruction as a local land charge, via a certificate from the Upper Tribunal (Lands Chamber). It stops a neighbour's 20-year prescriptive clock running against that notional obstruction, unless they challenge it within 12 months of registration.",
+      },
+      {
+        question: "Does the Party Wall Act deal with rights of light?",
+        answer:
+          "No. The Party Wall etc. Act 1996 covers shared walls, structures on or near the boundary, and excavation close to a neighbour's foundations — it has nothing to do with daylight. A right-to-light claim and a party wall notice are entirely separate processes, with separate surveyors.",
+      },
+      {
+        question: "Can a right-to-light claim force me to pull down a finished extension?",
+        answer:
+          "In principle, yes. Courts have ordered completed buildings altered or partly removed after a right-to-light claim succeeded, even where planning permission had been granted and the loss of light was assessed as small — it happened in the landmark case HKRUK II (CHC) Ltd v Heaney [2010]. It's uncommon, and usually avoidable by checking the risk before building, but the power to order it exists regardless of planning consent.",
+      },
+    ],
+    art: BLOG_ART["rights-of-light-overlooking-cranleigh"],
+  },
+  {
     slug: "cavity-wall-insulation-damp",
     title: "Cavity wall insulation: when it helps, and when it causes damp",
     category: "Insulation & energy",
@@ -2414,6 +2609,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "cranleigh-conservation-area-consent",
       "garage-conversions-cranleigh-permitted-development",
       "cranleigh-driveways-permeable-paving-dropped-kerbs",
+      "rights-of-light-overlooking-cranleigh",
     ],
     body: [
       {

@@ -16,6 +16,76 @@ import type { ReactNode } from "react";
  * corner, per the blog brief.
  */
 export const BLOG_ART: Record<string, ReactNode> = {
+  "rights-of-light-overlooking-cranleigh": (
+      <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="rolSky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#cfe3ee" /><stop offset="1" stopColor="#e4ecd8" />
+          </linearGradient>
+          <linearGradient id="rolLeftBg" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#eef4f8" /><stop offset="1" stopColor="#e2ecf2" />
+          </linearGradient>
+          <linearGradient id="rolRightBg" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#eef0e4" /><stop offset="1" stopColor="#e4e8d8" />
+          </linearGradient>
+          <linearGradient id="rolWall" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#c58462" /><stop offset="1" stopColor="#9d6044" />
+          </linearGradient>
+          <linearGradient id="rolRoof" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#5c6a72" /><stop offset="1" stopColor="#424e54" />
+          </linearGradient>
+          <radialGradient id="rolSun" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0" stopColor="#ffe9b0" /><stop offset="1" stopColor="#f3b94a" />
+          </radialGradient>
+        </defs>
+
+        <rect width="400" height="94" fill="url(#rolSky)" />
+        <circle cx="358" cy="28" r="16" fill="url(#rolSun)" opacity=".9" />
+        <text x="24" y="30" fontFamily="Helvetica,Arial,sans-serif" fontSize="14.5" fontWeight="700" fill="#1f2a30">One window, two separate problems</text>
+        <text x="24" y="50" fontFamily="Helvetica,Arial,sans-serif" fontSize="10.6" fill="#48555c">A civil right the courts decide, and a planning test the council decides</text>
+
+        <rect x="0" y="94" width="200" height="196" fill="url(#rolLeftBg)" />
+        <rect x="200" y="94" width="200" height="196" fill="url(#rolRightBg)" />
+        <path d="M200 94 V290" stroke="#e08a2b" strokeWidth="1.4" strokeDasharray="5 4" opacity=".7" />
+        <text x="100" y="112" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="10.5" fontWeight="700" fill="#2b5a7a" letterSpacing=".3">RIGHT TO LIGHT</text>
+        <text x="300" y="112" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="10.5" fontWeight="700" fill="#4a6a3a" letterSpacing=".3">OVERLOOKING</text>
+
+        {/* left scene: sunlight reaching a window across the boundary, a scale of justice for the civil right */}
+        <path d="M178 120 L120 158 M184 134 L128 166 M188 150 L134 178" stroke="#f3b94a" strokeWidth="2.6" strokeLinecap="round" opacity=".75" />
+        <rect x="58" y="158" width="62" height="100" fill="url(#rolWall)" stroke="#7a4a34" strokeWidth="1" />
+        <path d="M58 172 h62 M58 188 h62 M58 204 h62 M58 220 h62 M58 236 h62" stroke="#8a5a3e" strokeWidth=".6" opacity=".5" />
+        <rect x="72" y="172" width="34" height="36" fill="#f6efe0" stroke="#5a4030" strokeWidth="1.4" />
+        <path d="M89 172 V208 M72 190 H106" stroke="#5a4030" strokeWidth="1" />
+        <path d="M150 110 V258" stroke="#8a97a0" strokeWidth="1.2" strokeDasharray="3 3" opacity=".75" />
+        <text x="150" y="268" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="6.6" fill="#48555c">neighbour&apos;s boundary</text>
+        <path d="M44 232 V260 M32 232 H56" stroke="#2f4a5c" strokeWidth="2" strokeLinecap="round" />
+        <path d="M32 232 q-7 14 0 20 q7 -6 0 -20" fill="none" stroke="#2f4a5c" strokeWidth="1.6" />
+        <path d="M56 232 q-7 14 0 20 q7 -6 0 -20" fill="none" stroke="#2f4a5c" strokeWidth="1.6" />
+        <path d="M44 260 h18" stroke="#2f4a5c" strokeWidth="2" strokeLinecap="round" />
+        <text x="44" y="276" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="6.4" fill="#2f4a5c">decided by a court</text>
+        <text x="106" y="92" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="7" fontWeight="700" fill="#a8671f">20 YEARS&apos; UNBROKEN LIGHT</text>
+
+        {/* right scene: two facing houses, a measured distance, an eye for overlooking */}
+        <path d="M234 258 V196 L262 176 L290 196 V258 Z" fill="url(#rolRoof)" opacity=".92" />
+        <rect x="244" y="212" width="36" height="46" fill="#dfe3e0" stroke="#9aa39e" strokeWidth="1" />
+        <rect x="256" y="222" width="14" height="16" fill="#4a6a3a" stroke="#2f4a22" strokeWidth="1" />
+        <path d="M320 258 V196 L348 176 L376 196 V258 Z" fill="url(#rolRoof)" opacity=".92" />
+        <rect x="330" y="212" width="36" height="46" fill="#dfe3e0" stroke="#9aa39e" strokeWidth="1" />
+        <rect x="342" y="222" width="14" height="16" fill="#4a6a3a" stroke="#2f4a22" strokeWidth="1" />
+        <path d="M270 230 H340" stroke="#4a6a3a" strokeWidth="1.3" strokeDasharray="4 3" />
+        <path d="M270 230 l7 -4 M270 230 l7 4 M340 230 l-7 -4 M340 230 l-7 4" stroke="#4a6a3a" strokeWidth="1.3" fill="none" />
+        <text x="305" y="222" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="6.6" fill="#2f4a22">distance &amp; angle, not one rule</text>
+        <ellipse cx="305" cy="256" rx="15" ry="8" fill="#f6efe0" stroke="#2f4a22" strokeWidth="1.2" />
+        <circle cx="305" cy="256" r="5" fill="#2f4a22" />
+        <text x="305" y="278" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="6.4" fill="#2f4a22">decided by the council</text>
+
+        <rect y="290" width="400" height="110" fill="#1f2a30" />
+        <text x="24" y="316" fontFamily="Helvetica,Arial,sans-serif" fontSize="14.5" fontWeight="700" fill="#e8e4dc">Permission settles one of these — not both</text>
+        <text x="24" y="340" fontFamily="Helvetica,Arial,sans-serif" fontSize="11" fill="#8fa0a8">Right to light is a court matter; overlooking is a council one — check both before you dig</text>
+        <text x="24" y="362" fontFamily="Helvetica,Arial,sans-serif" fontSize="9.4" fill="#8fa0a8">Source: Prescription Act 1832 s3; Waverley Residential Extensions SPD (2010)</text>
+        <text x="376" y="388" fontFamily="Helvetica,Arial,sans-serif" fontSize="10" fontWeight="700" fill="#e08a2b" letterSpacing="1.3" textAnchor="end">PAUL MARTYN</text>
+      </svg>
+  ),
   "cavity-wall-insulation-damp": (
       <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
         <defs>

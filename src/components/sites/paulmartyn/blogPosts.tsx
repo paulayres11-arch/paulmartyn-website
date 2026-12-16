@@ -46,6 +46,131 @@ import { BLOG_ART } from "./blogArt";
  */
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "oil-tank-heat-pump-cranleigh-off-grid",
+    title: "Replacing an oil tank or fitting a heat pump in a Cranleigh home off the gas grid: planning and building control",
+    category: "Heating & services",
+    date: "2026-12-16",
+    seoTitle: "Off The Gas Grid In Cranleigh: Oil Tank Or Heat Pump Rules",
+    metaDescription:
+      "Replacing a failed oil tank or fitting a heat pump off the gas grid near Cranleigh: the planning permission, building control rules, grants and real costs explained.",
+    excerpt:
+      "A good number of homes around Cranleigh were never on mains gas, so when the oil tank finally fails the question isn't just who to call — it's whether you're still allowed to replace it like for like, and whether a heat pump needs permission instead.",
+    imageAlt:
+      "Illustration of a Cranleigh house off the gas grid split into two scenes: on the left an oil tank on a bunded base beside the house with fire-separation distances marked to the wall and boundary fence; on the right the same house with a wall-mounted heat pump, warm air waves, a crossed-out line showing the 1-metre boundary rule was dropped in 2025, and a small flag noting a listed building still needs consent, above a dark caption band reading off the grid still means on the rules",
+    related: [
+      "ev-chargers-cranleigh-permitted-development",
+      "septic-tanks-private-drainage-cranleigh",
+      "cranleigh-buildings-of-local-merit",
+    ],
+    body: [
+      {
+        type: "takeaways",
+        items: [
+          "There is **no outright ban** on replacing a failed oil tank like for like. A 2021 consultation floated phasing out fossil-fuel heating off the gas grid, but no commencement date has been set in law — check gov.uk before assuming otherwise.",
+          "A domestic oil tank up to **3,500 litres** is normally **permitted development**, but siting it forward of a wall facing the road, or within a **listed building's** curtilage, pulls it back into needing full planning permission.",
+          "An **air source heat pump** got easier to fit from **29 May 2025**, when England dropped the rule requiring permission for a unit within 1 metre of a boundary — it still has to pass a noise test, and size and siting carry their own conditions.",
+          "The **Boiler Upgrade Scheme** pays **£7,500** towards a heat pump as standard, rising to **£9,000** for an off-grid home moving off oil or LPG between **21 July 2026 and 31 March 2027** — real money against a typical £10,000–£14,000 install.",
+          "Cranleigh's listed buildings and conservation area keep their own tighter rules regardless of any national relaxation — get the site checked before ordering either a tank or a heat pump, not after.",
+        ],
+      },
+      { type: "p", text: "The call usually comes in January, with the tank already weeping oil onto frozen ground and the house a day or two from running cold. For plenty of homes around Cranleigh — the farms and cottages toward Rowly, the properties that never got a mains gas connection — oil has always been the default, and replacing a failed tank has always been a straightforward job. What's changed is it no longer feels that way, because every homeowner who's read a heat pump mandate headline now asks the same thing first: am I still allowed to just put another oil tank in?" },
+      { type: "p", text: "The honest answer is usually yes, with conditions that have nothing to do with climate policy and everything to do with planning and building control rules that predate the news. The heat pump side has its own conditions too, and they got noticeably easier in 2025 — which matters, since the Boiler Upgrade Scheme now pays more for an off-grid home switching off oil than for anyone else." },
+      { type: "p", text: "Both routes are live options here. Waverley is **92% rural**, and a meaningful share of that is off the mains gas network entirely — not a niche case in Cranleigh the way it might be in a town built around a gas main. Getting the rules right before the tank fails, rather than during the week it does, is the difference between a planned job and an emergency one." },
+      { type: "h2", text: "Can I still just replace a failed oil tank with another oil tank?" },
+      { type: "p", text: "Yes, in the great majority of cases. A 2021 consultation proposed ending new fossil-fuel heating installations in off-grid homes from the mid-2020s, with a heat-pump-first approach for replacements, and floated an eventual end to oil heating in this sector by the late 2030s. That consultation has not become law, and there is currently no statutory ban on fitting a new oil tank or boiler in an off-grid English home — the government's own timeline has visibly slipped since 2021. Treat any claim that you \"have to\" fit a heat pump by a fixed date with suspicion until you've checked gov.uk." },
+      { type: "p", text: "That's the moment to compare both routes properly rather than reflexively replacing like for like, since the sums have shifted." },
+      { type: "h2", text: "What planning and building control rules apply to replacing an oil tank?" },
+      { type: "p", text: "A domestic oil storage container up to **3,500 litres** is normally **permitted development** under Part 1, Class E of the Town and Country Planning (General Permitted Development) (England) Order 2015 — no planning application for a straightforward like-for-like swap. Two things take that right away:" },
+      {
+        type: "ul",
+        items: [
+          "Siting the tank **forward of a wall that fronts a highway**, on what the GPDO calls \"designated land\" — which includes a conservation area, and the whole of the **Cranleigh Conservation Area** on the High Street counts.",
+          "Any container within the **curtilage of a listed building** needs full planning permission regardless of size or siting — Cranleigh has **81 nationally listed buildings** per the Cranleigh Neighbourhood Plan, so this isn't a rare case here.",
+        ],
+      },
+      { type: "p", text: "Building control is the part people miss, because it isn't a planning question. Installing or replacing an oil tank is covered by **Approved Document J** (combustion appliances and fuel storage systems). An **OFTEC-registered technician** installing under the competent person scheme can self-certify the work, which is why most replacements never touch council building control. Use an unregistered installer and you're responsible for notifying building control yourself and paying for the inspection." },
+      { type: "p", text: "OFTEC's own domestic oil storage guidance (PUB19) sets the fire-separation distances a competent installer checks: roughly **1.8 metres from any building** unless a fire-resisting barrier is fitted, **760mm from a non-fire-rated boundary** such as a timber fence, and **600mm from screening or foliage** that isn't part of the boundary. Near a watercourse or drain, the installer also assesses whether it needs a **bund** holding at least 110% of the tank's capacity." },
+      { type: "h2", text: "Do I need planning permission for a heat pump at a Cranleigh home?" },
+      { type: "p", text: "For most houses, no — and this got easier in 2025. An air source heat pump is permitted development under Part 14, Class G of the GPDO. The big change: from **29 May 2025**, England dropped the long-standing rule requiring planning permission for a unit within 1 metre of a boundary. Several council websites still quote the old 1-metre rule — it's out of date, not a local variation." },
+      {
+        type: "ul",
+        items: [
+          "The outdoor unit's volume must not exceed **1.5 cubic metres** on a house (0.6m³ for a block of flats).",
+          "It must pass the **MCS Planning Standard (MCS 020)** noise test — the predicted level at the nearest noise-sensitive window, adjusted for distance and directivity, is capped at **42 dB(A)**.",
+          "A **pitched roof** installation isn't permitted development; on a **flat roof**, every part of the unit must sit at least 1 metre from the edge.",
+          "Only **one** heat pump per dwelling under permitted development, unless an existing one is being replaced.",
+        ],
+      },
+      {
+        type: "quote",
+        text: "Most of the heat pump jobs we quote off the gas grid round here never need a planning application these days — the boundary rule that used to catch people out on a tight plot is gone. What actually stops a job is the noise test on a close-set cottage, or finding out partway through that the house is listed. Get both checked before you order the unit, not after.",
+        attribution: "Paul Martyn, P Martyn Co Ltd",
+      },
+      { type: "h2", text: "What's different if the house is listed or inside the conservation area?" },
+      { type: "p", text: "Permitted development for heat pumps doesn't apply within the **curtilage of a listed building** — any installation needs a full householder planning application and a separate **Listed Building Consent**, the same way covered for [EV chargers at a Cranleigh home](/blog/ev-chargers-cranleigh-permitted-development). Waverley's conservation officers typically want the unit sited away from the principal elevation and the pipework run to minimise damage to historic fabric." },
+      { type: "p", text: "Inside the **Cranleigh Conservation Area**, or any \"Article 2(3) land\", the permitted development right is narrower even where the building isn't listed: a heat pump can't go on a wall or roof fronting a highway, or sit closer to a highway than the nearest part of the original house — separate from the noise and volume conditions above." },
+      { type: "p", text: "None of this touches the **174 Buildings of Local Merit** the same way — that list is a material planning consideration Waverley weighs, not a statutory designation, so a heat pump there usually follows the ordinary permitted development route unless the conservation area or another designation also applies, covered fully in [Cranleigh heritage: the second list your house might be on](/blog/cranleigh-buildings-of-local-merit)." },
+      { type: "h2", text: "What does a heat pump actually cost, and what does the grant pay?" },
+      { type: "p", text: "As a national guide, an air source heat pump installed at a three-bedroom house runs **£10,000–£14,000** before any grant, depending on radiator or pipework upgrades and the hot water cylinder needed. Ground source systems cost considerably more — commonly **£15,000–£30,000**, more again with a borehole rather than trenching — and suit a bigger plot more readily than most Cranleigh cottages have." },
+      {
+        type: "table",
+        caption: "What's on the table, in money and time",
+        head: ["Item", "Figure"],
+        rows: [
+          ["Oil tank replacement, typical bunded tank, installed", "£1,500 – £3,500"],
+          ["Air source heat pump, installed, 3-bed house (before grant)", "£10,000 – £14,000"],
+          ["Ground source heat pump, installed (before grant)", "£15,000 – £30,000+"],
+          ["Boiler Upgrade Scheme grant, standard rate", "£7,500"],
+          ["Boiler Upgrade Scheme grant, off-grid oil/LPG switch (21 Jul 2026 – 31 Mar 2027)", "£9,000"],
+          ["Noise test result needed to stay permitted development", "42 dB(A) at nearest noise-sensitive window"],
+        ],
+      },
+      { type: "p", text: "The **Boiler Upgrade Scheme** grant is paid through an MCS-certified installer, not claimed directly, and the £9,000 off-grid rate is aimed squarely at this kind of Cranleigh property. Net of the grant, a typical off-grid air source install lands around **£1,000–£5,000** out of pocket — in the same ballpark as replacing the oil tank outright once the boiler itself is accounted for." },
+      { type: "h2", text: "How do I actually decide, and when should I book the work?" },
+      { type: "p", text: "The worst time to decide is the week the tank fails, with the house getting cold and a like-for-like swap the only option fast enough. The right time is 6–12 months before, when there's room for a proper heat pump survey — a heat loss calculation, a check on the existing radiators and pipework, and a genuine installed quote — weighed against a straight tank replacement with eyes open, rather than defaulting to whoever can turn up this week." },
+      { type: "p", text: "A failing tank usually gives some warning — a rusting base, a weeping seam, or simply age, since most tanks are rated for around 20 years. If yours is approaching that without a leak yet, that's the window to get both routes quoted calmly, check whether the property sits inside the conservation area or a listed curtilage, and book whichever survey the chosen route needs before winter forces the decision for you." },
+      {
+        type: "callout",
+        title: "The saving",
+        text: "An off-grid Cranleigh home switching from oil to a heat pump between **21 July 2026 and 31 March 2027** gets **£9,000** from the Boiler Upgrade Scheme rather than the standard **£7,500** — an extra **£1,500** that costs nothing beyond booking the work inside that window with an MCS-certified installer. Missing it by waiting for an emergency tank failure in January can cost that £1,500 outright, on top of whichever route you end up taking in a hurry.",
+      },
+      { type: "p", text: "Off the gas grid, the rules have eased for heat pumps and stayed put for oil — the decision comes down to money and timing, not a permission you're not allowed to get. Either way, it's worth having that conversation with [builders in Cranleigh](/areas/cranleigh), who deal with both oil tank fire-separation distances and heat pump noise tests, rather than finding out which rule applies mid-emergency." },
+    ],
+    faqs: [
+      {
+        question: "Do I need planning permission to replace an oil tank in Cranleigh?",
+        answer:
+          "Usually not. A domestic oil tank up to 3,500 litres is normally permitted development under Part 1, Class E of the GPDO. You need full planning permission if the tank sits forward of a wall fronting the highway in the Cranleigh Conservation Area, or anywhere within the curtilage of one of the parish's 81 listed buildings.",
+      },
+      {
+        question: "Is there a ban on installing a new oil boiler or tank in England?",
+        answer:
+          "No, not currently. A 2021 government consultation proposed phasing out new fossil-fuel heating installations off the gas grid, but it has not become law and no commencement date has been confirmed. There is no statutory ban on fitting a new oil tank or boiler in an existing off-grid home at the time of writing — check gov.uk for the current position before assuming otherwise.",
+      },
+      {
+        question: "Do I need planning permission for an air source heat pump at my Cranleigh home?",
+        answer:
+          "Usually not, since a 2025 amendment dropped the old rule requiring permission for a unit within 1 metre of a boundary. It still needs to pass the MCS 020 noise test (42 dB(A) at the nearest noise-sensitive window), stay under 1.5 cubic metres, and avoid a pitched roof. The curtilage of a listed building and parts of the Cranleigh Conservation Area keep their own, stricter rules regardless.",
+      },
+      {
+        question: "What's different about fitting a heat pump on a listed Cranleigh building?",
+        answer:
+          "Permitted development for heat pumps doesn't apply within the curtilage of a listed building at all. You'll need a full householder planning application and a separate Listed Building Consent, and Waverley's conservation officers will usually want the unit sited away from the principal elevation.",
+      },
+      {
+        question: "How much does the Boiler Upgrade Scheme pay towards a heat pump?",
+        answer:
+          "£7,500 as standard. Off-gas-grid homes switching from oil or LPG qualify for an uplifted £9,000 between 21 July 2026 and 31 March 2027. The grant is applied for through an MCS-certified installer, not claimed directly by the homeowner.",
+      },
+      {
+        question: "Does an oil tank have to be a set distance from my house or the boundary?",
+        answer:
+          "Yes. OFTEC's domestic oil storage guidance (PUB19) sets fire-separation distances a competent installer checks: roughly 1.8 metres from any building unless a fire-resisting barrier is fitted, 760mm from a non-fire-rated boundary such as a timber fence, and 600mm from screening or foliage that isn't part of the boundary itself.",
+      }
+    ],
+    art: BLOG_ART["oil-tank-heat-pump-cranleigh-off-grid"],
+  },
+  {
     slug: "rights-of-light-overlooking-cranleigh",
     title: "Rights of light and overlooking when extending in Cranleigh: what actually stops a project",
     category: "Planning & surveys",
@@ -2095,7 +2220,7 @@ export const BLOG_POSTS: BlogPost[] = [
     imageAlt:
       "Illustration contrasting two Cranleigh driveways side by side: an ordinary house with a car plugged into a wall-mounted EV charger marked with a tick for no planning application needed, and a timber-framed listed cottage with a heritage plaque, a charging cable and a warning mark showing planning permission and listed building consent are needed.",
     related: [
-      "solar-panels-cranleigh-planning-permission",
+      "oil-tank-heat-pump-cranleigh-off-grid",
       "garage-conversions-cranleigh-permitted-development",
       "cranleigh-buildings-of-local-merit",
     ],

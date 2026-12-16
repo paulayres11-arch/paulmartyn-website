@@ -16,6 +16,86 @@ import type { ReactNode } from "react";
  * corner, per the blog brief.
  */
 export const BLOG_ART: Record<string, ReactNode> = {
+  "oil-tank-heat-pump-cranleigh-off-grid": (
+      <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="othpSkyLeft" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#aebcc4" /><stop offset="1" stopColor="#d7dee0" />
+          </linearGradient>
+          <linearGradient id="othpSkyRight" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#cfe3ee" /><stop offset="1" stopColor="#e4ecd8" />
+          </linearGradient>
+          <linearGradient id="othpWall" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#c58462" /><stop offset="1" stopColor="#9d6044" />
+          </linearGradient>
+          <linearGradient id="othpTank" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stopColor="#8a97a0" /><stop offset="1" stopColor="#5c6a72" />
+          </linearGradient>
+          <linearGradient id="othpOil" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#f3d9a0" /><stop offset="1" stopColor="#c58e3a" />
+          </linearGradient>
+          <linearGradient id="othpUnit" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#f2efe8" /><stop offset="1" stopColor="#cfd2cc" />
+          </linearGradient>
+          <radialGradient id="othpSun" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0" stopColor="#ffe9b0" /><stop offset="1" stopColor="#f3b94a" />
+          </radialGradient>
+        </defs>
+
+        <rect width="400" height="94" fill="url(#othpSkyLeft)" />
+        <text x="24" y="30" fontFamily="Helvetica,Arial,sans-serif" fontSize="14" fontWeight="700" fill="#1f2a30">Off the grid, two different rulebooks</text>
+        <text x="24" y="50" fontFamily="Helvetica,Arial,sans-serif" fontSize="10.4" fill="#48555c">Replacing a failed oil tank, or fitting a heat pump instead</text>
+
+        <rect x="0" y="94" width="200" height="196" fill="url(#othpSkyLeft)" />
+        <rect x="200" y="94" width="200" height="196" fill="url(#othpSkyRight)" />
+        <path d="M200 94 V290" stroke="#e08a2b" strokeWidth="1.4" strokeDasharray="5 4" opacity=".7" />
+        <text x="100" y="112" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="10" fontWeight="700" fill="#4a5a62" letterSpacing=".3">OIL TANK</text>
+        <text x="300" y="112" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="10" fontWeight="700" fill="#a8671f" letterSpacing=".3">HEAT PUMP</text>
+
+        {/* left scene: house wall with oil tank on a bunded base, fire-separation distances marked */}
+        <circle cx="42" cy="26" r="13" fill="#eef1f2" opacity=".6" />
+        <rect x="56" y="150" width="60" height="108" fill="url(#othpWall)" stroke="#7a4a34" strokeWidth="1" />
+        <path d="M56 164 h60 M56 180 h60 M56 196 h60 M56 212 h60 M56 228 h60 M56 244 h60" stroke="#8a5a3e" strokeWidth=".6" opacity=".5" />
+        <rect x="68" y="164" width="30" height="32" fill="#f6efe0" stroke="#5a4030" strokeWidth="1.2" />
+        <path d="M83 164 V196 M68 180 H98" stroke="#5a4030" strokeWidth="1" />
+        <rect x="128" y="206" width="48" height="4" fill="#7a4a34" opacity=".5" />
+        <rect x="130" y="186" width="44" height="20" rx="2" fill="url(#othpTank)" stroke="#424e54" strokeWidth="1.2" />
+        <rect x="133" y="190" width="38" height="10" fill="url(#othpOil)" opacity=".9" />
+        <circle cx="163" cy="191" r="1.6" fill="#1f2a30" />
+        <path d="M118 258 V150" stroke="#8a97a0" strokeWidth="1.1" strokeDasharray="3 3" opacity=".7" />
+        <path d="M118 182 H130" stroke="#a8671f" strokeWidth="1.2" />
+        <path d="M118 182 l5 -3 M118 182 l5 3 M130 182 l-5 -3 M130 182 l-5 3" stroke="#a8671f" strokeWidth="1.2" fill="none" />
+        <text x="124" y="176" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="6" fill="#a8671f" fontWeight="700">1.8M</text>
+        <path d="M176 196 H196" stroke="#2f4a5c" strokeWidth="1.1" strokeDasharray="3 3" opacity=".7" />
+        <rect x="194" y="150" width="4" height="108" fill="#8a5a3e" opacity=".55" />
+        <text x="186" y="212" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="6" fill="#2f4a5c" fontWeight="700">760MM</text>
+        <text x="153" y="272" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="6.4" fill="#48555c">fire-separation distances, Approved Document J</text>
+
+        {/* right scene: house wall with wall-mounted heat pump, warm air waves, crossed-out 1m boundary rule, listed flag */}
+        <circle cx="358" cy="26" r="16" fill="url(#othpSun)" opacity=".9" />
+        <rect x="236" y="150" width="60" height="108" fill="url(#othpWall)" stroke="#7a4a34" strokeWidth="1" />
+        <path d="M236 164 h60 M236 180 h60 M236 196 h60 M236 212 h60 M236 228 h60 M236 244 h60" stroke="#8a5a3e" strokeWidth=".6" opacity=".5" />
+        <rect x="248" y="164" width="30" height="32" fill="#f6efe0" stroke="#5a4030" strokeWidth="1.2" />
+        <path d="M263 164 V196 M248 180 H278" stroke="#5a4030" strokeWidth="1" />
+        <rect x="300" y="204" width="40" height="26" rx="2" fill="url(#othpUnit)" stroke="#9aa39e" strokeWidth="1.2" />
+        <rect x="304" y="209" width="14" height="16" fill="#dfe3e0" stroke="#9aa39e" strokeWidth=".8" />
+        <path d="M322 212 h12 M322 217 h12 M322 222 h12" stroke="#9aa39e" strokeWidth="1" />
+        <path d="M320 198 q4 -8 0 -16 M330 198 q4 -8 0 -16 M310 198 q4 -8 0 -16" stroke="#e08a2b" strokeWidth="1.4" strokeLinecap="round" fill="none" opacity=".75" />
+        <path d="M340 150 V258" stroke="#8a97a0" strokeWidth="1" strokeDasharray="2 3" opacity=".55" />
+        <path d="M296 240 H364" stroke="#a8671f" strokeWidth="1.3" strokeDasharray="4 3" opacity=".8" />
+        <path d="M310 234 l48 12 M358 234 l-48 12" stroke="#7a2c20" strokeWidth="1.6" />
+        <text x="332" y="252" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="6" fill="#4a6a3a" fontWeight="700">1M BOUNDARY RULE DROPPED 2025</text>
+        <path d="M350 160 v20" stroke="#4a5a62" strokeWidth="1.6" />
+        <path d="M350 160 h12 v7 l-12 4 Z" fill="#7a2c20" />
+        <text x="250" y="272" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="6.4" fill="#48555c">listed? consent still needed, whatever the rule says</text>
+
+        <rect y="290" width="400" height="110" fill="#1f2a30" />
+        <text x="24" y="316" fontFamily="Helvetica,Arial,sans-serif" fontSize="14" fontWeight="700" fill="#e8e4dc">Off the grid still means on the rules</text>
+        <text x="24" y="340" fontFamily="Helvetica,Arial,sans-serif" fontSize="10.6" fill="#8fa0a8">No ban on replacing oil; easier permitted development for a heat pump since 2025</text>
+        <text x="24" y="362" fontFamily="Helvetica,Arial,sans-serif" fontSize="9.2" fill="#8fa0a8">Source: GPDO 2015 Parts 1 &amp; 14; OFTEC PUB19; Approved Document J; MCS 020</text>
+        <text x="376" y="388" fontFamily="Helvetica,Arial,sans-serif" fontSize="10" fontWeight="700" fill="#e08a2b" letterSpacing="1.3" textAnchor="end">PAUL MARTYN</text>
+      </svg>
+  ),
   "rights-of-light-overlooking-cranleigh": (
       <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
         <defs>

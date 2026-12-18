@@ -16,6 +16,72 @@ import type { ReactNode } from "react";
  * corner, per the blog brief.
  */
 export const BLOG_ART: Record<string, ReactNode> = {
+  "minimum-ceiling-height-loft-basement": (
+      <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="mchSky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#cfe3ee" /><stop offset="1" stopColor="#e9f0e0" />
+          </linearGradient>
+          <linearGradient id="mchRoof" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#6b7a82" /><stop offset="1" stopColor="#424e54" />
+          </linearGradient>
+          <linearGradient id="mchSoil" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#8a6a4a" /><stop offset="1" stopColor="#5c452f" />
+          </linearGradient>
+          <linearGradient id="mchRoom" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#f3efe6" /><stop offset="1" stopColor="#e6ddcd" />
+          </linearGradient>
+        </defs>
+
+        <rect width="400" height="94" fill="url(#mchSky)" />
+        <text x="24" y="30" fontFamily="Helvetica,Arial,sans-serif" fontSize="14" fontWeight="700" fill="#1f2a30">No fixed minimum — but two numbers that are</text>
+        <text x="24" y="50" fontFamily="Helvetica,Arial,sans-serif" fontSize="10.4" fill="#48555c">What Building Regulations actually control in a loft or basement</text>
+
+        {/* loft panel: roof cross-section, ridge-height dimension, low-headroom eaves zones */}
+        <rect x="0" y="94" width="400" height="118" fill="url(#mchSky)" />
+        <polygon points="200,100 314,162 86,162" fill="url(#mchRoof)" stroke="#2f3a40" strokeWidth="1.2" />
+        <rect x="192" y="98" width="16" height="6" fill="#2f3a40" />
+        <rect x="86" y="162" width="228" height="30" fill="url(#mchRoom)" stroke="#9aa39e" strokeWidth="1" />
+        <path d="M86 188 h228" stroke="#b7ab95" strokeWidth="1" strokeDasharray="3 2" opacity=".7" />
+
+        <path d="M86,162 L86,192 L146,192 L122,140 Z" fill="#e08a2b" opacity=".22" />
+        <path d="M314,162 L314,192 L254,192 L278,140 Z" fill="#e08a2b" opacity=".22" />
+        <text x="112" y="183" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="5.6" fill="#a8671f" fontWeight="700">&lt;1.5M</text>
+        <text x="112" y="190" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="4.6" fill="#a8671f">EXCLUDED (RICS)</text>
+
+        <path d="M200 100 V192" stroke="#1f2a30" strokeWidth="1.1" strokeDasharray="2 3" opacity=".8" />
+        <path d="M200 100 l-4 6 M200 100 l4 6" stroke="#1f2a30" strokeWidth="1.1" fill="none" />
+        <text x="206" y="124" fontFamily="Helvetica,Arial,sans-serif" fontSize="6.2" fill="#1f2a30" fontWeight="700">RIDGE: 2.4M IDEAL</text>
+        <text x="206" y="158" fontFamily="Helvetica,Arial,sans-serif" fontSize="6.2" fill="#1f2a30" fontWeight="700">2.2M MIN USABLE</text>
+        <text x="200" y="207" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="6" fill="#48555c" fontStyle="italic">rest of house below, not to scale</text>
+
+        {/* basement panel: ground line, stairs with headroom, escape window */}
+        <path d="M0 212 H400" stroke="#e08a2b" strokeWidth="1.2" strokeDasharray="5 3" opacity=".8" />
+        <text x="24" y="209" fontFamily="Helvetica,Arial,sans-serif" fontSize="6" fill="#a8671f" fontWeight="700" letterSpacing=".3">GROUND LEVEL</text>
+
+        <rect x="70" y="212" width="260" height="78" fill="url(#mchSoil)" />
+        <rect x="84" y="218" width="232" height="60" fill="url(#mchRoom)" stroke="#9aa39e" strokeWidth="1" />
+
+        <path d="M84 222 h14 v8 h-14 Z M98 230 h14 v8 h-14 Z M112 238 h14 v8 h-14 Z M126 246 h14 v8 h-14 Z" fill="#cfc6b4" stroke="#9aa39e" strokeWidth=".7" />
+        <path d="M84 220 H150" stroke="#1f2a30" strokeWidth="1" strokeDasharray="2 3" opacity=".8" />
+        <text x="90" y="216" fontFamily="Helvetica,Arial,sans-serif" fontSize="5.6" fill="#1f2a30" fontWeight="700">2M STANDARD</text>
+        <text x="90" y="266" fontFamily="Helvetica,Arial,sans-serif" fontSize="5.1" fill="#7a2c20" fontWeight="700">LOFT’S 1.9–1.8M EXCEPTION</text>
+        <text x="90" y="273" fontFamily="Helvetica,Arial,sans-serif" fontSize="5.1" fill="#7a2c20" fontWeight="700">DOESN’T APPLY HERE</text>
+
+        <rect x="260" y="230" width="30" height="20" fill="#dfe9ee" stroke="#5c6a72" strokeWidth="1.2" />
+        <path d="M260 240 H290 M275 230 V250" stroke="#5c6a72" strokeWidth="1" />
+        <path d="M275 230 C 275 202, 318 198, 328 178" stroke="#4a6a3a" strokeWidth="1.3" strokeDasharray="3 2" fill="none" />
+        <path d="M328 178 l-6 5 M328 178 l2 7" stroke="#4a6a3a" strokeWidth="1.3" fill="none" />
+        <text x="292" y="272" fontFamily="Helvetica,Arial,sans-serif" fontSize="5.4" fill="#4a6a3a" fontWeight="700">ESCAPE ROUTE</text>
+        <text x="292" y="279" fontFamily="Helvetica,Arial,sans-serif" fontSize="5.4" fill="#4a6a3a" fontWeight="700">PART B</text>
+
+        <rect y="290" width="400" height="110" fill="#1f2a30" />
+        <text x="24" y="316" fontFamily="Helvetica,Arial,sans-serif" fontSize="14" fontWeight="700" fill="#e8e4dc">Height isn’t the rule — the stair and the exit are</text>
+        <text x="24" y="340" fontFamily="Helvetica,Arial,sans-serif" fontSize="10.6" fill="#8fa0a8">No general minimum ceiling height; 2m stair headroom, reduced for loft stairs only</text>
+        <text x="24" y="362" fontFamily="Helvetica,Arial,sans-serif" fontSize="9.2" fill="#8fa0a8">Source: Approved Document K; Approved Document B; RICS Property Measurement</text>
+        <text x="376" y="388" fontFamily="Helvetica,Arial,sans-serif" fontSize="10" fontWeight="700" fill="#e08a2b" letterSpacing="1.3" textAnchor="end">PAUL MARTYN</text>
+      </svg>
+  ),
   "oil-tank-heat-pump-cranleigh-off-grid": (
       <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
         <defs>

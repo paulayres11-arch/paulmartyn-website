@@ -388,7 +388,7 @@ a British Standard, an Act, a trade body's guidance.
 - [done 2026-11-27] What an EPC rating actually measures, and why it matters before a renovation
 - [done 2026-12-04] Flood risk and new extensions: what a Flood Risk Assessment covers
 - [done 2026-12-11] Cavity wall insulation: when it helps, and when it causes damp
-- [ ] Minimum ceiling heights and head height: what Building Regulations actually say for a loft or basement room
+- [done 2026-12-18] Minimum ceiling heights and head height: what Building Regulations actually say for a loft or basement room
 - [ ] Ventilation in a new bathroom or kitchen: Approved Document F and why extractor fans fail inspection
 - [ ] What NHBC's six-year defects cover actually insures, and what it doesn't
 - [ ] Soundproofing between flats and converted houses: Part E of the Building Regulations explained

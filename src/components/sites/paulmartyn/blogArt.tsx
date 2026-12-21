@@ -16,6 +16,80 @@ import type { ReactNode } from "react";
  * corner, per the blog brief.
  */
 export const BLOG_ART: Record<string, ReactNode> = {
+  "listed-building-consent-curtilage-cranleigh": (
+      <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="lbcSky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#cfe3ee" /><stop offset="1" stopColor="#e9f0e0" />
+          </linearGradient>
+          <linearGradient id="lbcGrass" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#aac48a" /><stop offset="1" stopColor="#8aab68" />
+          </linearGradient>
+          <linearGradient id="lbcTimberWall" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#f1e6cf" /><stop offset="1" stopColor="#e2d3ad" />
+          </linearGradient>
+          <linearGradient id="lbcRoof" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#7a4a34" /><stop offset="1" stopColor="#53301f" />
+          </linearGradient>
+          <linearGradient id="lbcBrick" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#c58462" /><stop offset="1" stopColor="#a06a4a" />
+          </linearGradient>
+          <linearGradient id="lbcShed" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#c7ccce" /><stop offset="1" stopColor="#9fa5a8" />
+          </linearGradient>
+        </defs>
+
+        <rect width="400" height="88" fill="url(#lbcSky)" />
+        <text x="24" y="30" fontFamily="Helvetica,Arial,sans-serif" fontSize="14" fontWeight="700" fill="#1f2a30">Listing doesn&apos;t stop at the front door</text>
+        <text x="24" y="50" fontFamily="Helvetica,Arial,sans-serif" fontSize="10.4" fill="#48555c">A pre-1948 wall or outbuilding inside the boundary can be listed too</text>
+
+        {/* garden / plot */}
+        <rect x="0" y="88" width="400" height="212" fill="url(#lbcGrass)" />
+
+        {/* curtilage boundary — dashed amber line looping cottage, wall and outbuilding */}
+        <path d="M44,108 L44,250 Q44,262 56,262 L300,262 Q312,262 312,250 L312,150 Q312,138 300,138 L205,138 L205,108 Z"
+          fill="none" stroke="#e08a2b" strokeWidth="2.4" strokeDasharray="7 5" />
+        <text x="54" y="122" fontFamily="Helvetica,Arial,sans-serif" fontSize="6.4" fontWeight="700" fill="#a8671f" letterSpacing=".3">CURTILAGE BOUNDARY</text>
+
+        {/* main cottage — timber framed, jettied, listed Grade II */}
+        <polygon points="130,118 72,152 188,152" fill="url(#lbcRoof)" stroke="#2f1d12" strokeWidth="1" />
+        <rect x="80" y="152" width="100" height="72" fill="url(#lbcTimberWall)" stroke="#5c4530" strokeWidth="1" />
+        <path d="M80 152 v72 M100 152 v72 M120 152 v72 M140 152 v72 M160 152 v72 M180 152 v72 M80 176 h100 M80 200 h100" stroke="#6b4e30" strokeWidth="2.4" opacity=".85" />
+        <rect x="118" y="188" width="22" height="36" fill="#4a3620" stroke="#2f1d12" strokeWidth="1" />
+        <rect x="90" y="166" width="14" height="14" fill="#cfe3ee" stroke="#4a3620" strokeWidth="1.1" />
+        <rect x="158" y="166" width="14" height="14" fill="#cfe3ee" stroke="#4a3620" strokeWidth="1.1" />
+        <rect x="100" y="100" width="18" height="7" fill="#2f1d12" />
+        <text x="130" y="240" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="7" fontWeight="700" fill="#1f2a30">LISTED — GRADE II</text>
+
+        {/* garden wall linking cottage to outbuilding, inside the boundary */}
+        <rect x="188" y="206" width="70" height="18" fill="url(#lbcBrick)" stroke="#7a4a34" strokeWidth="1" />
+        <path d="M188 212 h70 M196 206 v18 M212 206 v18 M228 206 v18 M244 206 v18" stroke="#8a5a3e" strokeWidth=".7" opacity=".6" />
+        <text x="223" y="202" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="5.6" fontWeight="700" fill="#1f2a30">C18 WALL</text>
+
+        {/* outbuilding inside curtilage — brick, pre-1948, same protection as the house */}
+        <polygon points="283,158 258,180 308,180" fill="url(#lbcRoof)" stroke="#2f1d12" strokeWidth="1" />
+        <rect x="263" y="180" width="40" height="46" fill="url(#lbcBrick)" stroke="#7a4a34" strokeWidth="1" />
+        <path d="M263 192 h40 M263 204 h40 M263 216 h40" stroke="#8a5a3e" strokeWidth=".7" opacity=".6" />
+        <rect x="276" y="200" width="14" height="26" fill="#4a3620" stroke="#2f1d12" strokeWidth="1" />
+        <text x="283" y="238" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="5.6" fontWeight="700" fill="#1f2a30">OLD GARAGE</text>
+        <text x="283" y="246" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="5.4" fontWeight="700" fill="#a8671f">PRE-1948 + INSIDE = LISTED TOO</text>
+
+        {/* modern shed outside the boundary — not caught */}
+        <rect x="332" y="222" width="44" height="34" fill="url(#lbcShed)" stroke="#5c6a72" strokeWidth="1" />
+        <polygon points="330,222 378,222 368,210 340,210" fill="#8d9194" stroke="#5c6a72" strokeWidth="1" />
+        <text x="354" y="266" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="5.4" fontWeight="700" fill="#44535a">2015 SHED</text>
+        <text x="354" y="273" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="5.4" fontWeight="700" fill="#44535a">OUTSIDE = NOT CAUGHT</text>
+
+        <rect x="0" y="282" width="400" height="18" fill="url(#lbcGrass)" opacity=".001" />
+        <text x="200" y="296" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="6" fill="#3f5a2e" fontStyle="italic">not to scale — every curtilage is judged on its own facts</text>
+
+        <rect y="300" width="400" height="100" fill="#1f2a30" />
+        <text x="24" y="326" fontFamily="Helvetica,Arial,sans-serif" fontSize="14" fontWeight="700" fill="#e8e4dc">Free to apply for. Not free to ignore.</text>
+        <text x="24" y="349" fontFamily="Helvetica,Arial,sans-serif" fontSize="10.4" fill="#8fa0a8">No fee for Listed Building Consent itself — but working without it is a criminal offence with no time limit</text>
+        <text x="24" y="368" fontFamily="Helvetica,Arial,sans-serif" fontSize="9.4" fill="#8fa0a8">Source: Planning Portal; Historic England Advice Note 10; Section 9, Planning (Listed Buildings) Act 1990</text>
+        <text x="376" y="390" fontFamily="Helvetica,Arial,sans-serif" fontSize="10" fontWeight="700" fill="#e08a2b" letterSpacing="1.3" textAnchor="end">PAUL MARTYN</text>
+      </svg>
+  ),
   "minimum-ceiling-height-loft-basement": (
       <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
         <defs>

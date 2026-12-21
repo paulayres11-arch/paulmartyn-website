@@ -46,6 +46,159 @@ import { BLOG_ART } from "./blogArt";
  */
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "listed-building-consent-curtilage-cranleigh",
+    title:
+      "Extending a listed building in Cranleigh: what Listed Building Consent actually covers, and curtilage listing",
+    category: "Heritage",
+    date: "2026-12-21",
+    seoTitle: "Listed Building Consent In Cranleigh: What's Covered And Why",
+    metaDescription:
+      "Listed Building Consent covers more than the features named in the list entry — and can reach a garage or garden wall through curtilage listing. What it covers, costs and how long it takes.",
+    excerpt:
+      "Listing a house doesn't just protect the bits mentioned in the list entry — it can reach the whole building, and sometimes the garage or garden wall beside it too. What curtilage listing actually catches, and what happens if you miss it.",
+    imageAlt:
+      "Illustration of a timber-framed listed cottage inside a dashed amber curtilage boundary that also loops around an old brick garage and a garden wall, both labelled pre-1948 and inside the boundary so listed too, next to a modern shed sitting outside the boundary line and labelled not caught",
+    related: [
+      "cranleigh-buildings-of-local-merit",
+      "cranleigh-conservation-area-consent",
+      "replacing-windows-cranleigh-conservation-area",
+    ],
+    body: [
+      {
+        type: "takeaways",
+        items: [
+          "Listing protects the **whole building**, inside and out, not just the features named in the list entry — a council officer can pursue works nowhere near the parts your research turned up.",
+          "A garage, wall or outbuilding can become **curtilage listed** automatically if it pre-dates **1 July 1948** and sits within the grounds of a listed building, with no separate listing of its own and no notice sent to tell you.",
+          "There is **no application fee** for Listed Building Consent itself — but carrying out the work first is a criminal offence, and unlike ordinary planning breaches, enforcement carries **no time limit**.",
+          "Cranleigh parish has **81 nationally listed buildings** — 80 Grade II and one Grade II*, the Church of St Nicolas — so the odds of owning one, or standing next to one, are real.",
+          "A short pre-application check with Waverley's heritage team before quoting for demolition or alteration work is the cheapest insurance against either a refused retrospective application or an order to put the work back.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The call usually starts the same way. Someone has bought a cottage near the centre of the village, the old brick garage at the side has seen better days, and it's coming down to make room for a proper extension. The house itself is listed — everyone knows that — but the garage is a separate building, standing on its own footing. Surely that's just a garage.",
+      },
+      {
+        type: "p",
+        text: "Sometimes it is. Sometimes it isn't, and the only way to find out before the digger turns up is to ask the right question first. Listing doesn't stop at the front door, and it doesn't always stop at the boundary of the building itself either. Getting that wrong is one of the few mistakes on an older Cranleigh property that can turn into a criminal matter rather than a planning one.",
+      },
+      {
+        type: "p",
+        text: "None of this is a reason to avoid buying or extending a listed house — it's one of the more rewarding things we work on. It is a reason to find out what you're actually dealing with before any quote is firm.",
+      },
+      { type: "h2", text: "What does Listed Building Consent actually cover?" },
+      {
+        type: "p",
+        text: "**Listed Building Consent** is a separate control from ordinary planning permission, and it protects the entire building, not a curated highlights reel. The written description in a list entry — \"timber-framed hall house, 17th century, refronted in brick\" — helps identify the building; it doesn't draw a line around what's protected. Historic England and the Planning Portal are both clear that listing covers a building's exterior and interior, and any object or structure fixed to it, whether or not that feature is named in the citation.",
+      },
+      {
+        type: "p",
+        text: "That reaches further than most owners expect. An altered Victorian staircase, a later fireplace surround, a lean-to kitchen added in the 1960s — all of it is potentially covered, because the test is whether a change affects the building's special architectural or historic interest, not whether that specific feature was singled out when it was listed. Repairs genuinely identical in design, material and technique don't normally need consent; a repair that changes any of those three does, and that line is where most disputes start.",
+      },
+      { type: "h2", text: "What is curtilage listing — and could my garage or garden wall already have it?" },
+      {
+        type: "p",
+        text: "This is the part that catches people who've done their homework on the house and stopped there. Under the **Planning (Listed Buildings and Conservation Areas) Act 1990**, a structure within the **curtilage** of a listed building — broadly, the land and other buildings around and associated with it — is treated in law as part of that listed building, provided it has formed part of the land **since before 1 July 1948**. Historic England's Advice Note 10, *Listed Buildings and Curtilage*, sets out the test in full, and it applies whether or not the structure has ever appeared on a list entry of its own.",
+      },
+      {
+        type: "p",
+        text: "A curtilage-listed structure gets exactly the same statutory protection as the main house — the same consent requirement, the same offence if you skip it. The courts have been consistent that working out what counts as curtilage is genuinely case-specific: a wall a few metres from the house is a different question from a former coach house at the far end of a long garden, and there is no fixed distance that settles it either way. Where a straight answer matters — before quoting for demolition, say — Historic England's paid Listing Enhancement service, or a conservation officer's pre-application view, gets a definitive ruling rather than a guess.",
+      },
+      { type: "h2", text: "Which of Cranleigh's buildings does this actually affect?" },
+      {
+        type: "p",
+        text: "More than you'd think for a village this size. The parish has **81 nationally listed buildings** under the **Cranleigh Neighbourhood Plan**, made on 15 July 2024 — 80 Grade II and a single Grade II*, the **Church of St Nicolas**. Most date from the 15th to 17th centuries, timber-framed, many refronted in brick or stone during the 18th and 19th. A fair number sit on generous older plots with a genuine outbuilding, coach house or garden wall predating 1948 — exactly the setup curtilage listing was written for.",
+      },
+      {
+        type: "p",
+        text: "It's worth being precise about what this doesn't cover. Cranleigh also has a second, larger list — **174 Buildings of Local Merit**, a non-designated heritage list Waverley still weighs as a material consideration. That list carries no statutory protection and needs no Listed Building Consent, covered in full in [Cranleigh heritage: the second list your house might be on](/blog/cranleigh-buildings-of-local-merit). The two regimes look similar on paper and behave very differently in practice — one is a criminal offence to breach, the other a factor a case officer weighs. Confusing one for the other, in either direction, is an easy mistake and a costly one.",
+      },
+      { type: "h2", text: "What does Listed Building Consent cost, and how long does it take?" },
+      {
+        type: "p",
+        text: "This is the detail that surprises most owners, and it's a genuinely good one: **there is no application fee for Listed Building Consent itself**, under the Planning Portal's own fee guidance. If the same project also needs full or householder planning permission — a side extension alongside internal alterations to a listed cottage, say — the standard planning fee applies to that half of the submission, but the heritage consent runs alongside it at no extra charge. Waverley's heritage team also offers a separate, paid pre-application advice service specifically for listed buildings, which is the route to ask whether an outbuilding is curtilage listed before you commit to a design.",
+      },
+      {
+        type: "p",
+        text: "Timing is less generous than the fee. The Planning Portal sets the same **8-week** statutory target for a decision as an ordinary full application, measured from validation and including a 21-day period for neighbours and interested parties to comment. It isn't possible to apply for outline consent as a way of testing the water early, and an application returned as invalid or incomplete resets that clock, which is the single most common reason a straightforward-looking job ends up taking considerably longer than eight weeks in practice.",
+      },
+      { type: "h2", text: "What happens if you do the work before consent is granted?" },
+      {
+        type: "p",
+        text: "Carrying out works that affect a listed building's character — the main house or a curtilage-listed structure beside it — without first obtaining consent is a **criminal offence** under Section 9 of the 1990 Act, regardless of whether the work was well-intentioned, carried out by a reputable contractor, or finished to a high standard. The maximum penalty is an unlimited fine and up to two years' imprisonment. A retrospective application can be submitted, and Historic England is clear that granting it afterwards does not undo the fact that an offence has already been committed the moment the work started.",
+      },
+      {
+        type: "p",
+        text: "Enforcement is also where listed buildings part company with ordinary planning breaches. A normal planning enforcement action is subject to strict time limits — typically four or ten years depending on the breach. A listed building enforcement notice carries **no such time limit**: a council can act whenever it becomes aware of unauthorised work, however long ago it happened, though the length of time elapsed is one of the things it will weigh in deciding whether to. In the worst outcome, an authority can require unauthorised work to be reversed — the demolished garage rebuilt, the replaced window swapped back — entirely at the owner's cost, on top of any fine.",
+      },
+      {
+        type: "table",
+        caption: "What doing it properly costs, against what skipping it risks",
+        head: ["Item", "Figure"],
+        rows: [
+          ["Listed Building Consent application", "No fee (Planning Portal)"],
+          ["Householder planning fee, if also required alongside it", "£548 from 1 Apr 2026; ~£575 from 8 Dec 2026"],
+          ["Target decision period, validation to decision", "8 weeks (Planning Portal)"],
+          ["Structural engineer, where works affect the structure", "£1,500 – £3,000"],
+          ["Party wall surveyor, where works meet a shared wall", "from £1,000"],
+          ["Unauthorised work, if the council requires it reversed", "full cost of rebuilding, plus an unlimited fine and up to 2 years' imprisonment possible (Section 9, 1990 Act)"],
+        ],
+      },
+      {
+        type: "quote",
+        text: "People assume the garage will be the easy part of the job because it's the newest-looking building on the plot. The ones that actually catch us out are the old brick lean-tos and garden walls nobody's thought twice about in forty years — because the test isn't how it looks, it's whether it was standing before 1948 and whether it's inside the boundary. Ten minutes on the phone to Waverley's heritage team before the quote is drawn up has saved more than one client from taking down something they'd have had to put back.",
+        attribution: "Paul Martyn, P Martyn Co Ltd",
+      },
+      {
+        type: "callout",
+        title: "The saving",
+        text: "A heritage pre-application enquiry, asking specifically whether an outbuilding, wall or lean-to is curtilage listed, typically gets an answer in a matter of days and costs a fraction of a single structural engineer's visit. Skipping it and finding out after the fact can mean the full cost of rebuilding what was taken down, an unlimited fine, and the **8 weeks or more** a retrospective application takes to resolve — against a question that didn't need to be guessed at in the first place.",
+      },
+      { type: "h2", text: "How do I find out before I commit to drawings?" },
+      {
+        type: "p",
+        text: "Start with the list entry itself on the National Heritage List for England, which gives the grade and the description, but don't expect it to settle a curtilage question — list entries are rarely detailed enough to say one way or the other about a separate structure on the plot. For anything that isn't the main house, raise it directly with Waverley's heritage pre-application service, or with Historic England's Listing Enhancement service if a definitive, documented answer is needed before a demolition contract is signed. Either route is faster and cheaper than finding out from an enforcement notice.",
+      },
+      {
+        type: "p",
+        text: "The same early check is worth doing alongside the other designations that can stack on a Cranleigh property — the [Cranleigh Conservation Area](/blog/cranleigh-conservation-area-consent) if the house also sits inside it, and the local list covered in [the second heritage list your house might be on](/blog/cranleigh-buildings-of-local-merit) if it doesn't. Getting all three answered at the same time, before drawings are commissioned, is the difference between a straightforward heritage consent running alongside the main application and a project that stalls halfway through. It's exactly the kind of question worth raising early with [builders in Cranleigh](/areas/cranleigh), who will have had the curtilage conversation with Waverley's heritage team before and know which structures on an older plot are worth checking first.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Does Listed Building Consent cover the inside of the house, or just the outside?",
+        answer:
+          "Both. Listing protects a building's whole character, including its interior layout, staircases, fireplaces and fixed features, not only what's visible from the street. A change inside a listed building can need consent just as much as one to its façade.",
+      },
+      {
+        question: "What counts as the curtilage of a listed building?",
+        answer:
+          "Broadly, the land and other buildings around and associated with the main listed building. There's no fixed distance or size that decides it — Historic England's Advice Note 10 confirms the courts treat it as case-specific. A structure that pre-dates 1 July 1948 and sits within that curtilage is treated in law as part of the listed building itself.",
+      },
+      {
+        question: "Is there a fee for Listed Building Consent in Cranleigh?",
+        answer:
+          "No — there's no application fee for Listed Building Consent itself, under the Planning Portal's fee guidance. If the project also needs ordinary planning permission, the standard fee applies to that part of the application, but the heritage consent doesn't add to it.",
+      },
+      {
+        question: "What happens if I do work on a listed building without consent?",
+        answer:
+          "It's a criminal offence under Section 9 of the Planning (Listed Buildings and Conservation Areas) Act 1990, carrying an unlimited fine and up to two years' imprisonment. Unlike ordinary planning enforcement, there's no time limit on when a council can act, and it can require unauthorised work to be reversed at the owner's cost.",
+      },
+      {
+        question: "How do I find out if my garage or garden wall is curtilage listed?",
+        answer:
+          "Ask Waverley's heritage pre-application service directly, or apply for Historic England's Listing Enhancement service for a definitive ruling. The main list entry for the house rarely answers the question on its own, since it describes the principal building rather than everything standing within its grounds.",
+      },
+      {
+        question: "How many listed buildings are there in Cranleigh?",
+        answer:
+          "81, under the Cranleigh Neighbourhood Plan — 80 Grade II and one Grade II*, the Church of St Nicolas. That's separate from the parish's 174 Buildings of Local Merit, a non-designated local list that doesn't require Listed Building Consent.",
+      },
+    ],
+    art: BLOG_ART["listed-building-consent-curtilage-cranleigh"],
+  },
+  {
     slug: "minimum-ceiling-height-loft-basement",
     title: "Minimum ceiling heights and head height: what Building Regulations actually say for a loft or basement room",
     category: "Building control",
@@ -8339,6 +8492,7 @@ export const BLOG_POSTS: BlogPost[] = [
     imageAlt:
       "Illustration of two heritage certificates side by side: a formal national listing with a crown seal on the left, and a lighter local list document with an amber seal on the right, above a row of village cottages",
     related: [
+      "listed-building-consent-curtilage-cranleigh",
       "cranleigh-conservation-area-consent",
       "cranleigh-neighbourhood-plan-householders",
       "trickle-vents-approved-document-f",

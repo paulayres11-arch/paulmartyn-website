@@ -16,6 +16,106 @@ import type { ReactNode } from "react";
  * corner, per the blog brief.
  */
 export const BLOG_ART: Record<string, ReactNode> = {
+  "flat-roof-extensions-cranleigh": (
+      <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="frSky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#cfe3ee" /><stop offset="1" stopColor="#e9f0e0" />
+          </linearGradient>
+          <linearGradient id="frGrass" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#aac48a" /><stop offset="1" stopColor="#8aab68" />
+          </linearGradient>
+          <linearGradient id="frRoof" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#7a4a34" /><stop offset="1" stopColor="#53301f" />
+          </linearGradient>
+          <linearGradient id="frBrick" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#c58462" /><stop offset="1" stopColor="#a06a4a" />
+          </linearGradient>
+          <linearGradient id="frMembrane" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#5a6168" /><stop offset="1" stopColor="#32373c" />
+          </linearGradient>
+          <linearGradient id="frInsul" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#f3c27a" /><stop offset="1" stopColor="#e08a2b" />
+          </linearGradient>
+          <linearGradient id="frDeck" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#8a6a4a" /><stop offset="1" stopColor="#6b4e30" />
+          </linearGradient>
+          <linearGradient id="frGlass" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#dceef5" /><stop offset="1" stopColor="#aed2e4" />
+          </linearGradient>
+          <linearGradient id="frPuddle" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#9fc9e0" /><stop offset="1" stopColor="#6fa8c9" />
+          </linearGradient>
+        </defs>
+
+        <rect width="400" height="88" fill="url(#frSky)" />
+        <text x="24" y="30" fontFamily="Helvetica,Arial,sans-serif" fontSize="13.4" fontWeight="700" fill="#1f2a30">Flat roofs fail on the fall, not the covering</text>
+        <text x="24" y="50" fontFamily="Helvetica,Arial,sans-serif" fontSize="10.1" fill="#48555c">Warm-deck build-up and a 1:40 design fall are what make one last</text>
+
+        {/* sky continues over the scene, grass grounds it */}
+        <rect x="0" y="88" width="400" height="180" fill="url(#frSky)" />
+        <rect x="0" y="268" width="400" height="30" fill="url(#frGrass)" />
+
+        {/* original house, pitched roof, behind/left */}
+        <polygon points="40,118 18,154 152,154" fill="url(#frRoof)" stroke="#2f1d12" strokeWidth="1" />
+        <rect x="28" y="154" width="96" height="114" fill="url(#frBrick)" stroke="#7a4a34" strokeWidth="1" />
+        <path d="M28 154 v114 M46 154 v114 M64 154 v114 M82 154 v114 M100 154 v114 M28 190 h96 M28 226 h96" stroke="#8a5a3e" strokeWidth=".6" opacity=".5" />
+        <rect x="50" y="196" width="22" height="26" fill="url(#frGlass)" stroke="#5c4530" strokeWidth="1.1" />
+
+        {/* single-storey flat-roof extension */}
+        <rect x="124" y="207" width="186" height="61" fill="url(#frBrick)" stroke="#7a4a34" strokeWidth="1" />
+        <rect x="150" y="217" width="134" height="48" fill="url(#frGlass)" stroke="#44535a" strokeWidth="1.3" />
+        <path d="M184 217 v48 M218 217 v48 M252 217 v48" stroke="#44535a" strokeWidth="1" opacity=".7" />
+
+        {/* flat roof slab, warm-deck layers, subtle fall left-to-right */}
+        <polygon points="120,186 308,190 308,197 120,193" fill="url(#frDeck)" stroke="#4a3620" strokeWidth=".8" />
+        <polygon points="120,182 308,186 308,190 120,186" fill="url(#frInsul)" stroke="#a8671f" strokeWidth=".8" />
+        <polygon points="120,178 308,181 308,186 120,182" fill="url(#frMembrane)" stroke="#202427" strokeWidth=".8" />
+
+        {/* upstand + outlet at the low end */}
+        <rect x="305" y="170" width="7" height="20" fill="url(#frMembrane)" stroke="#202427" strokeWidth=".8" />
+        <path d="M303,190 q6,10 0,18" fill="none" stroke="#32373c" strokeWidth="3" strokeLinecap="round" />
+        <rect x="304" y="207" width="5" height="40" fill="#4a535a" stroke="#2c3236" strokeWidth=".6" />
+        <circle cx="306.5" cy="252" r="3.4" fill="url(#frPuddle)" />
+        <text x="318" y="215" fontFamily="Helvetica,Arial,sans-serif" fontSize="5.6" fontWeight="700" fill="#44535a">OUTLET</text>
+
+        {/* rooflight */}
+        <rect x="185" y="160" width="38" height="20" fill="url(#frGlass)" stroke="#a8671f" strokeWidth="1.1" />
+        <path d="M185 160 h38" stroke="#e08a2b" strokeWidth="1.6" />
+
+        {/* fall arrow along the roof */}
+        <path d="M134,188 L296,193" fill="none" stroke="#e08a2b" strokeWidth="1.6" strokeDasharray="4 3" />
+        <polygon points="296,193 290,189.5 290,196.5" fill="#e08a2b" />
+        <text x="195" y="206" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="6.4" fontWeight="700" fill="#a8671f">1:40 DESIGN FALL</text>
+
+        {/* zoom callout: the three layers, named */}
+        <rect x="246" y="96" width="140" height="76" rx="3" fill="#fbf8f2" stroke="#8a6a4a" strokeWidth="1" strokeDasharray="3 2" />
+        <path d="M296,181 L270,172" fill="none" stroke="#8a6a4a" strokeWidth="1" strokeDasharray="2 2" />
+        <rect x="256" y="104" width="120" height="10" fill="url(#frMembrane)" />
+        <text x="380" y="112" textAnchor="end" fontFamily="Helvetica,Arial,sans-serif" fontSize="6" fontWeight="700" fill="#1f2a30">MEMBRANE</text>
+        <rect x="256" y="118" width="120" height="30" fill="url(#frInsul)" />
+        <text x="380" y="130" textAnchor="end" fontFamily="Helvetica,Arial,sans-serif" fontSize="6" fontWeight="700" fill="#1f2a30">INSULATION</text>
+        <text x="380" y="139" textAnchor="end" fontFamily="Helvetica,Arial,sans-serif" fontSize="5.4" fontWeight="700" fill="#1f2a30">(WARM DECK)</text>
+        <rect x="256" y="152" width="120" height="10" fill="url(#frDeck)" />
+        <text x="380" y="160" textAnchor="end" fontFamily="Helvetica,Arial,sans-serif" fontSize="6" fontWeight="700" fill="#e8e4dc">TIMBER DECK</text>
+
+        {/* ponding comparison vignette */}
+        <rect x="20" y="206" width="90" height="56" rx="3" fill="#f3efe6" stroke="#a24a35" strokeWidth="1" strokeDasharray="3 2" />
+        <text x="65" y="217" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="5.6" fontWeight="700" fill="#a24a35">WITHOUT THE FALL</text>
+        <path d="M30,236 h70" stroke="#6b4e30" strokeWidth="2" />
+        <ellipse cx="65" cy="240" rx="18" ry="5" fill="url(#frPuddle)" />
+        <path d="M50,246 l4,5 l-3,4 M58,248 l3,4" stroke="#a24a35" strokeWidth=".8" fill="none" />
+        <text x="65" y="258" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="5.8" fontWeight="700" fill="#a24a35">PONDING</text>
+
+        <text x="200" y="294" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="6" fill="#3f5a2e" fontStyle="italic">not to scale — layer thicknesses shown for clarity</text>
+
+        <rect y="300" width="400" height="100" fill="#1f2a30" />
+        <text x="24" y="326" fontFamily="Helvetica,Arial,sans-serif" fontSize="13.4" fontWeight="700" fill="#e8e4dc">Built on a slope, even though it looks flat</text>
+        <text x="24" y="349" fontFamily="Helvetica,Arial,sans-serif" fontSize="10.1" fill="#8fa0a8">Roof U-value 0.15 W/m²K under Part L — the tightest figure on the job</text>
+        <text x="24" y="368" fontFamily="Helvetica,Arial,sans-serif" fontSize="9.2" fill="#8fa0a8">Source: NHBC Standards, Ch.7.1; BS 6229; Approved Document L, Volume 1 (2021 ed.)</text>
+        <text x="376" y="390" fontFamily="Helvetica,Arial,sans-serif" fontSize="10" fontWeight="700" fill="#e08a2b" letterSpacing="1.3" textAnchor="end">PAUL MARTYN</text>
+      </svg>
+  ),
   "listed-building-consent-curtilage-cranleigh": (
       <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
         <defs>

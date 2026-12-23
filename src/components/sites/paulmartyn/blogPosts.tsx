@@ -46,6 +46,160 @@ import { BLOG_ART } from "./blogArt";
  */
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "flat-roof-extensions-cranleigh",
+    title: "Flat roof extensions in Cranleigh: materials, warranties and Part L requirements",
+    category: "Extensions",
+    date: "2026-12-23",
+    seoTitle: "Flat Roof Extensions In Cranleigh: Materials, Cost & Part L",
+    metaDescription:
+      "Most flat roofs fail on the fall, not the material. What a warm-deck build-up, a 1:40 fall and Part L actually require on a Cranleigh extension — and what it costs.",
+    excerpt:
+      "Most flat roof problems on a Cranleigh extension trace back to the fall, not the covering. What warm-deck construction, a 1:40 design fall and Part L actually require, what EPDM, single-ply and GRP fibreglass cost, and why the warranty is only as good as the installer who registered it.",
+    imageAlt:
+      "Illustration of a Cranleigh house with a single-storey flat-roof kitchen extension in cross-section, showing the warm-deck layers of membrane, amber insulation and timber deck sloping gently to an outlet with a 1:40 design fall arrow and dashed callout naming each layer, beside a small comparison vignette of a level roof with no fall labelled ponding",
+    related: [
+      "part-l-extension-insulation",
+      "tiles-are-not-waterproof",
+      "kitchen-extensions-cranleigh-layout-budget",
+    ],
+    body: [
+      {
+        type: "takeaways",
+        items: [
+          "Most flat roof failures on a Cranleigh extension are a **fall problem, not a material problem** — NHBC Standards call for a design fall of **1:40**, and getting that wrong causes ponding whatever covering you choose.",
+          "**Warm deck** construction — insulation above the deck, below the waterproofing — is now the default for a new extension roof. A **cold deck**, with insulation between the joists, risks interstitial condensation and is best avoided.",
+          "The new roof must meet **0.15 W/m²K** under Table 4.2 of Approved Document L, Volume 1 — tighter than the wall figure, because heat escapes fastest through the roof.",
+          "EPDM, single-ply and GRP fibreglass all comfortably outlast the old felt roofs common on 1960s to 1980s Cranleigh rear additions, but the manufacturer's warranty is only as good as the **accredited installer** who registers it.",
+          "Expect roughly **£80 to £150 per square metre** for the covering itself, on top of the structural build in our [extension cost guide](/guides/house-extension-costs-surrey) — get the fall and build-up right once and it should not need touching again for 25 years or more.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Every few months we get the same call about a rear extension built sometime in the 1970s or 80s. The flat roof over the kitchen has started letting water through at one corner, a dark stain is spreading across the ceiling underneath, and the roofer who last patched it has retired or moved on. Nobody kept the paperwork, if there was ever any to keep.",
+      },
+      {
+        type: "p",
+        text: "Flat roofs still have a reputation problem in this country, and it is mostly earned by one dated construction: timber joists, insulation squeezed between them so the deck sits directly on top, and bitumen felt dressed over the deck in three layers. That is a cold deck roof, and the fault was never really the felt — it was what happened underneath it. Warm, moist air from the room below rises, meets the cold underside of the deck above the insulation, and condenses there, out of sight, for years. By the time it shows as a stain or a smell, the deck and the joist ends are often already soft.",
+      },
+      {
+        type: "p",
+        text: "Cranleigh's housing stock makes this a genuinely common local question rather than a textbook one — a lot of the single-storey rear and side additions behind the village's 1930s semis and post-war bungalows went up exactly this way, and plenty are now reaching the point where the covering is due for replacement regardless of how it has performed. That is not what goes on a new extension today, and the roofs that do fail early now almost always fail for a small, repeatable set of reasons — none of which is simply \"it's flat\".",
+      },
+      {
+        type: "p",
+        text: "Get the fall, the build-up and the installer right, and a modern flat roof extension will comfortably outlast the rest of the build around it. Get any one of those wrong, and you are back to the phone call above, usually a few years after the warranty everyone assumed was sitting in a drawer somewhere turns out not to cover what has actually failed.",
+      },
+      { type: "h2", text: "Warm deck or cold deck — which does my extension need?" },
+      {
+        type: "p",
+        text: "For a new extension roof, the answer is warm deck almost every time. In a warm deck build-up the insulation sits above the structural deck and below the waterproofing membrane, so the deck itself stays warm and dry and there is nowhere for interstitial condensation to form. It is the construction most insulation manufacturers and NHBC's own guidance now specify as the default, and it is what we build unless there is a specific reason not to.",
+      },
+      {
+        type: "p",
+        text: "A cold deck roof only works with a cross-ventilated void and a vapour control layer, properly detailed, and is harder to get consistently right. Worth knowing too is the inverted, or \"upside-down\", roof, where the insulation sits above the membrane under stone ballast — useful for a roof terrace, and it shields the membrane from UV and temperature swings besides. Which of the three you want is a decision for before the joists are cut, not after the membrane is ordered.",
+      },
+      { type: "h2", text: "What fall does a flat roof actually need, and why does standing water matter?" },
+      {
+        type: "p",
+        text: "This is the single biggest cause of an early flat roof failure, whatever the covering. **NHBC Standards, Chapter 7.1**, calls for a flat roof to be designed to a fall of **1:40** — roughly 25mm per metre run — to allow for a timber or steel deck deflecting slightly under its own weight and the roof's loading once finished. The code of practice **BS 6229** sets a lower target once built and loaded, a minimum finished fall of **1:80**, which is why the design figure starts at roughly double what the finished roof needs to achieve.",
+      },
+      {
+        type: "p",
+        text: "Skip this and the roof looks fine on handover day, then ponds within the first winter. Standing water loads the structure with weight it was not designed to carry, finds every pinhole and lap faster than running water ever does, and overwhelms an outlet sized for drainage rather than storage the moment a heavy shower arrives. The fix — tapered insulation or firrings set out against a drawing — is cheap at design stage and expensive once the covering is already down.",
+      },
+      { type: "h2", text: "EPDM, single-ply membrane or GRP fibreglass — which covering should I choose?" },
+      {
+        type: "p",
+        text: "Felt is not really on this list any more for a new extension; EPDM rubber, single-ply membranes (PVC or TPO) and GRP fibreglass have replaced it, and the choice between the three comes down to budget, detailing and how the roof will be used.",
+      },
+      {
+        type: "table",
+        caption: "Figures are trade guides for the covering only, on top of the structural build — get a site-specific quote.",
+        head: ["Covering", "Typical cost fitted", "Typical lifespan", "Typical manufacturer warranty"],
+        rows: [
+          ["EPDM rubber", "roughly £80–£120 per m²", "25–40 years", "around 20 years"],
+          ["Single-ply membrane (PVC/TPO)", "roughly £100–£150 per m²", "30–40 years", "20–25 years"],
+          ["GRP fibreglass", "roughly £90–£140 per m²", "25–30 years", "15–25 years"],
+          ["Built-up felt (largely superseded)", "roughly £50–£90 per m²", "10–20 years in practice", "rarely more than 10–15 years"],
+        ],
+      },
+      {
+        type: "p",
+        text: "EPDM is a single bonded sheet with the fewest joints and the fewest places to go wrong — the one we reach for most often on a straightforward rectangular roof. GRP fibreglass gives a hard, walk-on finish that suits a roof doubling as a small terrace, but needs a dry, settled deck and a skilled layer, since movement in the substrate cracks the gel coat. Single-ply membranes suit an awkward shape with lots of upstands and detailing, and generally carry the longest warranty, at a higher upfront cost.",
+      },
+      {
+        type: "quote",
+        text: "We get asked to re-quote more flat roofs for \"should never have failed that early\" than for genuine old age. Nine times out of ten the fall is wrong, not the material — someone has levelled the insulation instead of tapering it to the drawing, and the first heavy winter finds the low spot. A flat roof is still built on a slope. It just does not look like one from the ground.",
+        attribution: "Paul Martyn, P Martyn Co Ltd",
+      },
+      { type: "h2", text: "What U-value does Part L actually require for a flat roof extension?" },
+      {
+        type: "p",
+        text: "A new extension roof is a new thermal element, and it has to meet **Table 4.2 of Approved Document L, Volume 1 (2021 edition)**: a limiting U-value of **0.15 W/m²K**, against **0.18** for the walls and floor and **1.4** for the windows and doors. The roof figure is tighter than the wall figure because heat escapes fastest through the top of a building, and the area-weighted calculation Table 4.2 allows for means a small cold spot, such as a rooflight upstand, can be balanced against better performance elsewhere in the same roof.",
+      },
+      {
+        type: "p",
+        text: "In practice, hitting 0.15 in a warm deck build-up usually means around 140mm to 180mm of PIR insulation above the deck, depending on the product and how the fall is achieved within it — a meaningful depth to allow for where the new roof ties into an existing eaves or parapet height. We cover what Part L does to the rest of the extension in [Part L and why your extension needs more insulation than the house](/blog/part-l-extension-insulation); the roof is simply the tightest figure in that table.",
+      },
+      { type: "h2", text: "What does a flat roof extension actually cost, and is the warranty worth relying on?" },
+      {
+        type: "p",
+        text: "The covering itself is only one line in the job. A typical single-storey kitchen or rear extension roof in Cranleigh — structure, insulation, covering, upstands, outlets and flashings — sits within the per-square-metre figures in our [extension cost guide](/guides/house-extension-costs-surrey), with the covering choice above moving the total by a few hundred pounds either way on an ordinary domestic roof.",
+      },
+      {
+        type: "p",
+        text: "The warranty is where most of the real disappointment happens, and it is rarely the product's fault. Manufacturer warranties on EPDM, single-ply and GRP systems are almost always conditional on the installer holding accreditation and registering the finished roof within a set number of days of completion. Skip that, or use an unaccredited installer, and the paperwork in the drawer can turn out worthless exactly when it is needed. Always ask to see the installer's current accreditation and the registration certificate for your specific roof, not a general leaflet.",
+      },
+      { type: "h2", text: "What else needs signing off once the roof is on?" },
+      {
+        type: "p",
+        text: "Building control checks the finished roof the same as any other part of a new extension — the U-value calculation, the structural design and the waterproofing detailing — before issuing the [completion certificate](/blog/building-control-completion-certificate), so it is worth agreeing that detail at building notice stage rather than on site. If the roof includes rooflights or a lantern, as many kitchen extensions here do, read [Overheating and Approved Document O in a glazed extension](/blog/overheating-glazed-extension-part-o) alongside this one — a bigger rooflight can trip a different set of rules entirely.",
+      },
+      {
+        type: "callout",
+        title: "The saving",
+        text: "Specify the design fall — 1:40 under NHBC Standards, Chapter 7.1 — on the drawing before the first delivery arrives, and insist on tapered insulation or firrings rather than a levelled deck. Re-covering a flat roof that has already ponded typically costs **£3,000 to £5,000** on a 20 square metre single-storey rear extension roof, because the existing covering has to come off before the fall underneath it can be corrected. Getting it right on paper first means that cost is never spent at all.",
+      },
+      {
+        type: "p",
+        text: "A flat roof extension is one of the more straightforward builds we take on around Cranleigh, provided the fall, the build-up and the installer's accreditation are settled on the drawing before the first joist goes down, not argued about once the covering is on. That is exactly the kind of detail worth raising early with [builders in Cranleigh](/areas/cranleigh) who register every covering they fit as a matter of course, rather than leaving the warranty to chance.",
+      },
+    ],
+    faqs: [
+      {
+        question: "How long does a flat roof on an extension actually last?",
+        answer:
+          "A correctly built warm deck roof in EPDM or single-ply should comfortably reach 25 to 40 years before the covering needs replacing. The manufacturer's registered warranty is usually shorter than that, typically 15 to 25 years depending on the system, because a warranty period and a realistic service life are not the same figure.",
+      },
+      {
+        question: "What is the difference between a warm roof and a cold roof?",
+        answer:
+          "In a warm roof the insulation sits above the structural deck, below the waterproofing, so the deck stays warm and dry. In a cold roof the insulation sits between the joists and the deck sits above it, which risks interstitial condensation unless a ventilated void and vapour control layer are both detailed correctly. Warm deck is the standard specification for a new extension.",
+      },
+      {
+        question: "Do I need building regulations approval for a new flat roof on an extension?",
+        answer:
+          "Yes. A new extension roof is assessed under Part L for its thermal performance — a limiting U-value of 0.15 W/m²K under Table 4.2 of Approved Document L, Volume 1 — and under the structural and weatherproofing provisions building control checks before issuing a completion certificate.",
+      },
+      {
+        question: "EPDM or GRP fibreglass — which is better for a Cranleigh extension?",
+        answer:
+          "EPDM suits a straightforward rectangular roof well, with the fewest joints and a long service life for a mid-range cost. GRP fibreglass gives a harder, walk-on finish that suits a roof used as a terrace, but needs a stable, dry deck and skilled application, since movement in the substrate can crack the gel coat.",
+      },
+      {
+        question: "Why would a flat roof warranty be refused when something goes wrong?",
+        answer:
+          "Almost always because the installer was not accredited by the manufacturer, or the roof was never registered with them after completion. The warranty attaches to the registration, not simply to buying the product, so always ask to see the installer's current accreditation and the completed registration certificate for your roof.",
+      },
+      {
+        question: "What fall does a flat roof need to avoid standing water?",
+        answer:
+          "NHBC Standards, Chapter 7.1, calls for a design fall of 1:40 to allow for deck deflection, with a minimum finished fall of 1:80 once built and loaded, under the code of practice BS 6229. Falling short of either figure is the most common cause of ponding and early failure, whatever covering is chosen.",
+      },
+    ],
+    art: BLOG_ART["flat-roof-extensions-cranleigh"],
+  },
+  {
     slug: "listed-building-consent-curtilage-cranleigh",
     title:
       "Extending a listed building in Cranleigh: what Listed Building Consent actually covers, and curtilage listing",
@@ -8179,6 +8333,7 @@ export const BLOG_POSTS: BlogPost[] = [
     imageAlt:
       "Illustration of a house in section with the original solid wall on the left shown thin and poorly insulated, and the new extension on the right shown with a thicker build-up, an amber insulation layer and U-value labels for wall, roof and floor",
     related: [
+      "flat-roof-extensions-cranleigh",
       "trickle-vents-approved-document-f",
       "building-control-completion-certificate",
       "extending-1930s-semi-cranleigh",

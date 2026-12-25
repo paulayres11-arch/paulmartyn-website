@@ -46,6 +46,175 @@ import { BLOG_ART } from "./blogArt";
  */
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "ventilation-extractor-fans-approved-document-f",
+    title: "Ventilation in a new bathroom or kitchen: Approved Document F and why extractor fans fail inspection",
+    category: "Building control",
+    date: "2026-12-25",
+    seoTitle: "Extractor Fan Ventilation Rules: Why Fans Fail Inspection",
+    metaDescription:
+      "Approved Document F sets minimum extract rates for every bathroom and kitchen, but most fans still fail inspection on the ducting, not the fan itself.",
+    excerpt:
+      "A fan rated correctly on the box can still fail its building control inspection — usually because of the duct run, not the fan. What Approved Document F actually requires, why most fans fall short once fitted, and how to avoid the two-to-four week delay a failed first fix causes.",
+    imageAlt:
+      "Illustration of a house roof cut away to show two duct routes side by side: on the left a grey flexible duct with two sharp bends running a long way to a gable vent, labelled less air, and on the right a short straight rigid duct running directly up through the roof to an outlet, labelled full rate, both rising from extractor fans fitted in a ceiling below",
+    related: [
+      "trickle-vents-approved-document-f",
+      "bathroom-fitting-cost-cranleigh",
+      "part-l-extension-insulation",
+    ],
+    body: [
+      {
+        type: "takeaways",
+        items: [
+          "Approved Document F sets a minimum **intermittent extract rate** for every bathroom and kitchen — **15 l/s** for a bathroom, shower room or ensuite, **30 l/s** for a kitchen with a cooker hood ducted to outside, **60 l/s** for one without — but the number on the fan's box is rarely what comes out of the grille once it is actually ducted in.",
+          "Most fans that fail a building control inspection are not faulty. Research cited by **BSRIA** found that more than **nine in ten** System 1 and System 3 extract fan installations failed to meet their minimum rate once fitted, and almost all of that traced back to the ducting, not the fan itself.",
+          "Testing and commissioning a fixed extract fan has been a **legal requirement** since the 2010 revision of Part F, not a courtesy. Building control expects a signed commissioning record, not just a switch that works.",
+          "A fan undersized for its duct run can lose roughly **half its rated airflow** to bends and duct length alone. The usual fix costs **£150–£400**, not a new bathroom.",
+          "Work out the duct run before you order the fan, and book commissioning into the programme rather than leaving it to whoever is on site last — it is the difference between passing first time and a **two-to-four week wait** for a second inspection.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The call is never \"my extractor fan doesn't work.\" The fan runs. The light comes on with it, the way most are wired. You can hear it. It is plainly doing something. The complaint, when it comes, is that the mirror is still steamed up twenty minutes after the shower, or that a patch of black has started behind the sealant where the shower screen meets the tile, eighteen months after a nice new ensuite went in.",
+      },
+      {
+        type: "p",
+        text: "Go back further and the fan nearly always failed its own building control inspection first, and almost nobody explained why at the time. An electrician wired in a fan rated at 15 litres a second, because that is the figure Approved Document F asks for in a bathroom. The inspector turned up with an anemometer, measured what actually left the grille with the duct connected, and it fell well short. Someone had to come back, and the ceiling that was about to be boarded stayed open for another fortnight while a shorter duct run got sorted out.",
+      },
+      {
+        type: "p",
+        text: "This is one of the most common, most avoidable hold-ups on an ordinary bathroom or kitchen job, and it has almost nothing to do with buying a better fan.",
+      },
+      { type: "h2", text: "What ventilation rate does Approved Document F actually require?" },
+      {
+        type: "p",
+        text: "Approved Document F Volume 1: Dwellings covers ventilation in homes in England, and the 2021 edition has applied since **15 June 2022** — a further edition is due to take effect on **24 March 2027**, so if your job straddles that date it is worth checking which version your building control body is working to. For an ordinary bathroom or kitchen, the figure that matters is the **minimum intermittent extract rate**: how much air the fan has to move, on demand, while the room is in use.",
+      },
+      {
+        type: "table",
+        caption: "Minimum intermittent extract rates set out in Approved Document F Volume 1. Figures are the fan's rated free-air output — not what the duct will let through.",
+        head: ["Room", "Minimum rate"],
+        rows: [
+          ["Kitchen — cooker hood ducted to outside", "30 l/s, adjacent to the hob"],
+          ["Kitchen — no cooker hood, or hood not ducted outside", "60 l/s"],
+          ["Utility room", "30 l/s"],
+          ["Bathroom, shower room or ensuite", "15 l/s"],
+          ["Sanitary accommodation (separate WC)", "6 l/s"],
+        ],
+      },
+      {
+        type: "p",
+        text: "Those figures are a minimum, not a target, and they are free-air output — what the fan achieves with nothing connected to it. Fit a duct, a grille and a bend or two to reach an outside wall or the eaves, and the fan has to push against resistance it was never tested against on the box. That gap between the rated figure and the delivered figure is where almost every failed inspection comes from.",
+      },
+      { type: "h2", text: "Why do extractor fans fail at building control inspection?" },
+      {
+        type: "p",
+        text: "Research cited by the Building Services Research and Information Association (BSRIA) found that more than 90% of System 1 and System 3 installations failed to meet their minimum rate once installed, in the years after the 2010 tightening of Part F's commissioning rules. That is not a statistic about badly made fans — it describes how ventilation actually gets installed on a domestic job. The fan goes in first, the ducting route gets worked out afterwards around joists and tanks already in the loft, and nobody checks whether the fan can push air through the route that resulted.",
+      },
+      {
+        type: "p",
+        text: "The things that eat airflow, roughly in order of how often we see them: too much flexible ducting rather than rigid pipe, sharp 90-degree bends where two gentler 45s would cost less resistance, a run longer than the fan's static pressure was designed to overcome, a narrower duct diameter, and an external louvre with more resistance than allowed for. Any one alone might be tolerable; stack two or three together, the normal case on a real loft run, and a fan rated well above the Document F minimum can still fail on site.",
+      },
+      {
+        type: "p",
+        text: "On first fix, a building control inspector is really asking one question: not is there a fan, but does this system, as built, deliver the rate Part F requires. That is a test of the fan and the duct together, which is why fitting a bigger fan after the fact does not always fix a problem that started with the route.",
+      },
+      { type: "h2", text: "What is commissioning, and why can't I skip it?" },
+      {
+        type: "p",
+        text: "Since the 2010 revision of Part F, testing and commissioning a fixed ventilation system is a legal requirement, not an optional extra. The fan has to be tested once fitted, adjusted if under-performing, and the result recorded. Building control is entitled to see that record, and without it a completion certificate can stall even on a job where the fan plainly runs, because sounding fine is not the test Part F sets.",
+      },
+      {
+        type: "p",
+        text: "We cover what that certificate actually signs off, and why it matters when you come to sell, in [what a completion certificate is actually for](/blog/building-control-completion-certificate). For ventilation specifically: get the commissioning done and the paperwork in hand before the ceiling goes up, because a fan buried behind plasterboard is a far more expensive thing to re-test and adjust.",
+      },
+      { type: "h2", text: "Continuous extract or an intermittent fan — which do I need?" },
+      {
+        type: "p",
+        text: "Approved Document F sets out a small number of standard strategies, and the two that come up most on an ordinary job are System 1 and System 3. System 1 is the familiar pairing: an intermittent extract fan that comes on with the light or a separate switch, backed up by background ventilators — usually trickle vents — that let a steady trickle of fresh air in even when the fan is off. System 3 is continuous mechanical extract: a fan that runs constantly at a low rate and boosts automatically when the room is in use, triggered by a humidity sensor, a pull cord, or the light switch.",
+      },
+      {
+        type: "p",
+        text: "An intermittent System 1 fan suits most bathrooms with an openable window perfectly well. Continuous low-rate extract earns its keep in a windowless ensuite, because there is no openable window doing any background ventilation between showers, so the room relies entirely on the fan. Running quietly all the time tends to control condensation better than short bursts in that situation. We go into the trickle vents that make System 1 work at all in [trickle vents, condensation and Approved Document F](/blog/trickle-vents-approved-document-f).",
+      },
+      { type: "h2", text: "What does it cost to put a failed fan right?" },
+      {
+        type: "p",
+        text: "None of the usual fixes are dramatic, which is exactly why it is worth sorting out before first fix rather than after.",
+      },
+      {
+        type: "table",
+        caption: "Figures are trade guides for the remedial work only — get a site-specific quote.",
+        head: ["Fix", "Typical cost", "Typical delay if caught late"],
+        rows: [
+          ["Swap for a higher-rated fan to cover duct losses", "£80–£150 for the fan, plus labour", "a few days if caught before boarding"],
+          ["Shorten or straighten the duct run, fewer bends", "£150–£400", "2–4 weeks if the ceiling is already closed"],
+          ["Add an in-line booster fan mid-run", "£120–£250", "1–2 weeks"],
+          ["Re-route the duct through the roof instead of a long horizontal run", "£200–£500", "1–3 weeks"],
+        ],
+      },
+      {
+        type: "quote",
+        text: "Every fan box we open says fifteen litres a second or thirty, and that's true — in a lab, with nothing attached. Bolt three metres of flexible duct and two tight bends onto it to reach the eaves, and it is a different fan. We measure the actual route before anyone orders anything now, because re-opening a boarded ceiling to shorten a duct run costs far more than getting the route right the first time.",
+        attribution: "Paul Martyn, P Martyn Co Ltd",
+      },
+      {
+        type: "callout",
+        title: "The saving",
+        text: "Checking the duct route against the fan's rated performance at first fix, before the ceiling goes up, avoids the two-to-four week delay and the £150–£400 remedial cost a failed inspection typically causes. It is a five-minute check against the datasheet, done once, instead of a second site visit, a second inspection fee, and a plasterer coming back.",
+      },
+      { type: "h2", text: "How do I make sure my new bathroom or kitchen passes first time?" },
+      {
+        type: "ul",
+        items: [
+          "Work out the duct run — length, number of bends, diameter — before you choose the fan, not after.",
+          "Choose a fan whose rated free-air output is comfortably above the Approved Document F minimum for the room; one rated at exactly 15 l/s rarely clears 15 l/s once it is ducted.",
+          "Use rigid ducting where you reasonably can, and keep any flexible duct short — every metre of flex and every sharp bend costs airflow a datasheet figure does not account for.",
+          "Favour two gentle 45-degree bends over one sharp 90 wherever the route allows it.",
+          "Book commissioning with whoever fitted the fan before the ceiling is closed up, and get the signed commissioning record before you settle the final invoice.",
+          "Ask your building control body early how it wants the commissioning record submitted, and by when — it is an easy step to miss and a cheap one to get right.",
+        ],
+      },
+      {
+        type: "p",
+        text: "A bathroom or kitchen fan is a small line on a quotation and an easy thing to assume will simply work, which is why it causes a disproportionate share of hold-ups at first fix. Check the duct route against the fan before it is ordered, book commissioning in rather than hoping someone remembers, and it becomes a non-event rather than a second inspection. If you are planning a bathroom, kitchen or extension and want the ventilation specified properly from the outset, that is exactly the kind of detail [builders in Cranleigh](/areas/cranleigh) should get right as a matter of course, not as an afterthought once the plasterboard is up.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Do I legally need an extractor fan in a new bathroom or kitchen?",
+        answer:
+          "In almost every case, yes. Approved Document F requires mechanical extract ventilation — a fan, ducted outside — in any kitchen, bathroom, shower room, ensuite or utility room, whether or not the room has an openable window. The only situations where it can be avoided involve alternative, equally compliant ventilation strategies agreed with building control in advance, not an assumption made on site.",
+      },
+      {
+        question: "What ventilation rate does my bathroom extractor fan need to meet?",
+        answer:
+          "Approved Document F's minimum intermittent extract rate for a bathroom, shower room or ensuite is 15 litres per second. A kitchen needs 30 l/s if extraction is via a cooker hood ducted to the outside, or 60 l/s if it relies on a fan elsewhere in the room. These are minimums measured on the fan's free-air rating, not guaranteed delivered rates once ducted.",
+      },
+      {
+        question: "Why did my extractor fan fail its building control inspection if it's rated at the correct figure on the box?",
+        answer:
+          "Because the box figure is a free-air rating with nothing attached, and the inspection tests what the fan actually delivers through the duct as installed. Long runs, excess flexible duct, sharp bends and narrow diameters all reduce the delivered airflow below the rated figure — research cited by BSRIA found this happens in the large majority of System 1 and System 3 installations. The fan is rarely at fault; the duct route usually is.",
+      },
+      {
+        question: "Can I use a continuous low-rate fan instead of an intermittent one?",
+        answer:
+          "Yes — Approved Document F's System 3 (continuous mechanical extract) is a recognised alternative to the more familiar System 1 (intermittent fan plus background ventilators), and it suits a windowless bathroom or ensuite particularly well, since there is no openable window providing any background ventilation between uses. Either system has to be designed and commissioned to meet the same underlying rates.",
+      },
+      {
+        question: "Who has to commission and sign off my extractor fan?",
+        answer:
+          "Whoever installs the fixed ventilation system is responsible for testing and commissioning it and providing a record to building control — that has been a legal requirement since the 2010 revision of Part F. Ask for the signed commissioning record before you pay the final invoice; it is also something a buyer's solicitor may ask to see when you come to sell.",
+      },
+      {
+        question: "What happens if the duct run to my fan is very long?",
+        answer:
+          "A long run, especially with bends or narrow-diameter or flexible ducting, increases resistance and can reduce the delivered airflow well below what the fan achieves in free air. The usual fixes are a higher-rated fan, a shorter or straighter route, an in-line booster fan partway along the run, or re-routing the duct altogether — all straightforward if caught before the ceiling is closed, all more disruptive if caught after.",
+      },
+    ],
+    art: BLOG_ART["ventilation-extractor-fans-approved-document-f"],
+  },
+  {
     slug: "flat-roof-extensions-cranleigh",
     title: "Flat roof extensions in Cranleigh: materials, warranties and Part L requirements",
     category: "Extensions",
@@ -7867,6 +8036,7 @@ export const BLOG_POSTS: BlogPost[] = [
     imageAlt:
       "Illustration comparing two windows in a wall: the left window sealed with no vent and condensation droplets running down the cold glass, the right window fitted with an amber trickle vent along its top edge letting a fresh air arrow trickle in with no condensation on the glass",
     related: [
+      "ventilation-extractor-fans-approved-document-f",
       "part-l-extension-insulation",
       "building-control-completion-certificate",
       "cranleigh-conservation-area-consent",

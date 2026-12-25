@@ -16,6 +16,94 @@ import type { ReactNode } from "react";
  * corner, per the blog brief.
  */
 export const BLOG_ART: Record<string, ReactNode> = {
+  "ventilation-extractor-fans-approved-document-f": (
+      <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="vSky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#cfe3ee" /><stop offset="1" stopColor="#e9f0e0" />
+          </linearGradient>
+          <linearGradient id="vRoofL" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stopColor="#7c8a92" /><stop offset="1" stopColor="#56646c" />
+          </linearGradient>
+          <linearGradient id="vRoofR" x1="1" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#7c8a92" /><stop offset="1" stopColor="#56646c" />
+          </linearGradient>
+          <linearGradient id="vInsul" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#f6d8b8" /><stop offset="1" stopColor="#eab878" />
+          </linearGradient>
+          <linearGradient id="vFan" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#f3c27a" /><stop offset="1" stopColor="#e08a2b" />
+          </linearGradient>
+          <linearGradient id="vRoom" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#eef1ef" /><stop offset="1" stopColor="#dde3e0" />
+          </linearGradient>
+        </defs>
+
+        <rect width="400" height="400" fill="url(#vSky)" />
+
+        {/* gable roof over the whole scene */}
+        <polygon points="200,38 16,150 384,150" fill="url(#vRoofL)" stroke="#2f3a40" strokeWidth="1" />
+        <path d="M16,150 L200,38 L384,150" fill="none" stroke="#2f3a40" strokeWidth="1.4" />
+        <path d="M40,138 L196,52 M64,138 L212,56 M336,138 L204,56 M312,138 L220,60" stroke="#3f4d55" strokeWidth=".7" opacity=".45" />
+
+        {/* loft void + ceiling + room below */}
+        <rect x="16" y="150" width="368" height="80" fill="#eef1ef" stroke="#2f3a40" strokeWidth="1" />
+        <rect x="16" y="226" width="368" height="4" fill="#44535a" />
+        <rect x="16" y="230" width="368" height="78" fill="url(#vRoom)" stroke="#2f3a40" strokeWidth="1" />
+
+        {/* insulation along the ceiling joists */}
+        {[40, 76, 112, 148, 252, 288, 324, 360].map((x) => (
+          <ellipse key={x} cx={x} cy="216" rx="15" ry="7" fill="url(#vInsul)" opacity=".8" />
+        ))}
+        <path d="M16,210 h368" stroke="#c89a62" strokeWidth=".6" strokeDasharray="2 3" opacity=".6" />
+
+        {/* centre divider */}
+        <path d="M200,56 V296" stroke="#e08a2b" strokeWidth="1.4" strokeDasharray="5 4" opacity=".7" />
+        <circle cx="200" cy="178" r="13" fill="#1f2a30" />
+        <text x="200" y="182" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="11" fontWeight="700" fill="#e08a2b">VS</text>
+
+        {/* labels */}
+        <text x="104" y="166" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="10.5" fontWeight="700" fill="#7a2c20" letterSpacing=".3">LONG, BENDY DUCT</text>
+        <text x="296" y="166" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="10.5" fontWeight="700" fill="#2f6a3a" letterSpacing=".3">SHORT, STRAIGHT DUCT</text>
+
+        {/* LEFT: fan in ceiling */}
+        <rect x="94" y="222" width="24" height="10" rx="2" fill="url(#vFan)" stroke="#a8671f" strokeWidth=".8" />
+        <circle cx="106" cy="227" r="3.4" fill="#1f2a30" />
+        <path d="M106,224.5 v5.2 M103.5,227 h5.2" stroke="#f3c27a" strokeWidth=".6" />
+
+        {/* LEFT: flexible duct, corrugated, two sharp bends, to a gable vent */}
+        <path d="M106,222 V196" fill="none" stroke="#8a9096" strokeWidth="6" strokeDasharray="2.4 2.4" strokeLinecap="round" />
+        <path d="M106,196 H44" fill="none" stroke="#8a9096" strokeWidth="6" strokeDasharray="2.4 2.4" strokeLinecap="round" />
+        <path d="M44,196 V156" fill="none" stroke="#8a9096" strokeWidth="6" strokeDasharray="2.4 2.4" strokeLinecap="round" />
+        <rect x="34" y="144" width="20" height="14" rx="2" fill="#5a6168" stroke="#2f3a40" strokeWidth=".8" />
+        <path d="M34,151 l-10,0" stroke="#a24a35" strokeWidth="2.6" strokeLinecap="round" />
+        <polygon points="24,151 30,147.5 30,154.5" fill="#a24a35" />
+        <text x="30" y="135" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="6.6" fontWeight="700" fill="#a24a35">LESS AIR</text>
+        <text x="72" y="208" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="5.6" fontWeight="700" fill="#5a6168">2 SHARP BENDS</text>
+
+        {/* RIGHT: fan in ceiling */}
+        <rect x="282" y="222" width="24" height="10" rx="2" fill="url(#vFan)" stroke="#a8671f" strokeWidth=".8" />
+        <circle cx="294" cy="227" r="3.4" fill="#1f2a30" />
+        <path d="M294,224.5 v5.2 M291.5,227 h5.2" stroke="#f3c27a" strokeWidth=".6" />
+
+        {/* RIGHT: rigid duct, straight run through the roof */}
+        <rect x="289" y="92" width="10" height="130" fill="#c7ccd0" stroke="#5a6168" strokeWidth="1" />
+        <rect x="282" y="86" width="24" height="10" rx="2" fill="#c7ccd0" stroke="#5a6168" strokeWidth="1" />
+        <path d="M294,84 l0,-14" stroke="#2f6a3a" strokeWidth="3.2" strokeLinecap="round" />
+        <polygon points="294,64 289.5,74 298.5,74" fill="#2f6a3a" />
+        <text x="294" y="58" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="6.6" fontWeight="700" fill="#2f6a3a">FULL RATE</text>
+        <text x="294" y="208" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="5.6" fontWeight="700" fill="#5a6168">NO BENDS</text>
+
+        {/* simple room hints below */}
+        <path d="M40,300 v-40 M72,300 v-40 M328,300 v-40 M360,300 v-40" stroke="#c3cac6" strokeWidth=".7" opacity=".5" />
+
+        <rect y="308" width="400" height="92" fill="#1f2a30" />
+        <text x="24" y="334" fontFamily="Helvetica,Arial,sans-serif" fontSize="13" fontWeight="700" fill="#e8e4dc">Fans fail on the duct, not the fan</text>
+        <text x="24" y="357" fontFamily="Helvetica,Arial,sans-serif" fontSize="10" fill="#8fa0a8">The box rating is free-air — bends and long runs are what building control actually measures</text>
+        <text x="24" y="376" fontFamily="Helvetica,Arial,sans-serif" fontSize="9" fill="#8fa0a8">Source: Approved Document F, Volume 1 (2021 ed.); BSRIA commissioning research</text>
+        <text x="376" y="390" fontFamily="Helvetica,Arial,sans-serif" fontSize="10" fontWeight="700" fill="#e08a2b" letterSpacing="1.3" textAnchor="end">PAUL MARTYN</text>
+      </svg>
+  ),
   "flat-roof-extensions-cranleigh": (
       <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
         <defs>

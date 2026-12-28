@@ -46,6 +46,164 @@ import { BLOG_ART } from "./blogArt";
  */
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "rainwater-goods-cast-iron-plastic-guttering-cranleigh",
+    title: "Rainwater goods on a Cranleigh cottage: cast iron versus plastic guttering in the conservation area",
+    category: "Heritage",
+    date: "2026-12-28",
+    seoTitle: "Cast Iron Vs Plastic Guttering On A Cranleigh Cottage",
+    metaDescription:
+      "Replacing cast iron guttering with plastic on a Cranleigh cottage can need Listed Building Consent. What needs checking first, and what each material actually costs.",
+    excerpt:
+      "Swapping a failed cast iron gutter for plastic looks like the obvious fix — until the cottage turns out to be listed. What actually needs permission, what cast iron costs against plastic, and the six-week redo it can save you.",
+    imageAlt:
+      "Illustration of a cottage eave split in two: the left side showing a tiled roof, a deep dark cast iron ogee gutter on cast ears with a swan-neck downpipe and a rust streak down the brick, the right side showing the same eave with a thin pale plastic gutter, visible union collars and a straight clipped downpipe, the two halves joined by an amber VS badge above a strip of grass",
+    related: [
+      "listed-building-consent-curtilage-cranleigh",
+      "cranleigh-conservation-area-consent",
+      "render-cranleigh-conservation-area",
+    ],
+    body: [
+      {
+        type: "takeaways",
+        items: [
+          "On an ordinary, unlisted Cranleigh house, swapping tired cast iron for plastic guttering is normally **not development** that needs planning permission — Planning Portal's own guidance on maintaining drainpipes treats repairs, maintenance and straightforward like-for-like replacement as outside the planning system altogether.",
+          "That changes completely if the house is **listed**. Any alteration that affects a listed building's special interest — including its rainwater goods — can need **Listed Building Consent**, and carrying out the work without consent is a criminal offence, not a planning technicality to argue about afterwards.",
+          "The Cranleigh Conservation Area Appraisal, adopted by Waverley at Full Council on **19 July 2016**, is a material consideration the council weighs on every application inside the conservation area boundary — it is the document a conservation officer points to if your choice of gutter changes how the street reads.",
+          "Cast iron typically costs **two to three times** what plastic does, both per metre and across a whole house, and it is usually cast to order rather than held on a merchant's shelf, so it needs booking into the programme weeks earlier than a stock plastic system.",
+          "Check the building's listed status, and talk informally to Waverley's conservation team if it is listed, before you order anything. Re-doing a 20-metre run in cast iron after it has already gone up in plastic typically costs well over **£1,000** more than specifying it correctly the first time.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Every few months we get called to a Cranleigh cottage where the guttering has finally given up — not dramatically, usually just a persistent trickle down the brickwork below one joint, a patch of green where water has been running for a year longer than it should, or a soffit board gone soft because water has been sitting instead of running off. By the time we're called, the owner has usually already bought a plastic replacement from the local merchant, because that is what every gutter looks like on the trade counter's shelf, and they want to know when we can fit it.",
+      },
+      {
+        type: "p",
+        text: "Half the time that is exactly the right answer. The other half, the cottage is listed, or the street sits inside the Cranleigh Conservation Area, and what looked like a straightforward swap is actually a decision the council has a view on — one that is far cheaper to get right before the new gutter goes up than after it comes down again.",
+      },
+      {
+        type: "p",
+        text: "This is the part of a job nobody budgets time for, because nobody expects guttering to be the thing that needs checking. It is also one of the cheapest checks on the whole project: a phone call and ten minutes online, against the cost of taking a wrongly specified gutter down and fitting it again.",
+      },
+      { type: "h2", text: "Do you need planning permission to replace guttering on a Cranleigh house?" },
+      {
+        type: "p",
+        text: "For most houses — not listed, nothing unusual about the plot or the street — no, you don't. Planning Portal's own guidance on maintaining drainpipes is direct about it: you do not usually need to apply for planning permission for repairs, maintenance and very minor works, and a like-for-like replacement does not normally need Building Regulations approval either.",
+      },
+      {
+        type: "p",
+        text: "Being inside the Cranleigh Conservation Area does not, on its own, change that answer for an ordinary unlisted house. We could not find an Article 4 Direction removing permitted development rights across the conservation area as a whole — the Article 4 directions on Waverley's own planning data register that touch Cranleigh cover a specific site on Barhatch Lane and land at Norley Farm, not rainwater goods on ordinary village houses. If you want certainty rather than a guide, Waverley's planning team can confirm whether a direction applies to your specific property, and a Lawful Development Certificate settles it formally and in writing.",
+      },
+      {
+        type: "p",
+        text: "Two things do change the answer: the building being **listed**, and the work going beyond a straight like-for-like swap — enlarging the gutter, running a downpipe somewhere it never went before, or altering the roofline it's fixed to.",
+      },
+      { type: "h2", text: "Listed, or just inside the conservation area — which is your house?" },
+      {
+        type: "p",
+        text: "These two get confused constantly, and they are not the same protection. Cranleigh parish has **81 nationally listed buildings** — 80 Grade II and one Grade II*, the Church of St Nicolas — according to the Cranleigh Neighbourhood Plan. There is also a second, much less well-known list: **174 Buildings of Local Merit**, non-designated heritage assets that Waverley still weighs in a planning decision even though they carry none of a listing's statutory protection.",
+      },
+      {
+        type: "p",
+        text: "Listing is the one that actually controls your gutters. If the building is listed, any alteration that affects its special interest — not just the roof or the windows, but rainwater goods too — can need Listed Building Consent, and carrying out the work without it is a criminal offence, not a fine to negotiate down afterwards. The Cranleigh Conservation Area Appraisal, adopted by Waverley at Full Council on 19 July 2016, is the document the council uses as a material consideration for both planning and listed building decisions across the conservation area — the historic core around the High Street, designated in October 1973 and extended in July 1985 and again in July 2016. It is one of 43 conservation areas across the borough.",
+      },
+      {
+        type: "p",
+        text: "If your house is a Building of Local Merit rather than listed, there is no separate consent regime covering its rainwater goods. The appraisal still shapes what a conservation officer will say if you ask, though, and a row of cottages that has quietly gone over to plastic one house at a time is exactly the kind of incremental change a conservation area appraisal exists to slow down.",
+      },
+      { type: "h2", text: "Cast iron vs plastic: what actually changes on an old cottage" },
+      {
+        type: "ul",
+        items: [
+          "**Lifespan** — cast iron, maintained (repainted every five to eight years, joints resealed as needed), will comfortably outlast fifty years. Most plastic systems are rated for 25–30 years and degrade faster on an elevation that gets full sun all day.",
+          "**Profile and fixing** — cast iron on an older cottage is usually a deep half-round or ogee profile, held on cast ears screwed straight into the masonry. Plastic clips onto a fascia board, which many older cottages don't have without some carpentry first.",
+          "**Weight and noise** — cast iron is heavier and needs sound fixings to carry it, but it's also noticeably quieter in heavy rain, which matters more than people expect on a bedroom directly under the eaves.",
+          "**Repair versus replace** — a cracked cast-iron joint can usually be reseated and resealed. A cracked plastic union is normally swapped for a new length, which is cheaper per repair but means the system gets replaced piecemeal rather than properly maintained.",
+          "**How it reads from the street** — this is the one a conservation officer actually cares about. Cast iron's deeper profile throws a shadow line under the eaves that a thinner, moulded plastic profile doesn't reproduce, and it's visible from pavement level on a terrace of cottages even to someone who couldn't tell you why it looks different.",
+        ],
+      },
+      { type: "h2", text: "What cast iron guttering costs in Cranleigh, set against plastic" },
+      {
+        type: "p",
+        text: "Costs vary with access, the number of corners and hoppers, and whether the fascia needs attention at the same time, so treat the figures below as a guide and get a site visit before you commit a budget.",
+      },
+      {
+        type: "table",
+        caption: "Supply-and-fit cost guides for a typical semi-detached or cottage-sized run (roughly 20–25 metres).",
+        head: ["", "Plastic (uPVC)", "Cast iron"],
+        rows: [
+          ["Per linear metre, supplied and fitted", "£20 – £30", "£70 – £140"],
+          ["Typical whole-house run (semi or cottage)", "£1,850 – £2,300", "£2,400 – £3,400"],
+          ["Typical repair, per metre", "around £30", "£60 – £70"],
+          ["Realistic lifespan before major work", "25–30 years", "50 years or more, maintained"],
+        ],
+      },
+      {
+        type: "p",
+        text: "The bigger practical difference is lead time rather than price. Plastic guttering is usually stocked and can be fitted within days. Cast iron is commonly cast to order, and a four-to-eight week wait between ordering and delivery is normal — book it in before the rest of the exterior work, not as an afterthought once the scaffolding is already up.",
+      },
+      { type: "h2", text: "The trap: fitting plastic before checking, then having to do it twice" },
+      {
+        type: "quote",
+        text: "We had a job where plastic gutters had already gone up on a cottage the owner didn't realise was listed — a neighbour mentioned it, Waverley's conservation officer asked for cast iron to go back up, and that was that. It wasn't a huge row, but it meant scaffolding twice, a fresh cast-iron order with a six-week wait, and a bill that would have been several hundred pounds lighter if we'd checked the listing before the first delivery turned up.",
+        attribution: "Paul Martyn, P Martyn Co Ltd",
+      },
+      {
+        type: "callout",
+        title: "The saving",
+        text: "Checking the listing, and having an informal word with Waverley's conservation team where it applies, before you order anything can save scaffolding twice and most of the cost difference twice over — commonly **£1,000–£1,500** on an ordinary cottage-sized run, on top of the four-to-six week wait for a bespoke cast-iron recast if the first lot has to come straight back down.",
+      },
+      { type: "h2", text: "Getting it right the first time" },
+      {
+        type: "ol",
+        items: [
+          "Check whether the building is listed before you order anything — search the National Heritage List for England by postcode and address. It's free, and it's the legal record, not a summary figure.",
+          "If it's listed, assume the rainwater goods are in scope. Ask Waverley's conservation team informally, or apply for a Lawful Development Certificate if you want it confirmed in writing.",
+          "If it's a Building of Local Merit rather than listed, there's no separate consent needed, but matching what the rest of the street already has is the safer choice, and usually the better-looking one too.",
+          "Order cast iron early if you need it. Treat the four-to-eight week lead time as part of the programme, not a surprise.",
+          "Book the scaffolding or tower once, for the material you're actually going to fit — not once to find out, and once to redo it.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Most of the calls we get about guttering aren't really about guttering — they're about whether a ten-minute check at the start would have saved a redo at the end. If you're planning more than a straightforward swap, or you're not sure which list your Cranleigh house sits on, that's exactly the kind of question worth putting to [builders in Cranleigh](/areas/cranleigh) before the scaffolding goes up, not after.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Do I need planning permission to replace guttering on an unlisted house in Cranleigh?",
+        answer:
+          "Usually not. Planning Portal treats repairs, maintenance and like-for-like replacement of gutters and drainpipes as work that falls outside the planning system. That changes if the building is listed, or if the work goes beyond a like-for-like swap.",
+      },
+      {
+        question: "Is cast iron guttering a legal requirement in the Cranleigh Conservation Area?",
+        answer:
+          "Not automatically. Being inside the conservation area doesn't by itself require cast iron on an ordinary house — that requirement usually comes from the building being listed, or informally from a conservation officer's advice on a specific application.",
+      },
+      {
+        question: "How much more does cast iron guttering cost than plastic?",
+        answer:
+          "Roughly two to three times, both per metre and across a typical cottage-sized run — commonly £2,400–£3,400 fitted against £1,850–£2,300 for plastic, before access or fascia repairs are added.",
+      },
+      {
+        question: "How do I find out if my Cranleigh house is listed?",
+        answer:
+          "Search the National Heritage List for England by postcode and address. It's free and it's the definitive legal record — more reliable for an individual property than the parish-wide totals in the Cranleigh Neighbourhood Plan, which are useful for context but not a substitute for checking your own address.",
+      },
+      {
+        question: "Can I just paint plastic guttering black to look like cast iron instead?",
+        answer:
+          "It will look similar from a distance, but a conservation officer assessing a listed building usually asks about the original material, profile and fixing method, not just the paint colour. If consent is needed, a plastic system rarely satisfies it, however it's painted.",
+      },
+      {
+        question: "How long does it take to get cast iron guttering fitted?",
+        answer:
+          "Budget four to eight weeks from order to delivery for a bespoke cast run, on top of whatever time the scaffolding and fitting itself take. Plan it in before the rest of the exterior work, not as an afterthought.",
+      },
+    ],
+    art: BLOG_ART["rainwater-goods-cast-iron-plastic-guttering-cranleigh"],
+  },
+  {
     slug: "ventilation-extractor-fans-approved-document-f",
     title: "Ventilation in a new bathroom or kitchen: Approved Document F and why extractor fans fail inspection",
     category: "Building control",
@@ -8343,6 +8501,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Illustration of a conservation-area street frontage: a row of period shopfronts and cottages with an amber dashed boundary running around them, a demolition volume marked 115 cubic metres flagged for consent, and a rear extension behind the roofline marked as unaffected",
     related: [
       "cranleigh-buildings-of-local-merit",
+      "rainwater-goods-cast-iron-plastic-guttering-cranleigh",
       "trickle-vents-approved-document-f",
       "cranleigh-neighbourhood-plan-householders",
       "garden-rooms-cranleigh-permitted-development",

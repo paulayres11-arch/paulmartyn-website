@@ -16,6 +16,92 @@ import type { ReactNode } from "react";
  * corner, per the blog brief.
  */
 export const BLOG_ART: Record<string, ReactNode> = {
+  "rainwater-goods-cast-iron-plastic-guttering-cranleigh": (
+      <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="rgSky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#cfe3ee" /><stop offset="1" stopColor="#e4ecd8" />
+          </linearGradient>
+          <linearGradient id="rgTile" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#9a6a52" /><stop offset="1" stopColor="#74493a" />
+          </linearGradient>
+          <linearGradient id="rgBrick" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#c58462" /><stop offset="1" stopColor="#9d6044" />
+          </linearGradient>
+          <linearGradient id="rgIron" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#4a5056" /><stop offset="1" stopColor="#202427" />
+          </linearGradient>
+          <linearGradient id="rgPlastic" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#f3f1ea" /><stop offset="1" stopColor="#cfd0c8" />
+          </linearGradient>
+          <linearGradient id="rgGround" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#8aa96a" /><stop offset="1" stopColor="#5f7f46" />
+          </linearGradient>
+          <linearGradient id="rgRust" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stopColor="#a24a2f" stopOpacity="0" /><stop offset=".5" stopColor="#a24a2f" stopOpacity=".55" /><stop offset="1" stopColor="#a24a2f" stopOpacity="0" />
+          </linearGradient>
+        </defs>
+
+        <rect width="400" height="95" fill="url(#rgSky)" />
+        <text x="24" y="33" fontFamily="Helvetica,Arial,sans-serif" fontSize="15" fontWeight="700" fill="#1f2a30">Same cottage, two different gutters</text>
+        <text x="24" y="54" fontFamily="Helvetica,Arial,sans-serif" fontSize="11" fill="#48555c">One of them a conservation officer may insist on</text>
+
+        <rect x="0" y="95" width="400" height="195" fill="url(#rgSky)" />
+        <text x="105" y="114" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="11.5" fontWeight="700" fill="#2a2d30" letterSpacing=".3">CAST IRON</text>
+        <text x="295" y="114" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="11.5" fontWeight="700" fill="#51605f" letterSpacing=".3">PLASTIC</text>
+
+        {/* LEFT: tiled eave, deep ogee cast-iron gutter, hopper, swan-neck pipe, brick with a rust streak */}
+        <rect x="40" y="120" width="130" height="24" fill="url(#rgTile)" stroke="#4a362a" strokeWidth="1" />
+        <path d="M40,132 h130 M40,140 h130" stroke="#5a4232" strokeWidth=".6" opacity=".5" />
+        {[52, 70, 88, 106, 124, 142, 160].map((x) => (
+          <path key={`til-l-${x}`} d={`M${x - 7},144 a7,7 0 0 0 14,0 z`} fill="url(#rgTile)" stroke="#4a362a" strokeWidth=".5" />
+        ))}
+        <rect x="38" y="146" width="134" height="10" rx="2" fill="url(#rgIron)" stroke="#15181a" strokeWidth="1" />
+        <path d="M38,150 h134" stroke="#6b7278" strokeWidth=".8" opacity=".6" />
+        {[55, 105, 155].map((x) => (
+          <rect key={`ear-l-${x}`} x={x - 1.5} y="144" width="3" height="14" fill="#202427" />
+        ))}
+        <rect x="58" y="156" width="14" height="12" rx="1.5" fill="url(#rgIron)" stroke="#15181a" strokeWidth="1" />
+        <rect x="40" y="168" width="130" height="106" fill="url(#rgBrick)" stroke="#7a4a34" strokeWidth="1" />
+        <path d="M40,182 h130 M40,196 h130 M40,210 h130 M40,224 h130 M40,238 h130 M40,252 h130 M40,266 h130" stroke="#8a5a3e" strokeWidth=".6" opacity=".45" />
+        <rect x="78" y="156" width="14" height="118" fill="url(#rgRust)" />
+        <path d="M65,168 L55,180 L65,192 L65,274" fill="none" stroke="url(#rgIron)" strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
+        {[205, 230, 255].map((y) => (
+          <rect key={`clip-l-${y}`} x="60" y={y} width="10" height="3" fill="#15181a" />
+        ))}
+
+        {/* RIGHT: same eave, thin half-round plastic gutter with visible union collars, straight clipped pipe, plain brick */}
+        <rect x="230" y="120" width="130" height="24" fill="url(#rgTile)" stroke="#4a362a" strokeWidth="1" />
+        <path d="M230,132 h130 M230,140 h130" stroke="#5a4232" strokeWidth=".6" opacity=".5" />
+        {[242, 260, 278, 296, 314, 332, 350].map((x) => (
+          <path key={`til-r-${x}`} d={`M${x - 7},144 a7,7 0 0 0 14,0 z`} fill="url(#rgTile)" stroke="#4a362a" strokeWidth=".5" />
+        ))}
+        <rect x="228" y="147" width="134" height="6" rx="2" fill="url(#rgPlastic)" stroke="#9aa0a0" strokeWidth=".8" />
+        {[245, 290, 335].map((x) => (
+          <rect key={`bkt-r-${x}`} x={x - 1} y="144" width="2" height="8" fill="#9aa0a0" />
+        ))}
+        {[262, 318].map((x) => (
+          <rect key={`un-r-${x}`} x={x - 2} y="146" width="4" height="8" rx="1" fill="#e3e4dd" stroke="#9aa0a0" strokeWidth=".6" />
+        ))}
+        <rect x="289" y="153" width="12" height="15" rx="1" fill="url(#rgPlastic)" stroke="#9aa0a0" strokeWidth=".8" />
+        <rect x="230" y="168" width="130" height="106" fill="url(#rgBrick)" stroke="#7a4a34" strokeWidth="1" />
+        <path d="M230,182 h130 M230,196 h130 M230,210 h130 M230,224 h130 M230,238 h130 M230,252 h130 M230,266 h130" stroke="#8a5a3e" strokeWidth=".6" opacity=".45" />
+        <rect x="291" y="168" width="8" height="106" fill="url(#rgPlastic)" stroke="#9aa0a0" strokeWidth=".8" />
+        {[200, 225, 250].map((y) => (
+          <rect key={`clip-r-${y}`} x="286" y={y} width="18" height="3" rx="1" fill="#cfd0c8" stroke="#9aa0a0" strokeWidth=".4" />
+        ))}
+
+        <rect x="0" y="274" width="400" height="16" fill="url(#rgGround)" />
+        <circle cx="200" cy="205" r="22" fill="#e08a2b" stroke="#1f2a30" strokeWidth="1.5" />
+        <text x="200" y="211" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="15" fontWeight="700" fill="#1f2a30">VS</text>
+
+        <rect y="290" width="400" height="110" fill="#1f2a30" />
+        <text x="24" y="316" fontFamily="Helvetica,Arial,sans-serif" fontSize="15" fontWeight="700" fill="#e8e4dc">Match the street before you order</text>
+        <text x="24" y="342" fontFamily="Helvetica,Arial,sans-serif" fontSize="12" fill="#8fa0a8">A conservation officer&apos;s default on a listed cottage is cast iron, not plastic</text>
+        <text x="24" y="366" fontFamily="Helvetica,Arial,sans-serif" fontSize="9.6" fill="#8fa0a8">Source: Planning Portal — maintaining drainpipes; Cranleigh Conservation Area Appraisal (adopted 2016)</text>
+        <text x="376" y="388" fontFamily="Helvetica,Arial,sans-serif" fontSize="10" fontWeight="700" fill="#e08a2b" letterSpacing="1.3" textAnchor="end">PAUL MARTYN</text>
+      </svg>
+  ),
   "ventilation-extractor-fans-approved-document-f": (
       <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
         <defs>

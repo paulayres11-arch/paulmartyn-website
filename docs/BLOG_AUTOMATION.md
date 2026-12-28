@@ -354,7 +354,7 @@ Cranleigh topics — work through these:
 - [done 2026-12-16] Replacing an oil tank or fitting a heat pump in a Cranleigh home off the gas grid: planning and building control
 - [done 2026-12-21] Extending a listed building in Cranleigh: what Listed Building Consent actually covers, and curtilage listing
 - [done 2026-12-23] Flat roof extensions in Cranleigh: materials, warranties and Part L requirements
-- [ ] Rainwater goods on a Cranleigh cottage: cast iron versus plastic guttering in the conservation area
+- [done 2026-12-28] Rainwater goods on a Cranleigh cottage: cast iron versus plastic guttering in the conservation area
 - [ ] Retaining walls and sloping gardens in Cranleigh: when you need a structural engineer, and what it costs
 - [ ] Shared drives, easements and access rights for a Cranleigh infill plot: what a solicitor and surveyor check before you build
 - [ ] Oak framing repairs and green oak extensions in Cranleigh: cost and what the conservation area expects

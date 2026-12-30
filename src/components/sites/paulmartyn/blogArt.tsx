@@ -16,6 +16,91 @@ import type { ReactNode } from "react";
  * corner, per the blog brief.
  */
 export const BLOG_ART: Record<string, ReactNode> = {
+  "retaining-walls-sloping-gardens-cranleigh": (
+      <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="rwSky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#cfe3ee" /><stop offset="1" stopColor="#e4ecd8" />
+          </linearGradient>
+          <linearGradient id="rwGrass" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#8fb06e" /><stop offset="1" stopColor="#6c8f4e" />
+          </linearGradient>
+          <linearGradient id="rwClay" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#b98a68" /><stop offset="1" stopColor="#8f6244" />
+          </linearGradient>
+          <linearGradient id="rwWall" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stopColor="#8a9198" /><stop offset="1" stopColor="#5c646b" />
+          </linearGradient>
+          <linearGradient id="rwGravel" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stopColor="#d8d4c6" /><stop offset="1" stopColor="#b6b2a2" />
+          </linearGradient>
+          <linearGradient id="rwPatio" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#cdc4b4" /><stop offset="1" stopColor="#aca290" />
+          </linearGradient>
+          <linearGradient id="rwWater" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#7fb6d6" stopOpacity=".9" /><stop offset="1" stopColor="#7fb6d6" stopOpacity="0" />
+          </linearGradient>
+        </defs>
+
+        <rect width="400" height="78" fill="url(#rwSky)" />
+        <text x="24" y="30" fontFamily="Helvetica,Arial,sans-serif" fontSize="14.5" fontWeight="700" fill="#1f2a30">A slope only looks simple</text>
+        <text x="24" y="50" fontFamily="Helvetica,Arial,sans-serif" fontSize="10.8" fill="#48555c">until the wall holding it back has to do the work</text>
+
+        {/* house gable, upper left, sitting on the higher ground */}
+        <rect x="26" y="40" width="70" height="40" fill="#e9e3d6" stroke="#9a948a" strokeWidth="1" />
+        <path d="M22,40 L61,14 L100,40 Z" fill="#6c7880" stroke="#3f474d" strokeWidth="1" />
+        <rect x="40" y="56" width="14" height="24" fill="#4a565d" />
+        <rect x="68" y="52" width="16" height="14" fill="#cfe3ee" stroke="#3f474d" strokeWidth="1" />
+
+        {/* upper lawn, sloping down to the wall */}
+        <path d="M0,78 H400 V118 Q 330,104 230,112 Q150,120 90,134 L0,150 Z" fill="url(#rwGrass)" />
+        <path d="M30,96 q10,-4 20,0 M130,104 q10,-4 20,0 M190,112 q10,-4 20,0" stroke="#5a7a3e" strokeWidth="1.2" fill="none" opacity=".55" />
+
+        {/* ground cutaway: clay behind the wall, drainage zone, wall, lower patio */}
+        <rect x="0" y="150" width="400" height="190" fill="url(#rwClay)" />
+        <path d="M0,150 q60,10 120,2 q70,-9 140,4 q80,13 140,-2" fill="none" stroke="#7a553a" strokeWidth="1" opacity=".5" />
+        <path d="M20,180 q70,10 150,0 M10,215 q80,12 170,-2 M30,250 q70,8 140,-2 M15,285 q75,10 155,0" stroke="#7a553a" strokeWidth="1" opacity=".4" fill="none" />
+        <text x="18" y="172" fontFamily="Helvetica,Arial,sans-serif" fontSize="9" fontWeight="700" fill="#4a362a" letterSpacing=".3">WEALD CLAY</text>
+
+        {/* drainage zone behind wall: gravel + perforated land drain */}
+        <rect x="150" y="150" width="30" height="150" fill="url(#rwGravel)" stroke="#9a9484" strokeWidth="1" />
+        {Array.from({ length: 18 }).map((_, i) => (
+          <circle key={`gv-${i}`} cx={156 + (i % 3) * 9} cy={158 + Math.floor(i / 3) * 16} r="3" fill="#c7c2b0" stroke="#9a9484" strokeWidth=".4" />
+        ))}
+        <rect x="156" y="286" width="18" height="9" rx="4.5" fill="#3f474d" stroke="#202427" strokeWidth="1" />
+        <circle cx="160" cy="290.5" r="1.3" fill="#1a1d1f" />
+        <circle cx="165" cy="290.5" r="1.3" fill="#1a1d1f" />
+        <circle cx="170" cy="290.5" r="1.3" fill="#1a1d1f" />
+
+        {/* the wall itself, reinforced block, with a weep hole trickling out */}
+        <rect x="180" y="118" width="22" height="182" fill="url(#rwWall)" stroke="#2f363b" strokeWidth="1.5" />
+        <path d="M180,140 h22 M180,162 h22 M180,184 h22 M180,206 h22 M180,228 h22 M180,250 h22 M180,272 h22" stroke="#3f474d" strokeWidth=".7" opacity=".5" />
+        <rect x="178" y="112" width="26" height="8" fill="#5c646b" stroke="#2f363b" strokeWidth="1" />
+        <rect x="190" y="280" width="7" height="5" rx="2" fill="#2f363b" />
+        <path d="M193,285 q-2,8 -1,16 q2,8 -2,14" stroke="url(#rwWater)" strokeWidth="3.5" fill="none" strokeLinecap="round" />
+
+        {/* retained-height dimension arrow, amber */}
+        <path d="M212,120 v178" stroke="#e08a2b" strokeWidth="1.6" />
+        <path d="M212,120 l-4,8 h8 z" fill="#e08a2b" />
+        <path d="M212,298 l-4,-8 h8 z" fill="#e08a2b" />
+        <rect x="216" y="192" width="92" height="17" rx="3" fill="#1f2a30" opacity=".88" />
+        <text x="262" y="204" textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif" fontSize="10" fontWeight="700" fill="#e8e4dc">RETAINED HEIGHT</text>
+
+        {/* lower patio to the right, at the reduced level */}
+        <rect x="202" y="300" width="198" height="40" fill="url(#rwPatio)" />
+        <path d="M202,312 h198 M202,324 h198 M234,300 v40 M266,300 v40 M298,300 v40 M330,300 v40 M362,300 v40" stroke="#8c836f" strokeWidth=".7" opacity=".5" />
+        <rect x="316" y="282" width="34" height="18" rx="2" fill="#d9d3c2" stroke="#9a9484" strokeWidth="1" />
+        <rect x="320" y="286" width="4" height="10" fill="#b6b2a2" />
+        <rect x="328" y="286" width="4" height="10" fill="#b6b2a2" />
+        <rect x="336" y="286" width="4" height="10" fill="#b6b2a2" />
+        <rect x="344" y="286" width="4" height="10" fill="#b6b2a2" />
+
+        <rect y="340" width="400" height="60" fill="#1f2a30" />
+        <text x="24" y="365" fontFamily="Helvetica,Arial,sans-serif" fontSize="14" fontWeight="700" fill="#e8e4dc">Design the drainage, not just the wall</text>
+        <text x="24" y="384" fontFamily="Helvetica,Arial,sans-serif" fontSize="9.4" fill="#8fa0a8">Source: Planning Portal (fences, gates &amp; garden walls); Highways Act 1980 s.167; NHBC retaining-wall guidance</text>
+        <text x="376" y="358" fontFamily="Helvetica,Arial,sans-serif" fontSize="10" fontWeight="700" fill="#e08a2b" letterSpacing="1.3" textAnchor="end">PAUL MARTYN</text>
+      </svg>
+  ),
   "rainwater-goods-cast-iron-plastic-guttering-cranleigh": (
       <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
         <defs>

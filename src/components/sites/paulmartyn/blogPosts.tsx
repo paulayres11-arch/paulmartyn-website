@@ -46,6 +46,171 @@ import { BLOG_ART } from "./blogArt";
  */
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "retaining-walls-sloping-gardens-cranleigh",
+    title: "Retaining walls and sloping gardens in Cranleigh: when you need a structural engineer, and what it costs",
+    category: "Foundations",
+    date: "2026-12-30",
+    seoTitle: "Retaining Walls In A Cranleigh Garden: Rules And Costs",
+    metaDescription:
+      "A sloping Cranleigh garden often needs a retaining wall to make it usable. When planning, building control and a structural engineer get involved, and what it costs.",
+    excerpt:
+      "A retaining wall looks like a garden job until it fails — and on Cranleigh's clay, a wall built without an engineer's say-so is one of the more expensive mistakes a homeowner can make. What actually needs permission, what needs an engineer, and what it costs to get right first time.",
+    imageAlt:
+      "Illustration of a cutaway through a sloping Cranleigh garden: a house and upper lawn on the left sitting above a reinforced retaining wall, with layered Weald clay soil, a gravel drainage zone and a weep hole trickling water behind the wall, a dimension arrow marking the retained height in amber, and a paved lower patio to the right",
+    related: [
+      "underpinning-subsidence-weald-clay-cranleigh",
+      "fences-gates-boundary-walls-cranleigh",
+      "party-wall-notice-timing",
+    ],
+    body: [
+      {
+        type: "takeaways",
+        items: [
+          "A retaining wall is usually **outside the planning system** on an ordinary Cranleigh plot, on the same basis as any other garden wall or fence — but the moment it's over **1 metre high next to a highway or footpath, or over 2 metres high anywhere else**, you need planning permission, per Planning Portal's guidance on fences, gates and garden walls.",
+          "There is **no single height at which Building Regulations automatically apply** to a free-standing retaining wall — Part A generally only bites if the wall provides lateral support to a building's foundations. In practice, most builders and engineers treat **around 1 metre of retained height** as the point where a dry-laid DIY wall stops being sensible and a designed structure starts being necessary.",
+          "If the wall sits within roughly **3.7 metres of a street** and holds back a level difference of **1.4 metres or more**, the **Highways Act 1980** requires approval from the highway authority before you build — and in Cranleigh that's **Surrey County Council**, not Waverley Borough Council, which only deals with planning.",
+          "A structural engineer's design and calculation for a retaining wall typically costs **£1,500–£3,000** — the same bracket as most domestic structural work — and it's cheaper, by a wide margin, than redoing a wall that's already bulging or has brought the fence, the drive or a corner of lawn down with it.",
+          "On Cranleigh's Weald clay, a wall built without proper drainage behind it is a when, not an if: unrelieved water pressure is one of the most common reasons a retaining wall fails, and it's also one of the cheapest things to get right at the design stage.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Most of the sloping gardens we work on around Cranleigh didn't start as a problem — just a lawn running down from the back door, or a bank at the end of the plot. It becomes one the day someone wants a level patio, a usable bottom third of the garden, or a bank that's stopped sliding onto the path every winter. That's the point a slope turns into a retaining wall, and that's a different kind of job to almost anything else in a garden.",
+      },
+      {
+        type: "p",
+        text: "A fence or a low garden wall only has to hold itself up. A retaining wall has to hold up the ground behind it, indefinitely, through every wet winter the Low Weald throws at it — and when one fails, it rarely fails quietly. It bulges for a season or two, then it goes, often taking a fence, a shed base or a run of paving with it.",
+      },
+      {
+        type: "p",
+        text: "We get called to both ends of this: people checking what they're allowed to build, and people whose wall has already started to lean. The first conversation is always the cheaper one.",
+      },
+      { type: "h2", text: "Do I need planning permission for a retaining wall in Cranleigh?" },
+      {
+        type: "p",
+        text: "Generally, no — a retaining wall is treated the same as any other garden wall or fence under permitted development. Planning Portal's guidance on fences, gates and garden walls sets the thresholds: permission is needed once a wall is **over 1 metre high next to a highway or footpath**, or **over 2 metres high anywhere else**. Below those heights, most garden walls — retaining or not — don't need an application.",
+      },
+      {
+        type: "p",
+        text: "Two things change that. Inside the **Cranleigh Conservation Area**, a wall visible from the street can need consent in its own right. On a **listed building** or within its curtilage, even a modest wall can need Listed Building Consent if it's close enough to count as part of the setting. If either applies, a call to Waverley's planning team before you order materials is worth the ten minutes it takes.",
+      },
+      { type: "h2", text: "When does a retaining wall need Building Regulations approval?" },
+      {
+        type: "p",
+        text: "The honest answer is: it depends. Councils' own published heights for \"approval not normally needed\" vary — some put it at 1 metre, some over 1.7. Part A of the Building Regulations generally only applies automatically to a free-standing retaining wall if it gives **lateral support to a building's foundations** or could affect a nearby building's stability. A wall at the bottom of an ordinary garden, holding back nothing but soil, often sits outside that on paper.",
+      },
+      {
+        type: "p",
+        text: "That legal gap isn't a green light to build whatever you like. NHBC's own technical guidance on retaining walls treats one holding back more than around **600mm in a place people have access to** as needing a guard rail, with anything approaching **1 metre of retained height** needing a proper design, whether or not building control asks for one.",
+      },
+      {
+        type: "p",
+        text: "Our own rule of thumb in Cranleigh, where the ground is Weald clay rather than something more forgiving: if you need a ladder or a kneeling mat to lay the next course, it's time for a design, not a guess.",
+      },
+      { type: "h2", text: "When do I need a structural engineer for a retaining wall?" },
+      {
+        type: "p",
+        text: "As soon as it's doing real work — holding back more than about a metre of ground, sitting near a building, a drive or a boundary where a failure would land on next door. The job isn't just picking a thickness of blockwork: it's the soil pressure, the drainage that relieves it, the foundation the wall needs so it doesn't slide or tip, and — on sloping clay — how much the ground itself is likely to move.",
+      },
+      {
+        type: "p",
+        text: "That last point matters more here than in most of the country. We've covered why [Cranleigh's clay moves with the seasons](/blog/building-on-weald-clay-cranleigh-footings) and [what that does to a house's foundations](/blog/underpinning-subsidence-weald-clay-cranleigh) elsewhere — the same clay is what a retaining wall's footing sits in, and a footing designed for free-draining sand isn't the one you want here.",
+      },
+      {
+        type: "p",
+        text: "A structural engineer's site visit and calculation typically costs **£1,500–£3,000**, the same bracket as most domestic structural work. Building control approval, through Waverley's Full Plans or Building Notice route, sits on top where the wall's height or position brings it into scope — Full Plans is worth the extra wait here, because checking the calculation before you dig is far cheaper than checking it after the wall has moved.",
+      },
+      { type: "h2", text: "What does a retaining wall cost in Cranleigh?" },
+      {
+        type: "p",
+        text: "Cost tracks retained height closely, since that's what drives the engineering and the drainage behind the wall. Treat the figures below as a guide — access, run length and ground conditions all move the price, and a site visit is the only way to a real number.",
+      },
+      {
+        type: "table",
+        caption: "Trade cost guides for a reinforced block or concrete retaining wall; get a written, site-specific quote before committing a budget.",
+        head: ["Retained height", "Typical build", "Cost guide (supply & fit)", "Needs an engineer?"],
+        rows: [
+          ["Up to around 600mm", "Mortared block or brick on a simple strip footing", "£200 – £350 per m² of wall face", "Not usually, but check the soil on clay"],
+          ["600mm – 1 metre", "Reinforced block or concrete, drainage behind", "£250 – £450 per m² of wall face", "Recommended, and often expected by building control"],
+          ["Over 1 metre, or near a building, drive or boundary", "Engineered reinforced concrete, crib, sleeper or gabion wall with a full drainage design", "£300 – £700+ per linear metre", "Yes — this is a structural job, not a landscaping one"],
+        ],
+      },
+      {
+        type: "p",
+        text: "On top of the wall, budget for the structural engineer's **£1,500–£3,000**, and — if it sits on or near the boundary, or the footing's excavation comes close to next door's foundations — a **party wall surveyor from £1,000** if your neighbour dissents. Both are cheaper booked in from the start than brought in once work has already begun.",
+      },
+      { type: "h2", text: "Does the Party Wall Act apply to a retaining wall in Cranleigh?" },
+      {
+        type: "p",
+        text: "Possibly, in two ways. If the wall straddles the boundary — built astride it, as a shared garden wall sometimes is — it can be a **party fence wall** under the Party Wall etc. Act 1996, working the same way as [any other party wall notice](/blog/party-wall-notice-timing): a month's notice before work starts.",
+      },
+      {
+        type: "p",
+        text: "The less obvious trigger is the **excavation** for the footing, even when the wall sits entirely on your own land. The Act's notifiable-excavation rules catch digging within **3 metres of a neighbouring building** if it goes deeper than their foundations, or within **6 metres** if it would cut a 45-degree line from the bottom of theirs — and a retaining wall's footing, by its nature, often needs to go deeper than a standard fence post.",
+      },
+      {
+        type: "p",
+        text: "Where a neighbour dissents rather than consents to a notice, a party wall surveyor typically costs **from £1,000**, as with any other party wall matter — and that's before the goodwill cost of starting a project with a neighbour who feels blindsided rather than informed.",
+      },
+      { type: "h2", text: "What does Weald clay do to a retaining wall, and why does drainage matter so much?" },
+      {
+        type: "p",
+        text: "Cranleigh sits on the Weald clay of the Low Weald — stiff, fissured ground that holds water far longer than a free-draining soil would. Behind a retaining wall, that's a real liability if nobody designs for it: saturated clay exerts far more pressure than the same depth of dry ground, and a wall sized for the dry case can bulge or lean once the wet case turns up.",
+      },
+      {
+        type: "p",
+        text: "The fix is usually the same, and it's cheap relative to the wall itself: a granular drainage zone behind the wall, a perforated land drain at its base, and weep holes so water has somewhere to go instead of building up against the back face. Skip that, and the wall carries a load it was never designed for every time it rains hard — which, on this clay, is most winters.",
+      },
+      {
+        type: "quote",
+        text: "The retaining walls that fail aren't usually the ones that were built too thin — they're the ones nobody gave anywhere for the water to go. We've rebuilt walls that looked perfectly solid on a dry September day and were bulging by February, because the ground behind them had nowhere to drain and every bit of that pressure was pushing on the wall instead. Get the drainage right and the wall itself is the easy part.",
+        attribution: "Paul Martyn, P Martyn Co Ltd",
+      },
+      {
+        type: "callout",
+        title: "The saving",
+        text: "A structural engineer's design, including the drainage, typically costs **£1,500–£3,000** — agreed before a single block is laid. Skip that step, and a wall that bulges or fails within a few winters commonly costs **several thousand pounds more** to rebuild properly, on top of losing whatever it was holding up — a patio, a path, a fence, or a slice of the garden itself.",
+      },
+      {
+        type: "p",
+        text: "None of this is a reason to leave a slope as it is. It's a reason to get the wall designed before it's built rather than after it's moved — the same sequencing any of the [builders in Cranleigh](/areas/cranleigh) who work on this clay every week will insist on before the first block goes down.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Do I need planning permission for a retaining wall in my Cranleigh garden?",
+        answer:
+          "Usually not, on an ordinary plot — the same rule applies as to any garden wall or fence: over 1 metre high next to a highway or footpath, or over 2 metres high elsewhere, needs planning permission. Being in the Cranleigh Conservation Area, or on a listed building's curtilage, can bring smaller walls into scope, so check with Waverley first if either applies.",
+      },
+      {
+        question: "Do I need Building Regulations approval for a retaining wall?",
+        answer:
+          "There's no single statutory height trigger for a free-standing retaining wall — Part A mainly applies if the wall supports a building's foundations. In practice, most engineers treat around a metre of retained height as the point a wall needs a proper design, whatever the formal position on paper.",
+      },
+      {
+        question: "How much does a retaining wall cost in Cranleigh?",
+        answer:
+          "Roughly £200–£350 per m² of wall face for a simple wall up to 600mm, £250–£450 per m² from 600mm to a metre, and £300–£700 or more per linear metre for an engineered wall over a metre — plus a structural engineer's design, typically £1,500–£3,000, for anything in that top band.",
+      },
+      {
+        question: "Do I need a structural engineer for a garden retaining wall?",
+        answer:
+          "If it's holding back more than about a metre of ground, is near a building, a drive or a boundary, or sits on sloping clay, yes. The design covers the soil pressure, the drainage and the foundation — the three things that actually decide whether the wall stands up for decades or fails within a few winters.",
+      },
+      {
+        question: "Does the Party Wall Act apply to a retaining wall on my boundary in Cranleigh?",
+        answer:
+          "It can apply in two ways: if the wall itself straddles the boundary as a shared party fence wall, or if the footing's excavation comes within 3 metres of a neighbour's building and goes deeper than their foundations (or within 6 metres at a 45-degree line). Either can need a month's notice before work starts.",
+      },
+      {
+        question: "Who do I contact about a retaining wall near a road in Cranleigh — the council or the highway authority?",
+        answer:
+          "Both can be involved, but for different reasons. Waverley Borough Council handles planning permission. If the wall is within roughly 3.7 metres of a street and retains 1.4 metres or more of level difference, the Highways Act 1980 means the approval needed is from Surrey County Council as the highway authority, not Waverley.",
+      },
+    ],
+    art: BLOG_ART["retaining-walls-sloping-gardens-cranleigh"],
+  },
+  {
     slug: "rainwater-goods-cast-iron-plastic-guttering-cranleigh",
     title: "Rainwater goods on a Cranleigh cottage: cast iron versus plastic guttering in the conservation area",
     category: "Heritage",
@@ -3516,6 +3681,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "garage-conversions-cranleigh-permitted-development",
       "cranleigh-driveways-permeable-paving-dropped-kerbs",
       "rights-of-light-overlooking-cranleigh",
+      "retaining-walls-sloping-gardens-cranleigh",
     ],
     body: [
       {

@@ -16,6 +16,74 @@ import type { ReactNode } from "react";
  * corner, per the blog brief.
  */
 export const BLOG_ART: Record<string, ReactNode> = {
+  "nhbc-warranty-defective-premises-act": (
+      <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="nwSky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#cfe3ee" /><stop offset="1" stopColor="#e4ecd8" />
+          </linearGradient>
+          <linearGradient id="nwGrass" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#8fb06e" /><stop offset="1" stopColor="#6c8f4e" />
+          </linearGradient>
+          <linearGradient id="nwBrick" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#c58462" /><stop offset="1" stopColor="#9d6044" />
+          </linearGradient>
+          <linearGradient id="nwRoof" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#6c7880" /><stop offset="1" stopColor="#3f474d" />
+          </linearGradient>
+          <radialGradient id="nwRing1" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0" stopColor="#e08a2b" stopOpacity=".5" /><stop offset="1" stopColor="#e08a2b" stopOpacity=".12" />
+          </radialGradient>
+          <radialGradient id="nwRing2" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0" stopColor="#e08a2b" stopOpacity=".22" /><stop offset="1" stopColor="#e08a2b" stopOpacity=".04" />
+          </radialGradient>
+          <radialGradient id="nwRing3" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0" stopColor="#8fa0a8" stopOpacity=".16" /><stop offset="1" stopColor="#8fa0a8" stopOpacity="0" />
+          </radialGradient>
+        </defs>
+
+        <rect width="400" height="150" fill="url(#nwSky)" />
+        <text x="24" y="30" fontFamily="Helvetica,Arial,sans-serif" fontSize="14.5" fontWeight="700" fill="#1f2a30">Ten years of cover is really three things</text>
+        <text x="24" y="50" fontFamily="Helvetica,Arial,sans-serif" fontSize="10.8" fill="#48555c">and the legal backstop behind it just got longer</text>
+
+        <rect y="150" width="400" height="190" fill="url(#nwGrass)" />
+
+        {/* concentric cover zones: statutory backstop (dashed), NHBC insurance, builder warranty */}
+        <circle cx="150" cy="215" r="140" fill="url(#nwRing3)" />
+        <circle cx="150" cy="215" r="140" fill="none" stroke="#56646b" strokeWidth="1.2" strokeDasharray="5 5" opacity=".6" />
+        <circle cx="150" cy="215" r="95" fill="url(#nwRing2)" />
+        <circle cx="150" cy="215" r="95" fill="none" stroke="#e08a2b" strokeWidth="1" opacity=".45" />
+        <circle cx="150" cy="215" r="55" fill="url(#nwRing1)" />
+        <circle cx="150" cy="215" r="55" fill="none" stroke="#e08a2b" strokeWidth="1.4" opacity=".75" />
+
+        {/* the house the cover wraps around */}
+        <path d="M85,175 L150,105 L215,175 Z" fill="url(#nwRoof)" stroke="#2f363b" strokeWidth="1.2" />
+        <rect x="185" y="118" width="13" height="32" fill="#9d6044" stroke="#6b3f2d" strokeWidth="1" />
+        <rect x="100" y="175" width="100" height="80" fill="url(#nwBrick)" stroke="#6b3f2d" strokeWidth="1" />
+        <rect x="110" y="190" width="20" height="20" fill="#cfe3ee" stroke="#6b3f2d" strokeWidth="1" />
+        <rect x="170" y="190" width="20" height="20" fill="#cfe3ee" stroke="#6b3f2d" strokeWidth="1" />
+        <rect x="138" y="215" width="22" height="40" fill="#2f363b" />
+        <circle cx="155" cy="236" r="1.4" fill="#e8e4dc" />
+
+        {/* legend */}
+        <circle cx="300" cy="140" r="5" fill="#e08a2b" opacity=".85" />
+        <text x="312" y="137" fontFamily="Helvetica,Arial,sans-serif" fontSize="9.5" fontWeight="700" fill="#1f2a30">YEARS 1–2</text>
+        <text x="312" y="149" fontFamily="Helvetica,Arial,sans-serif" fontSize="8.6" fill="#48555c">Builder fixes it</text>
+
+        <circle cx="300" cy="195" r="5" fill="#e08a2b" opacity=".45" />
+        <text x="312" y="192" fontFamily="Helvetica,Arial,sans-serif" fontSize="9.5" fontWeight="700" fill="#1f2a30">YEARS 3–10</text>
+        <text x="312" y="204" fontFamily="Helvetica,Arial,sans-serif" fontSize="8.6" fill="#48555c">NHBC insures it</text>
+
+        <circle cx="300" cy="250" r="5" fill="none" stroke="#56646b" strokeWidth="1.3" strokeDasharray="2 2" />
+        <text x="312" y="247" fontFamily="Helvetica,Arial,sans-serif" fontSize="9.5" fontWeight="700" fill="#1f2a30">AFTER THAT</text>
+        <text x="312" y="259" fontFamily="Helvetica,Arial,sans-serif" fontSize="8.6" fill="#48555c">DPA — up to 15 yrs</text>
+
+        <rect y="340" width="400" height="60" fill="#1f2a30" />
+        <text x="24" y="365" fontFamily="Helvetica,Arial,sans-serif" fontSize="14" fontWeight="700" fill="#e8e4dc">A warranty, then a longer legal backstop</text>
+        <text x="24" y="384" fontFamily="Helvetica,Arial,sans-serif" fontSize="9.2" fill="#8fa0a8">Source: NHBC Buildmark policy booklet; Defective Premises Act 1972 s.2A; Building Safety Act 2022 s.135</text>
+        <text x="376" y="358" fontFamily="Helvetica,Arial,sans-serif" fontSize="10" fontWeight="700" fill="#e08a2b" letterSpacing="1.3" textAnchor="end">PAUL MARTYN</text>
+      </svg>
+  ),
   "retaining-walls-sloping-gardens-cranleigh": (
       <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
         <defs>

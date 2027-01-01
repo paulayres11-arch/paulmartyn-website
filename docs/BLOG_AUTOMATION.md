@@ -395,7 +395,7 @@ a British Standard, an Act, a trade body's guidance.
 - [done 2026-12-11] Cavity wall insulation: when it helps, and when it causes damp
 - [done 2026-12-18] Minimum ceiling heights and head height: what Building Regulations actually say for a loft or basement room
 - [done 2026-12-25] Ventilation in a new bathroom or kitchen: Approved Document F and why extractor fans fail inspection
-- [ ] What NHBC's six-year defects cover actually insures, and what it doesn't
+- [done 2027-01-01, published as "What your NHBC warranty actually covers, and why 'six years' is no longer the backstop" — the "six-year" premise in this topic's original wording was the pre-2022 Defective Premises Act limitation period, not an NHBC cover period; NHBC Buildmark is actually 2 years builder warranty + 8 years insurance (10 total), and the post covers that plus the DPA's extension to 15/30 years, sourced accordingly] What NHBC's six-year defects cover actually insures, and what it doesn't
 - [ ] Soundproofing between flats and converted houses: Part E of the Building Regulations explained
 - [ ] Working at height and the CDM Regulations: what a homeowner is legally responsible for on their own project
 - [ ] Wall tie failure and corrosion in a cavity wall: how it's diagnosed, and what remedial ties cost

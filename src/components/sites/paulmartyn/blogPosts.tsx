@@ -46,6 +46,175 @@ import { BLOG_ART } from "./blogArt";
  */
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "nhbc-warranty-defective-premises-act",
+    title: "What your NHBC warranty actually covers, and why 'six years' is no longer the backstop",
+    category: "Contracts & payment",
+    date: "2027-01-01",
+    seoTitle: "NHBC Warranty Cover: What It Insures, What It Doesn't",
+    metaDescription:
+      "NHBC's ten-year warranty covers far less than most homeowners assume, and the legal backstop behind it used to run out after six years — that changed in 2022.",
+    excerpt:
+      "A ten-year NHBC warranty is really two different schemes wearing one label, and it stops covering anything the day it ends — but the Defective Premises Act, now extended from six years to fifteen, gives homeowners a legal backstop most people don't know they have.",
+    imageAlt:
+      "Illustration of a house surrounded by three concentric amber rings representing its cover over time: a solid inner ring for the first two years when the builder must fix defects, a fading middle ring for years three to ten when NHBC insures the structure, and an outer dashed ring marking the Defective Premises Act's extended legal backstop of up to fifteen years, with a dark caption band below naming the sources",
+    related: [
+      "building-control-completion-certificate",
+      "retention-snagging-practical-completion",
+      "underpinning-subsidence-weald-clay-cranleigh",
+    ],
+    body: [
+      {
+        type: "takeaways",
+        items: [
+          "NHBC's Buildmark warranty is really **two different schemes wearing one ten-year label**: for the first two years the builder fixes defects, then from year three NHBC itself becomes the insurer and the cover narrows sharply — not one continuous guarantee covering everything the same way throughout.",
+          "**Cosmetic damage is excluded from years three to ten outright**, whatever caused it — NHBC's own Buildmark policy booklet rules out staining, colour change and surface cracking to finishes under that section.",
+          "Claims in years three to ten also have to clear a **minimum claim value** that rises roughly **£50 a year** — recent policy booklets and published claims have quoted figures from around **£1,500 up to £1,900 and beyond** — below which NHBC pays nothing at all.",
+          "Once the ten years run out, NHBC's cover **simply ends** — but the **Defective Premises Act 1972** gives a separate right to claim against whoever built or refurbished a home left unfit to live in, and that right now lasts far longer than most assume.",
+          "That Act used to give homeowners only **six years** to claim. The **Building Safety Act 2022** extended it to **15 years** for work finished after 28 June 2022, and to **30 years, retrospectively**, for anyone with a live claim on that date — and the duty now reaches **extension and refurbishment work**, not only new homes.",
+        ],
+      },
+      {
+        type: "p",
+        text: "\"But it's under guarantee, isn't it?\" is the question behind most of the calls we get about a house that's three, four or five years old. A hairline crack has opened up above a window, or a damp patch has come back behind a downstairs wall, and somebody remembers being told the place came with a ten-year warranty. It usually did. What that warranty actually promises, and the point at which it quietly stops promising much at all, is rarely what the homeowner thinks they signed up for.",
+      },
+      {
+        type: "p",
+        text: "NHBC's Buildmark is the cover most new-build buyers in Surrey have without ever reading the booklet behind it, and it is really two arrangements stitched together under one ten-year figure. For the first two years, the builder is on the hook to come back and put defects right, with NHBC standing behind that obligation. From year three, NHBC itself becomes the insurer, and the cover narrows — tied to specific parts of the structure, above a minimum value, with cosmetic issues excluded outright.",
+      },
+      {
+        type: "p",
+        text: "Since June 2022, none of this has been a new-build-only question either. The Building Safety Act extended the same underlying legal duty — and the time limit for enforcing it — to refurbishment and extension work on an existing home, which is most of what we build around Cranleigh. A homeowner having a kitchen extension or a loft conversion done today carries a statutory right most assume only comes with a brand-new house.",
+      },
+      { type: "h2", text: "What does the first two years of an NHBC warranty actually cover?" },
+      {
+        type: "p",
+        text: "The first two years of Buildmark are described on NHBC's own site as the builder warranty period, and the obligation sits with the builder, not NHBC as an insurer. If the build breaches the NHBC Standards every registered builder has to build to, the builder is responsible for putting it right — a leaking window, a sticking door, a crack in a plastered wall, a drainage run never laid to fall. NHBC's role in those two years is to stand behind that obligation and run a resolution service if the builder won't act, not to pay for the repair itself.",
+      },
+      {
+        type: "p",
+        text: "This is the period worth using properly, which is also why the [completion certificate itself](/blog/building-control-completion-certificate) is worth filing away safely — it is often the first document anyone asks for if a structural claim is ever made. Report anything that looks wrong in writing while the builder is still obliged to come back, and keep a note of when you raised it. A defect that could have been reported inside those first two years and was left is specifically excluded once the insurance period begins — letting something slide past year two because it seemed minor can cost you the right to claim for it at all.",
+      },
+      { type: "h2", text: "What changes in years three to ten?" },
+      {
+        type: "p",
+        text: "Once the builder warranty period ends, NHBC switches from standing behind the builder to insuring the house directly, under what its policy booklet calls Section 3. That insurance pays for damage caused by a defect in specific parts of the home — broadly the main structure, the roof, the foundations and underground drainage — not for every fault that could conceivably turn up in an eight-year-old house.",
+      },
+      {
+        type: "table",
+        caption: "NHBC's Buildmark warranty at a glance — check your own policy booklet and certificate for the dates that apply to your house.",
+        head: ["Period", "Who is responsible", "What it actually covers"],
+        rows: [
+          ["Before completion", "NHBC (deposit protection)", "Up to 10% of the purchase price, max £100,000, if the builder becomes insolvent before completion — first owner only"],
+          ["Years 1–2", "The builder, backed by NHBC", "Any breach of NHBC Standards — workmanship, materials and design — that the builder is contractually obliged to put right"],
+          ["Years 3–10", "NHBC, as insurer", "Damage caused by a defect in specified structural parts — broadly the structure, roof, foundations and underground drainage — above a minimum claim value"],
+          ["Year 10 onward", "No Buildmark cover", "Nothing under this policy — any remaining right to claim has to come from elsewhere, such as the Defective Premises Act"],
+        ],
+      },
+      {
+        type: "p",
+        text: "Two things catch people out here. First, the minimum claim value: NHBC charges no excess, but if the cost of putting the defect right falls below that figure, it will not do the work or pay towards it at all — and the figure rises roughly £50 every April, so it is higher in year nine than in year three. Second, the defect has to cause damage to a specified structural part, the same territory that makes [what actually triggers underpinning on Cranleigh's Weald clay](/blog/underpinning-subsidence-weald-clay-cranleigh) worth understanding early.",
+      },
+      {
+        type: "callout",
+        title: "The saving",
+        text: "Reporting a defect inside the two-year builder warranty, in writing, costs nothing and avoids the minimum claim value that applies from year three onward — a figure recent NHBC policy booklets and published claims have put at somewhere between roughly £1,500 and £1,900, and rising. Miss that window on something that could have been reported, and the same defect can become one you are left paying for entirely yourself.",
+      },
+      { type: "h2", text: "What does Buildmark not cover, even within the ten years?" },
+      {
+        type: "p",
+        text: "NHBC's Buildmark policy booklet sets out a list of exclusions under Section 3 that surprises most people the first time they read it, because it rules out some of the most common complaints a homeowner actually has:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Cosmetic damage — staining, colour change or surface cracking to finishes — is excluded from years three to ten **regardless of its cause**.",
+          "Anything that could have been reported to the builder inside the first two years and was not.",
+          "Ordinary wear and tear, and damage caused by the homeowner's own later alterations or lack of maintenance.",
+          "Claims below the minimum claim value that applies from year three onward, even where the defect is genuine.",
+          "Garden landscaping, fencing and most items outside the home's structure, which Buildmark was never designed to cover.",
+          "Anything already covered by a separate warranty, such as a boiler or appliance manufacturer's guarantee.",
+        ],
+      },
+      {
+        type: "quote",
+        text: "People assume 'ten-year guarantee' means ten years of someone else sorting it out. It doesn't. The first two years are the builder's problem, the next eight are an insurance policy with exclusions built in, and cosmetic damage is off the table for the whole second half whatever caused it. We tell clients to report anything that looks wrong in year one, in writing, rather than waiting — waiting is the one thing the policy actually punishes.",
+        attribution: "Paul Martyn, P Martyn Co Ltd",
+      },
+      { type: "h2", text: "What happens once the ten years run out?" },
+      {
+        type: "p",
+        text: "NHBC's cover does not taper off — it simply ends. That isn't the same as having no remaining protection, though. The Defective Premises Act 1972 gives a separate statutory right to claim against whoever built or refurbished a dwelling left unfit for habitation by defective work, running entirely independently of Buildmark on its own time limit — one that has recently changed a great deal.",
+      },
+      {
+        type: "table",
+        caption: "How long homeowners have to bring a Defective Premises Act claim, before and after the Building Safety Act 2022. Source: Building Safety Act 2022 s.135, inserting s.4B into the Limitation Act 1980.",
+        head: ["Situation", "Limitation period"],
+        rows: [
+          ["The position before the Building Safety Act 2022", "6 years — the previous standard limitation period"],
+          ["Claim accrued before 28 June 2022 and still live on that date", "Extended retrospectively to 30 years"],
+          ["Claim accrues from work completed after 28 June 2022", "15 years"],
+        ],
+      },
+      {
+        type: "p",
+        text: "That old six-year figure is where most people's mental model still sits, because it was the standard limitation period under the Limitation Act 1980 for decades. The Building Safety Act 2022 changed it specifically for Defective Premises Act claims — fifteen years for new claims, and, unusually, thirty years reaching back for anyone who still had a live right to claim on 28 June 2022.",
+      },
+      { type: "h2", text: "Does this cover an extension, not just a whole new house?" },
+      {
+        type: "p",
+        text: "Yes, for work completed on or after 28 June 2022. Section 2A, added to the Act by the Building Safety Act 2022, extends the same fitness-for-habitation duty to anyone carrying out refurbishment work on an existing dwelling in the course of a business — a builder doing an extension, a loft conversion or a full renovation, not only a developer building from scratch. The government's own factsheet is clear that a homeowner does not have to prove fault, only that the home was left unfit because of defective work. The one catch is timing: an extension finished before that date is not covered by section 2A, whatever else it might be covered by.",
+      },
+      { type: "h2", text: "What should you actually do if you find a defect?" },
+      {
+        type: "ul",
+        items: [
+          "Report it in writing, immediately, while you are still inside the two-year builder warranty if at all possible — date it and keep it.",
+          "Photograph the defect and the conditions around it — a damp patch after a wet week looks different photographed in August.",
+          "Get an independent view before arguing it yourself: a structural engineer's report for a genuine structural concern typically costs **£1,500–£3,000**, the same bracket as most domestic structural work, and it is far cheaper than a dispute without one.",
+          "Work out which regime applies — builder warranty, NHBC insurance, or a standalone legal claim — before writing a formal letter, because the evidence and the deadline differ for each.",
+          "If you are near a limitation deadline, or an NHBC response has stalled, take legal advice early; these are time-limited rights, not open-ended ones.",
+        ],
+      },
+      {
+        type: "p",
+        text: "None of this is a reason to be nervous about a new-build warranty or an extension contract — it is one more thing worth understanding at the outset, alongside the structural survey, so you know which protection applies before you need to rely on it. The same record-keeping habit that makes [retention, snagging and practical completion](/blog/retention-snagging-practical-completion) straightforward on a live job protects you years later too, and it is exactly the kind of detail worth raising with [builders in Cranleigh](/areas/cranleigh) before work starts, not discovered by reading a policy booklet the week a crack appears.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Does my NHBC warranty cover cracks that appear after ten years?",
+        answer:
+          "No — NHBC's Buildmark cover ends completely once the ten-year period expires, whatever the cause of the crack. Any remaining right to claim has to come from elsewhere, most commonly the Defective Premises Act 1972, which has its own separate time limit rather than extending NHBC's.",
+      },
+      {
+        question: "What's the difference between the NHBC builder warranty and the NHBC insurance years?",
+        answer:
+          "In years one and two, the builder is contractually obliged to fix defects, with NHBC backing that obligation and running a resolution service if needed. From year three, NHBC becomes the insurer itself, and the cover narrows to damage caused by defects in specified structural parts, above a minimum claim value — it is not the same promise simply continued for longer.",
+      },
+      {
+        question: "Is cosmetic damage covered by my NHBC warranty?",
+        answer:
+          "Not from year three onward. NHBC's Buildmark policy booklet excludes cosmetic damage — staining, colour change and surface cracking to finishes — from the years three to ten insurance regardless of what caused it. The same issue may still have been the builder's responsibility if it was reported inside the first two years.",
+      },
+      {
+        question: "Can I still make a claim if my NHBC warranty has already expired?",
+        answer:
+          "Not under Buildmark, but you may still have a claim under the Defective Premises Act 1972 if the home was left unfit for habitation by defective work. That Act runs on its own limitation period — now 15 years for work completed after 28 June 2022, and up to 30 years retrospectively for claims that were already live on that date — entirely separate from NHBC's ten-year policy.",
+      },
+      {
+        question: "Does the Defective Premises Act cover an extension or renovation, not just a new house?",
+        answer:
+          "Yes, for work completed on or after 28 June 2022. Section 2A, added by the Building Safety Act 2022, extends the same fitness-for-habitation duty to anyone carrying out refurbishment work on an existing dwelling in the course of a business, which includes a builder doing an extension, a loft conversion or a full renovation.",
+      },
+      {
+        question: "How long do I now have to bring a Defective Premises Act claim?",
+        answer:
+          "Fifteen years from when the work was completed, for work finished after 28 June 2022 — up from the six years that applied before the Building Safety Act 2022. If you already had a live claim on 28 June 2022, that limitation period was extended retrospectively to thirty years.",
+      },
+    ],
+    art: BLOG_ART["nhbc-warranty-defective-premises-act"],
+  },
+  {
     slug: "retaining-walls-sloping-gardens-cranleigh",
     title: "Retaining walls and sloping gardens in Cranleigh: when you need a structural engineer, and what it costs",
     category: "Foundations",
@@ -7333,6 +7502,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "building-control-completion-certificate",
       "structural-calculations-building-control",
       "kitchen-extensions-cranleigh-layout-budget",
+      "nhbc-warranty-defective-premises-act",
     ],
     body: [
       {
